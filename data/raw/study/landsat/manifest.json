@@ -1,0 +1,49 @@
+{
+  "scene_id": "LC08_L2SP_041036_20250615_02_T1",
+  "geometry": {
+    "crs": "EPSG:32611",
+    "pilot_bounds": [
+      419400,
+      3717900,
+      437400,
+      3737400
+    ],
+    "context_bounds": [
+      416400,
+      3714900,
+      440400,
+      3740400
+    ],
+    "grid_size_m": 300,
+    "context_buffer_m": 3000,
+    "scope": "Complete 300 m cells inside the official 2025 Irvine city boundary"
+  },
+  "datetime": "2025-06-15T18:27:58.491521Z",
+  "files": [
+    {
+      "path": "data/raw/study/landsat/ST_B10.tif",
+      "sha256": "f2f5df77aa37396972f1334219056790b52f1c3d88d63f543514eb605b918ff6",
+      "source_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/041/036/LC08_L2SP_041036_20250615_20250626_02_T1/LC08_L2SP_041036_20250615_20250626_02_T1_ST_B10.TIF"
+    },
+    {
+      "path": "data/raw/study/landsat/QA_PIXEL.tif",
+      "sha256": "41f9220120b58da4eee09cccdfa498859980c0eefa941ea61488f8532b1bd11f",
+      "source_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/041/036/LC08_L2SP_041036_20250615_20250626_02_T1/LC08_L2SP_041036_20250615_20250626_02_T1_QA_PIXEL.TIF"
+    },
+    {
+      "path": "data/raw/study/landsat/QA_RADSAT.tif",
+      "sha256": "5ff8780ad58d105bb12accd07468efdc210ce90caca5856d4431bf8a5a4d1804",
+      "source_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/041/036/LC08_L2SP_041036_20250615_20250626_02_T1/LC08_L2SP_041036_20250615_20250626_02_T1_QA_RADSAT.TIF"
+    },
+    {
+      "path": "data/raw/study/landsat/ST_QA.tif",
+      "sha256": "b258093bac83b46c524584abdd5005634a11350df6f8a872ec80d04a38fcabb7",
+      "source_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/041/036/LC08_L2SP_041036_20250615_20250626_02_T1/LC08_L2SP_041036_20250615_20250626_02_T1_ST_QA.TIF"
+    },
+    {
+      "path": "data/raw/study/landsat/ST_CDIST.tif",
+      "sha256": "e5a5c80d47482cd4e1a3a0e7ea60cf3c2fc9cdc39ea02934ccf6da0d3f7be600",
+      "source_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/041/036/LC08_L2SP_041036_20250615_20250626_02_T1/LC08_L2SP_041036_20250615_20250626_02_T1_ST_CDIST.TIF"
+    }
+  ]
+}

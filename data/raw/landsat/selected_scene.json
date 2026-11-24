@@ -1,0 +1,110 @@
+{
+  "stac_id": "LC08_L2SP_041036_20250615_02_T1",
+  "datetime": "2025-06-15T18:27:58.491521Z",
+  "scene_cloud_percent": 0.02,
+  "pilot_valid_fraction": 0.9999473684210526,
+  "provider": "Microsoft Planetary Computer public USGS mirror",
+  "earth_engine_id": "LANDSAT/LC08/C02/T1_L2/LC08_041036_20250615",
+  "config_signature": "fd3dadacf18e1a28ca1b8b2bfccc7ae0227bba1932a0497e26aa4a6261cf9d60",
+  "downloaded_at_utc": "2026-11-15T16:41:26.510507+00:00",
+  "selection_rule": "Lowest scene cloud cover first; first pilot-valid fraction >= configured minimum.",
+  "qa_rule": "ST_B10 > 0; QA_PIXEL bits 0..5 all zero; QA_RADSAT == 0",
+  "temperature_formula": "ST_B10 * 0.00341802 + 149 - 273.15",
+  "geometry": {
+    "crs": "EPSG:32611",
+    "requested_bbox_wgs84": [
+      -117.83,
+      33.67,
+      -117.77,
+      33.72
+    ],
+    "pilot_bounds": [
+      423000,
+      3725700,
+      428700,
+      3731700
+    ],
+    "context_bounds": [
+      422100,
+      3724800,
+      429600,
+      3732600
+    ],
+    "grid_size_m": 300,
+    "context_buffer_m": 900
+  },
+  "files": [
+    {
+      "path": "data/raw/landsat/LC08_L2SP_041036_20250615_02_T1/ST_B10.tif",
+      "sha256": "ad28d2509438ae6e0f540254a1edfe87595252effc3161df45a0cb07423eb875",
+      "asset_key": "lwir11",
+      "source_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/041/036/LC08_L2SP_041036_20250615_20250626_02_T1/LC08_L2SP_041036_20250615_20250626_02_T1_ST_B10.TIF"
+    },
+    {
+      "path": "data/raw/landsat/LC08_L2SP_041036_20250615_02_T1/QA_PIXEL.tif",
+      "sha256": "5c3165e64056ca70fa1915076fb6d94d0a934c4f0a1976d67c0a32ab52011ca8",
+      "asset_key": "qa_pixel",
+      "source_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/041/036/LC08_L2SP_041036_20250615_20250626_02_T1/LC08_L2SP_041036_20250615_20250626_02_T1_QA_PIXEL.TIF"
+    },
+    {
+      "path": "data/raw/landsat/LC08_L2SP_041036_20250615_02_T1/QA_RADSAT.tif",
+      "sha256": "c8c89d8b5d47b45767f7f26b02048eca2babfb26eb5fd450522470c2c84e46ae",
+      "asset_key": "qa_radsat",
+      "source_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/041/036/LC08_L2SP_041036_20250615_20250626_02_T1/LC08_L2SP_041036_20250615_20250626_02_T1_QA_RADSAT.TIF"
+    },
+    {
+      "path": "data/raw/landsat/LC08_L2SP_041036_20250615_02_T1/ST_QA.tif",
+      "sha256": "9d9abd38c16a8e359dd34ad6e68cc3fc97fbc9a8b1031f961b33f3285e129d21",
+      "asset_key": "qa",
+      "source_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/041/036/LC08_L2SP_041036_20250615_20250626_02_T1/LC08_L2SP_041036_20250615_20250626_02_T1_ST_QA.TIF"
+    },
+    {
+      "path": "data/raw/landsat/LC08_L2SP_041036_20250615_02_T1/ST_CDIST.tif",
+      "sha256": "95702d72f13a3fa96cca103924f88d4f1f242ce55ba9b65112070197d202c76d",
+      "asset_key": "cdist",
+      "source_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/041/036/LC08_L2SP_041036_20250615_20250626_02_T1/LC08_L2SP_041036_20250615_20250626_02_T1_ST_CDIST.TIF"
+    },
+    {
+      "path": "data/processed/landsat_temperature_c_30m.tif",
+      "sha256": "b7525021f7e250e3b2b1b72d1f231707bac379576cf7e057190319634e81ec43",
+      "role": "quality-masked aligned Celsius raster"
+    }
+  ],
+  "stac_properties": {
+    "gsd": 30,
+    "created": "2025-06-29T09:16:55.730196Z",
+    "sci:doi": "10.5066/P9OGBGM6",
+    "datetime": "2025-06-15T18:27:58.491521Z",
+    "platform": "landsat-8",
+    "proj:epsg": 32611,
+    "proj:shape": [
+      7891,
+      7761
+    ],
+    "description": "Landsat Collection 2 Level-2",
+    "instruments": [
+      "oli",
+      "tirs"
+    ],
+    "eo:cloud_cover": 0.02,
+    "proj:transform": [
+      30.0,
+      0.0,
+      263085.0,
+      0.0,
+      -30.0,
+      3948615.0
+    ],
+    "view:off_nadir": 0,
+    "landsat:wrs_row": "036",
+    "landsat:scene_id": "LC80410362025166LGN00",
+    "landsat:wrs_path": "041",
+    "landsat:wrs_type": "2",
+    "view:sun_azimuth": 115.35573301,
+    "landsat:correction": "L2SP",
+    "view:sun_elevation": 68.16632626,
+    "landsat:cloud_cover_land": 0.01,
+    "landsat:collection_number": "02",
+    "landsat:collection_category": "T1"
+  }
+}

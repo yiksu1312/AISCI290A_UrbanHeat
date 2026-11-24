@@ -1,0 +1,638 @@
+{
+  "settings": {
+    "target_date": "2025-06-16",
+    "sentinel2_id": "COPERNICUS/S2_HARMONIZED/20250616T182919_20250616T184204_T11SMT",
+    "naip_collection": "USDA/NAIP/DOQQ",
+    "naip_search_start": "2020-01-01",
+    "naip_search_end_exclusive": "2025-06-17",
+    "naip_selection": "Latest date on or before target date, per context; same-date tiles sorted by ID",
+    "context_buffer_m": 150,
+    "naip_export_resolution_m": 1,
+    "sentinel2_export_resolution_m": 10,
+    "crs": "EPSG:32611",
+    "resampling": "nearest",
+    "grid_ids": [
+      "utm11n_422700_3725100_300",
+      "utm11n_422700_3725700_300",
+      "utm11n_423000_3724200_300",
+      "utm11n_423000_3724800_300",
+      "utm11n_430200_3734100_300",
+      "utm11n_430500_3733500_300",
+      "utm11n_430800_3734400_300",
+      "utm11n_430800_3735000_300"
+    ],
+    "pair_list_sha256": "19e9ec144ab8d8cfa6825914ee3198f5101b47c6bfe739873eb04c6a97699c78"
+  },
+  "images": [
+    {
+      "path": "data/raw/layout_reference_review/utm11n_422700_3725100_300_sentinel2.tif",
+      "sha256": "0b77380883c65f06950e1756c97ef40a912acb740774edea3b16a6e981d603d6",
+      "bounds": [
+        422550,
+        3724950,
+        423150,
+        3725550
+      ],
+      "export_resolution_m": 10,
+      "bands": [
+        "B4",
+        "B3",
+        "B2",
+        "valid"
+      ],
+      "grid_id": "utm11n_422700_3725100_300",
+      "source": "sentinel2",
+      "acquisition_date": "2025-06-16",
+      "source_ids": [
+        "COPERNICUS/S2_HARMONIZED/20250616T182919_20250616T184204_T11SMT"
+      ]
+    },
+    {
+      "path": "data/raw/layout_reference_review/utm11n_422700_3725100_300_naip.tif",
+      "sha256": "de75e4cb68480f797d158ca25720b985082fbfab3f8e3c0fbaa1610ddf3c8569",
+      "bounds": [
+        422550,
+        3724950,
+        423150,
+        3725550
+      ],
+      "export_resolution_m": 1,
+      "bands": [
+        "R",
+        "G",
+        "B",
+        "valid"
+      ],
+      "grid_id": "utm11n_422700_3725100_300",
+      "source": "naip",
+      "acquisition_date": "2022-04-25",
+      "source_ids": [
+        "USDA/NAIP/DOQQ/m_3311718_sw_11_060_20220425"
+      ]
+    },
+    {
+      "path": "data/raw/layout_reference_review/utm11n_422700_3725700_300_sentinel2.tif",
+      "sha256": "b735e6a6d0c40bf39236d6963d4851d0dd0143de5925d6d101bd0c7b196bfce1",
+      "bounds": [
+        422550,
+        3725550,
+        423150,
+        3726150
+      ],
+      "export_resolution_m": 10,
+      "bands": [
+        "B4",
+        "B3",
+        "B2",
+        "valid"
+      ],
+      "grid_id": "utm11n_422700_3725700_300",
+      "source": "sentinel2",
+      "acquisition_date": "2025-06-16",
+      "source_ids": [
+        "COPERNICUS/S2_HARMONIZED/20250616T182919_20250616T184204_T11SMT"
+      ]
+    },
+    {
+      "path": "data/raw/layout_reference_review/utm11n_422700_3725700_300_naip.tif",
+      "sha256": "fedbea6a36124a7be6791e4b185d1018b3dd5679df80af466af376a09b7efa29",
+      "bounds": [
+        422550,
+        3725550,
+        423150,
+        3726150
+      ],
+      "export_resolution_m": 1,
+      "bands": [
+        "R",
+        "G",
+        "B",
+        "valid"
+      ],
+      "grid_id": "utm11n_422700_3725700_300",
+      "source": "naip",
+      "acquisition_date": "2022-04-25",
+      "source_ids": [
+        "USDA/NAIP/DOQQ/m_3311718_sw_11_060_20220425"
+      ]
+    },
+    {
+      "path": "data/raw/layout_reference_review/utm11n_423000_3724200_300_sentinel2.tif",
+      "sha256": "5d1bc9d5186face412fb0f198cf75d59c13b83986b0e7c3563e5dc08e238413e",
+      "bounds": [
+        422850,
+        3724050,
+        423450,
+        3724650
+      ],
+      "export_resolution_m": 10,
+      "bands": [
+        "B4",
+        "B3",
+        "B2",
+        "valid"
+      ],
+      "grid_id": "utm11n_423000_3724200_300",
+      "source": "sentinel2",
+      "acquisition_date": "2025-06-16",
+      "source_ids": [
+        "COPERNICUS/S2_HARMONIZED/20250616T182919_20250616T184204_T11SMT"
+      ]
+    },
+    {
+      "path": "data/raw/layout_reference_review/utm11n_423000_3724200_300_naip.tif",
+      "sha256": "5be92a07a6f1db5afa1589ea34822d452d5d9eaff428c2c4f37287775acef5ba",
+      "bounds": [
+        422850,
+        3724050,
+        423450,
+        3724650
+      ],
+      "export_resolution_m": 1,
+      "bands": [
+        "R",
+        "G",
+        "B",
+        "valid"
+      ],
+      "grid_id": "utm11n_423000_3724200_300",
+      "source": "naip",
+      "acquisition_date": "2022-04-25",
+      "source_ids": [
+        "USDA/NAIP/DOQQ/m_3311718_sw_11_060_20220425"
+      ]
+    },
+    {
+      "path": "data/raw/layout_reference_review/utm11n_423000_3724800_300_sentinel2.tif",
+      "sha256": "a572fcc53a581f141753562b75a4764272cb569e31810b520d48f526ef1a107a",
+      "bounds": [
+        422850,
+        3724650,
+        423450,
+        3725250
+      ],
+      "export_resolution_m": 10,
+      "bands": [
+        "B4",
+        "B3",
+        "B2",
+        "valid"
+      ],
+      "grid_id": "utm11n_423000_3724800_300",
+      "source": "sentinel2",
+      "acquisition_date": "2025-06-16",
+      "source_ids": [
+        "COPERNICUS/S2_HARMONIZED/20250616T182919_20250616T184204_T11SMT"
+      ]
+    },
+    {
+      "path": "data/raw/layout_reference_review/utm11n_423000_3724800_300_naip.tif",
+      "sha256": "9deca360cff46773f644fbfdd420442b5b04724ac21a781ffb6a5db810d00186",
+      "bounds": [
+        422850,
+        3724650,
+        423450,
+        3725250
+      ],
+      "export_resolution_m": 1,
+      "bands": [
+        "R",
+        "G",
+        "B",
+        "valid"
+      ],
+      "grid_id": "utm11n_423000_3724800_300",
+      "source": "naip",
+      "acquisition_date": "2022-04-25",
+      "source_ids": [
+        "USDA/NAIP/DOQQ/m_3311718_sw_11_060_20220425"
+      ]
+    },
+    {
+      "path": "data/raw/layout_reference_review/utm11n_430200_3734100_300_sentinel2.tif",
+      "sha256": "cd67c16f5d64eca23c6735200319847e7212c20a3f596904d8b9845de4e5bfb5",
+      "bounds": [
+        430050,
+        3733950,
+        430650,
+        3734550
+      ],
+      "export_resolution_m": 10,
+      "bands": [
+        "B4",
+        "B3",
+        "B2",
+        "valid"
+      ],
+      "grid_id": "utm11n_430200_3734100_300",
+      "source": "sentinel2",
+      "acquisition_date": "2025-06-16",
+      "source_ids": [
+        "COPERNICUS/S2_HARMONIZED/20250616T182919_20250616T184204_T11SMT"
+      ]
+    },
+    {
+      "path": "data/raw/layout_reference_review/utm11n_430200_3734100_300_naip.tif",
+      "sha256": "975ed119843795496cc4ca67b21df8083ff940df61f5dda2f665a982bd35d404",
+      "bounds": [
+        430050,
+        3733950,
+        430650,
+        3734550
+      ],
+      "export_resolution_m": 1,
+      "bands": [
+        "R",
+        "G",
+        "B",
+        "valid"
+      ],
+      "grid_id": "utm11n_430200_3734100_300",
+      "source": "naip",
+      "acquisition_date": "2022-04-25",
+      "source_ids": [
+        "USDA/NAIP/DOQQ/m_3311710_se_11_060_20220425",
+        "USDA/NAIP/DOQQ/m_3311711_sw_11_060_20220425",
+        "USDA/NAIP/DOQQ/m_3311718_ne_11_060_20220425",
+        "USDA/NAIP/DOQQ/m_3311719_nw_11_060_20220425"
+      ]
+    },
+    {
+      "path": "data/raw/layout_reference_review/utm11n_430500_3733500_300_sentinel2.tif",
+      "sha256": "e8f1890bf6302dbd00717a490da7d605e4ced8ec1199acc3b6cde480964038a1",
+      "bounds": [
+        430350,
+        3733350,
+        430950,
+        3733950
+      ],
+      "export_resolution_m": 10,
+      "bands": [
+        "B4",
+        "B3",
+        "B2",
+        "valid"
+      ],
+      "grid_id": "utm11n_430500_3733500_300",
+      "source": "sentinel2",
+      "acquisition_date": "2025-06-16",
+      "source_ids": [
+        "COPERNICUS/S2_HARMONIZED/20250616T182919_20250616T184204_T11SMT"
+      ]
+    },
+    {
+      "path": "data/raw/layout_reference_review/utm11n_430500_3733500_300_naip.tif",
+      "sha256": "d5b66addb08ba542f363334b06be0677e7f4bdc51d6e579d5f3bf30040c63264",
+      "bounds": [
+        430350,
+        3733350,
+        430950,
+        3733950
+      ],
+      "export_resolution_m": 1,
+      "bands": [
+        "R",
+        "G",
+        "B",
+        "valid"
+      ],
+      "grid_id": "utm11n_430500_3733500_300",
+      "source": "naip",
+      "acquisition_date": "2022-04-25",
+      "source_ids": [
+        "USDA/NAIP/DOQQ/m_3311718_ne_11_060_20220425",
+        "USDA/NAIP/DOQQ/m_3311719_nw_11_060_20220425"
+      ]
+    },
+    {
+      "path": "data/raw/layout_reference_review/utm11n_430800_3734400_300_sentinel2.tif",
+      "sha256": "98b9bb7bbe580818db509c6f97247fd4990543aa3ed434522319749822bb58c4",
+      "bounds": [
+        430650,
+        3734250,
+        431250,
+        3734850
+      ],
+      "export_resolution_m": 10,
+      "bands": [
+        "B4",
+        "B3",
+        "B2",
+        "valid"
+      ],
+      "grid_id": "utm11n_430800_3734400_300",
+      "source": "sentinel2",
+      "acquisition_date": "2025-06-16",
+      "source_ids": [
+        "COPERNICUS/S2_HARMONIZED/20250616T182919_20250616T184204_T11SMT"
+      ]
+    },
+    {
+      "path": "data/raw/layout_reference_review/utm11n_430800_3734400_300_naip.tif",
+      "sha256": "ca9bcc8bb598c8794fddcbf993bf10596accbbc9d51d68d23ad9b81dd2badda8",
+      "bounds": [
+        430650,
+        3734250,
+        431250,
+        3734850
+      ],
+      "export_resolution_m": 1,
+      "bands": [
+        "R",
+        "G",
+        "B",
+        "valid"
+      ],
+      "grid_id": "utm11n_430800_3734400_300",
+      "source": "naip",
+      "acquisition_date": "2022-04-25",
+      "source_ids": [
+        "USDA/NAIP/DOQQ/m_3311710_se_11_060_20220425",
+        "USDA/NAIP/DOQQ/m_3311711_sw_11_060_20220425",
+        "USDA/NAIP/DOQQ/m_3311718_ne_11_060_20220425",
+        "USDA/NAIP/DOQQ/m_3311719_nw_11_060_20220425"
+      ]
+    },
+    {
+      "path": "data/raw/layout_reference_review/utm11n_430800_3735000_300_sentinel2.tif",
+      "sha256": "bb7eaf8de24628e20e2a24dc325b4c63ffd2b7aa0803be34b0b123f936c46f8f",
+      "bounds": [
+        430650,
+        3734850,
+        431250,
+        3735450
+      ],
+      "export_resolution_m": 10,
+      "bands": [
+        "B4",
+        "B3",
+        "B2",
+        "valid"
+      ],
+      "grid_id": "utm11n_430800_3735000_300",
+      "source": "sentinel2",
+      "acquisition_date": "2025-06-16",
+      "source_ids": [
+        "COPERNICUS/S2_HARMONIZED/20250616T182919_20250616T184204_T11SMT"
+      ]
+    },
+    {
+      "path": "data/raw/layout_reference_review/utm11n_430800_3735000_300_naip.tif",
+      "sha256": "2060a2a245700f97e7e3db7cc6e3e8a0a976a2e9db4772ea89be507492e52b44",
+      "bounds": [
+        430650,
+        3734850,
+        431250,
+        3735450
+      ],
+      "export_resolution_m": 1,
+      "bands": [
+        "R",
+        "G",
+        "B",
+        "valid"
+      ],
+      "grid_id": "utm11n_430800_3735000_300",
+      "source": "naip",
+      "acquisition_date": "2022-04-25",
+      "source_ids": [
+        "USDA/NAIP/DOQQ/m_3311710_se_11_060_20220425",
+        "USDA/NAIP/DOQQ/m_3311711_sw_11_060_20220425",
+        "USDA/NAIP/DOQQ/m_3311718_ne_11_060_20220425",
+        "USDA/NAIP/DOQQ/m_3311719_nw_11_060_20220425"
+      ]
+    }
+  ],
+  "naip_candidate_records": [
+    {
+      "grid_id": "utm11n_422700_3725100_300",
+      "candidates": [
+        {
+          "system:index": "m_3311718_sw_11_060_20200424",
+          "system:time_start": 1587686400000
+        },
+        {
+          "system:index": "m_3311718_sw_11_060_20220425",
+          "system:time_start": 1650844800000
+        }
+      ],
+      "selected_ids": [
+        "m_3311718_sw_11_060_20220425"
+      ]
+    },
+    {
+      "grid_id": "utm11n_422700_3725700_300",
+      "candidates": [
+        {
+          "system:index": "m_3311718_sw_11_060_20200424",
+          "system:time_start": 1587686400000
+        },
+        {
+          "system:index": "m_3311718_sw_11_060_20220425",
+          "system:time_start": 1650844800000
+        }
+      ],
+      "selected_ids": [
+        "m_3311718_sw_11_060_20220425"
+      ]
+    },
+    {
+      "grid_id": "utm11n_423000_3724200_300",
+      "candidates": [
+        {
+          "system:index": "m_3311718_sw_11_060_20200424",
+          "system:time_start": 1587686400000
+        },
+        {
+          "system:index": "m_3311718_sw_11_060_20220425",
+          "system:time_start": 1650844800000
+        }
+      ],
+      "selected_ids": [
+        "m_3311718_sw_11_060_20220425"
+      ]
+    },
+    {
+      "grid_id": "utm11n_423000_3724800_300",
+      "candidates": [
+        {
+          "system:index": "m_3311718_sw_11_060_20200424",
+          "system:time_start": 1587686400000
+        },
+        {
+          "system:index": "m_3311718_sw_11_060_20220425",
+          "system:time_start": 1650844800000
+        }
+      ],
+      "selected_ids": [
+        "m_3311718_sw_11_060_20220425"
+      ]
+    },
+    {
+      "grid_id": "utm11n_430200_3734100_300",
+      "candidates": [
+        {
+          "system:index": "m_3311710_se_11_060_20200424",
+          "system:time_start": 1587686400000
+        },
+        {
+          "system:index": "m_3311710_se_11_060_20220425",
+          "system:time_start": 1650844800000
+        },
+        {
+          "system:index": "m_3311711_sw_11_060_20200424",
+          "system:time_start": 1587686400000
+        },
+        {
+          "system:index": "m_3311711_sw_11_060_20220425",
+          "system:time_start": 1650844800000
+        },
+        {
+          "system:index": "m_3311718_ne_11_060_20200424",
+          "system:time_start": 1587686400000
+        },
+        {
+          "system:index": "m_3311718_ne_11_060_20220425",
+          "system:time_start": 1650844800000
+        },
+        {
+          "system:index": "m_3311719_nw_11_060_20200424",
+          "system:time_start": 1587686400000
+        },
+        {
+          "system:index": "m_3311719_nw_11_060_20220425",
+          "system:time_start": 1650844800000
+        }
+      ],
+      "selected_ids": [
+        "m_3311710_se_11_060_20220425",
+        "m_3311711_sw_11_060_20220425",
+        "m_3311718_ne_11_060_20220425",
+        "m_3311719_nw_11_060_20220425"
+      ]
+    },
+    {
+      "grid_id": "utm11n_430500_3733500_300",
+      "candidates": [
+        {
+          "system:index": "m_3311718_ne_11_060_20200424",
+          "system:time_start": 1587686400000
+        },
+        {
+          "system:index": "m_3311718_ne_11_060_20220425",
+          "system:time_start": 1650844800000
+        },
+        {
+          "system:index": "m_3311719_nw_11_060_20200424",
+          "system:time_start": 1587686400000
+        },
+        {
+          "system:index": "m_3311719_nw_11_060_20220425",
+          "system:time_start": 1650844800000
+        }
+      ],
+      "selected_ids": [
+        "m_3311718_ne_11_060_20220425",
+        "m_3311719_nw_11_060_20220425"
+      ]
+    },
+    {
+      "grid_id": "utm11n_430800_3734400_300",
+      "candidates": [
+        {
+          "system:index": "m_3311710_se_11_060_20200424",
+          "system:time_start": 1587686400000
+        },
+        {
+          "system:index": "m_3311710_se_11_060_20220425",
+          "system:time_start": 1650844800000
+        },
+        {
+          "system:index": "m_3311711_sw_11_060_20200424",
+          "system:time_start": 1587686400000
+        },
+        {
+          "system:index": "m_3311711_sw_11_060_20220425",
+          "system:time_start": 1650844800000
+        },
+        {
+          "system:index": "m_3311718_ne_11_060_20200424",
+          "system:time_start": 1587686400000
+        },
+        {
+          "system:index": "m_3311718_ne_11_060_20220425",
+          "system:time_start": 1650844800000
+        },
+        {
+          "system:index": "m_3311719_nw_11_060_20200424",
+          "system:time_start": 1587686400000
+        },
+        {
+          "system:index": "m_3311719_nw_11_060_20220425",
+          "system:time_start": 1650844800000
+        }
+      ],
+      "selected_ids": [
+        "m_3311710_se_11_060_20220425",
+        "m_3311711_sw_11_060_20220425",
+        "m_3311718_ne_11_060_20220425",
+        "m_3311719_nw_11_060_20220425"
+      ]
+    },
+    {
+      "grid_id": "utm11n_430800_3735000_300",
+      "candidates": [
+        {
+          "system:index": "m_3311710_se_11_060_20200424",
+          "system:time_start": 1587686400000
+        },
+        {
+          "system:index": "m_3311710_se_11_060_20220425",
+          "system:time_start": 1650844800000
+        },
+        {
+          "system:index": "m_3311711_sw_11_060_20200424",
+          "system:time_start": 1587686400000
+        },
+        {
+          "system:index": "m_3311711_sw_11_060_20220425",
+          "system:time_start": 1650844800000
+        },
+        {
+          "system:index": "m_3311718_ne_11_060_20200424",
+          "system:time_start": 1587686400000
+        },
+        {
+          "system:index": "m_3311718_ne_11_060_20220425",
+          "system:time_start": 1650844800000
+        },
+        {
+          "system:index": "m_3311719_nw_11_060_20200424",
+          "system:time_start": 1587686400000
+        },
+        {
+          "system:index": "m_3311719_nw_11_060_20220425",
+          "system:time_start": 1650844800000
+        }
+      ],
+      "selected_ids": [
+        "m_3311710_se_11_060_20220425",
+        "m_3311711_sw_11_060_20220425",
+        "m_3311718_ne_11_060_20220425",
+        "m_3311719_nw_11_060_20220425"
+      ]
+    }
+  ],
+  "sentinel2_properties": {
+    "CLOUDY_PIXEL_PERCENTAGE": 0,
+    "system:time_start": 1750099498984
+  },
+  "prepared_date_local": "2026-11-22",
+  "recent_naip_secondary_catalog_check": {
+    "catalog": "Planetary Computer NAIP",
+    "interval": "2023-01-01 to 2025-06-17",
+    "candidate_count": 0,
+    "additional_pages": false
+  },
+  "purpose": "Visual review only; not a training predictor or certified 2025 ground truth"
+}

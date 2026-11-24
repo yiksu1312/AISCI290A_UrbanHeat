@@ -1,0 +1,72 @@
+{
+  "geometry": {
+    "crs": "EPSG:32611",
+    "pilot_bounds": [
+      419400,
+      3717900,
+      437400,
+      3737400
+    ],
+    "context_bounds": [
+      416400,
+      3714900,
+      440400,
+      3740400
+    ],
+    "grid_size_m": 300,
+    "context_buffer_m": 3000,
+    "scope": "Complete 300 m cells inside the official 2025 Irvine city boundary"
+  },
+  "boundary_sha256": "f1c9a41f836bfb325246f2a2751904561e277c838e0f75719831b166d81d023b",
+  "split": {
+    "method": "Coordinate-only eastern holdout and north/south development bands",
+    "test_cut_easting_m": 432000,
+    "gap_m": 300,
+    "block_size_m": 1200,
+    "cv_band_boundaries_northing_m": [
+      3717600,
+      3723600,
+      3726000,
+      3728400,
+      3736800
+    ],
+    "geometry_counts": {
+      "development": 1380,
+      "holdout": 311,
+      "holdout_gap": 40
+    },
+    "temperature_used_for_assignment": false
+  },
+  "city_area_km2": 170.627506191732,
+  "full_cell_count": 1731,
+  "partial_boundary_cells_excluded": 327,
+  "settings": {
+    "crs": "EPSG:32611",
+    "grid_size_m": 300,
+    "context_buffer_m": 3000,
+    "boundary_layer_url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/18",
+    "landsat_scene_id": "LC08_L2SP_041036_20250615_02_T1",
+    "dynamic_world_image_id": "GOOGLE/DYNAMICWORLD/V1/20250616T182919_20250616T184204_T11SMT",
+    "vegetation_classes": [
+      1,
+      2,
+      5
+    ],
+    "water_distance_cap_m": 3000,
+    "quality": {
+      "minimum_lst_valid_fraction": 0.8,
+      "require_complete_landcover": true,
+      "exclude_snow_ice_cells": true,
+      "minimum_dem_valid_fraction": 1.0,
+      "probability_threshold": null
+    },
+    "split": {
+      "block_size_m": 1200,
+      "holdout_fraction": 0.2,
+      "gap_m": 300,
+      "cv_folds": 4,
+      "previous_pilot_east_m": 428700
+    },
+    "seed": 42
+  }
+}

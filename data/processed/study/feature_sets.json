@@ -1,0 +1,30 @@
+{
+  "target": "lst_mean_c",
+  "A": [
+    "tree_fraction",
+    "grass_fraction",
+    "shrub_fraction",
+    "built_fraction",
+    "elevation_mean_m",
+    "water_fraction",
+    "distance_to_water_m"
+  ],
+  "B": [
+    "tree_fraction",
+    "grass_fraction",
+    "shrub_fraction",
+    "built_fraction",
+    "elevation_mean_m",
+    "water_fraction",
+    "distance_to_water_m",
+    "vegetation_patch_count",
+    "vegetation_edge_density_m_per_ha",
+    "largest_patch_vegetation_fraction"
+  ],
+  "table": "development.csv",
+  "holdout_table": "holdout/holdout.csv",
+  "row_id": "grid_id",
+  "selection": "Use these explicit lists, never all numeric columns.",
+  "preprocessing": "No fitted transformations yet. Fit them within each training fold.",
+  "comparison": "A and B use the SAME table rows, targets, splits, and scoring."
+}

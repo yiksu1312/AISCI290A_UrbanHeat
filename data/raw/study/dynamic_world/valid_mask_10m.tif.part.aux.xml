@@ -1,0 +1,5 @@
+<PAMDataset>
+  <PAMRasterBand band="1">
+    <Description>valid_mask_10m.tif</Description>
+  </PAMRasterBand>
+</PAMDataset>

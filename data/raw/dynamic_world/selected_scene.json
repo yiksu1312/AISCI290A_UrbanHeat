@@ -1,0 +1,69 @@
+{
+  "image_id": "GOOGLE/DYNAMICWORLD/V1/20250616T182919_20250616T184204_T11SMT",
+  "landsat_scene": "LC08_L2SP_041036_20250615_02_T1",
+  "source_properties": {
+    "date_delta_days": 1.011811261574074,
+    "dynamicworld_algorithm_version": "3.5",
+    "pilot_valid_fraction": 1,
+    "qa_algorithm_version": "1",
+    "system:index": "20250616T182919_20250616T184204_T11SMT",
+    "system:time_start": 1750099498984
+  },
+  "geometry": {
+    "crs": "EPSG:32611",
+    "requested_bbox_wgs84": [
+      -117.83,
+      33.67,
+      -117.77,
+      33.72
+    ],
+    "pilot_bounds": [
+      423000,
+      3725700,
+      428700,
+      3731700
+    ],
+    "context_bounds": [
+      422100,
+      3724800,
+      429600,
+      3732600
+    ],
+    "grid_size_m": 300,
+    "context_buffer_m": 900
+  },
+  "files": [
+    {
+      "path": "data/raw/dynamic_world/label_10m.tif",
+      "sha256": "c4ee6bde5722ae822b5e39314dfb513d37d7b1b270be9b8f42c7ee07324adb70",
+      "resolution_m": 10,
+      "nodata": 255
+    },
+    {
+      "path": "data/raw/dynamic_world/valid_mask_10m.tif",
+      "sha256": "eafcddca31c74cfd8d56ba73da6feb5a50af6d5cc799234cceef2eb0ad945cb4",
+      "resolution_m": 10,
+      "nodata": null
+    },
+    {
+      "path": "data/raw/dynamic_world/top1_probability_10m.tif",
+      "sha256": "096d4039a468537e3d9f8f9cccc59d0feeb8f11423818fd3f14404f9cfe31f71",
+      "resolution_m": 10,
+      "nodata": -9999
+    }
+  ],
+  "selection_rule": "Nearest timestamp to selected Landsat, among images meeting local valid-area threshold.",
+  "probability_threshold": null,
+  "labels": {
+    "0": "water",
+    "1": "trees",
+    "2": "grass",
+    "3": "flooded_vegetation",
+    "4": "crops",
+    "5": "shrub_and_scrub",
+    "6": "built",
+    "7": "bare",
+    "8": "snow_and_ice"
+  },
+  "downloaded_at_utc": "2026-11-16T16:29:13.042267+00:00"
+}

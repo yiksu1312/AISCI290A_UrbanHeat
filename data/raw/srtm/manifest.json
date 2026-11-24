@@ -1,0 +1,37 @@
+{
+  "image_id": "USGS/SRTMGL1_003",
+  "units": "m",
+  "observation_period": "2000-02-11/2000-02-22",
+  "geometry": {
+    "crs": "EPSG:32611",
+    "requested_bbox_wgs84": [
+      -117.83,
+      33.67,
+      -117.77,
+      33.72
+    ],
+    "pilot_bounds": [
+      423000,
+      3725700,
+      428700,
+      3731700
+    ],
+    "context_bounds": [
+      422100,
+      3724800,
+      429600,
+      3732600
+    ],
+    "grid_size_m": 300,
+    "context_buffer_m": 900
+  },
+  "files": [
+    {
+      "path": "data/raw/srtm/elevation_30m.tif",
+      "sha256": "8f80fa718fc121bc9c65544ad0b1744a84b6c9db329bcadf6537ad329b87256a",
+      "resolution_m": 30,
+      "nodata": -32768
+    }
+  ],
+  "downloaded_at_utc": "2026-11-16T16:29:14.172226+00:00"
+}

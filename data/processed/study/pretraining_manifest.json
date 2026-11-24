@@ -1,0 +1,209 @@
+{
+  "stage": "pretraining_complete_no_models_fitted",
+  "sources": [
+    {
+      "path": "data/raw/study/dynamic_world/label_10m.tif",
+      "sha256": "2d1975148f5ba68126cb5e3b5c53ac3d012aebb4b688bc156749fc79cc93e024",
+      "resolution_m": 10,
+      "nodata": 255
+    },
+    {
+      "path": "data/raw/study/dynamic_world/valid_mask_10m.tif",
+      "sha256": "ace75e4816d97aeabe394d084adcf752943a9a0d964239f3bcf0b31ad4bda2d6",
+      "resolution_m": 10,
+      "nodata": null
+    },
+    {
+      "path": "data/raw/study/dynamic_world/top1_probability_10m.tif",
+      "sha256": "641ec9bef15ec2881ea343228b680c9df15f693a689eeca8b0227ff49a6b8272",
+      "resolution_m": 10,
+      "nodata": -9999
+    },
+    {
+      "path": "data/raw/study/landsat/ST_B10.tif",
+      "sha256": "f2f5df77aa37396972f1334219056790b52f1c3d88d63f543514eb605b918ff6",
+      "source_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/041/036/LC08_L2SP_041036_20250615_20250626_02_T1/LC08_L2SP_041036_20250615_20250626_02_T1_ST_B10.TIF"
+    },
+    {
+      "path": "data/raw/study/landsat/QA_PIXEL.tif",
+      "sha256": "41f9220120b58da4eee09cccdfa498859980c0eefa941ea61488f8532b1bd11f",
+      "source_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/041/036/LC08_L2SP_041036_20250615_20250626_02_T1/LC08_L2SP_041036_20250615_20250626_02_T1_QA_PIXEL.TIF"
+    },
+    {
+      "path": "data/raw/study/landsat/QA_RADSAT.tif",
+      "sha256": "5ff8780ad58d105bb12accd07468efdc210ce90caca5856d4431bf8a5a4d1804",
+      "source_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/041/036/LC08_L2SP_041036_20250615_20250626_02_T1/LC08_L2SP_041036_20250615_20250626_02_T1_QA_RADSAT.TIF"
+    },
+    {
+      "path": "data/raw/study/landsat/ST_QA.tif",
+      "sha256": "b258093bac83b46c524584abdd5005634a11350df6f8a872ec80d04a38fcabb7",
+      "source_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/041/036/LC08_L2SP_041036_20250615_20250626_02_T1/LC08_L2SP_041036_20250615_20250626_02_T1_ST_QA.TIF"
+    },
+    {
+      "path": "data/raw/study/landsat/ST_CDIST.tif",
+      "sha256": "e5a5c80d47482cd4e1a3a0e7ea60cf3c2fc9cdc39ea02934ccf6da0d3f7be600",
+      "source_url": "https://landsateuwest.blob.core.windows.net/landsat-c2/level-2/standard/oli-tirs/2025/041/036/LC08_L2SP_041036_20250615_20250626_02_T1/LC08_L2SP_041036_20250615_20250626_02_T1_ST_CDIST.TIF"
+    },
+    {
+      "path": "data/raw/study/srtm/elevation_30m.tif",
+      "sha256": "7803dda8c6e217112f2918a9c58bdcb67dc816beafa14a37696ba624d21277cb",
+      "resolution_m": 30,
+      "nodata": -32768
+    },
+    {
+      "path": "data/raw/study/boundary/irvine_2025.geojson",
+      "sha256": "f1c9a41f836bfb325246f2a2751904561e277c838e0f75719831b166d81d023b"
+    }
+  ],
+  "outputs": [
+    {
+      "path": "data/processed/study/development.csv",
+      "sha256": "e1768dd95c240fbc8711f41aa29219f1b11b8f8f5044b1cc8669add41c216396"
+    },
+    {
+      "path": "data/processed/study/holdout/holdout.csv",
+      "sha256": "2d4c228773a18012f7d378e7e54b8a8fbe38b107a91353f3b3107ac8e9112e76"
+    },
+    {
+      "path": "data/processed/study/cv_splits.json",
+      "sha256": "2657932538d4f272f95de22537fdda732caedbb7639c8131d9c2ed8c9c72865e"
+    },
+    {
+      "path": "data/processed/study/feature_sets.json",
+      "sha256": "8b1d3bdbcacf143ab2612e6ce8078a638b447828265407bf6293bd04fdfe3962"
+    },
+    {
+      "path": "data/processed/study/quality_inventory.csv",
+      "sha256": "7589e4f01ab07f333f852c11c19072f198e7f4570d6dc7bd40ecd2632ae9fad7"
+    },
+    {
+      "path": "data/processed/study/excluded_grids.csv",
+      "sha256": "1dd7971c6bfe277fe6d42f1eb6f8795685115627de2a3979aa6c8b8dfe4731ff"
+    },
+    {
+      "path": "data/processed/study/geography_lock.json",
+      "sha256": "832e5484320af81261edef6f06cc2ffc147eb599658f43effa03f4eeee17e374"
+    }
+  ],
+  "code_and_config": [
+    {
+      "path": "src/__init__.py",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "src/common.py",
+      "sha256": "2fea14b158592cca7c7434c4c58328132efefd40195a8762cec034fcf7b040f8"
+    },
+    {
+      "path": "src/earth_engine.py",
+      "sha256": "7b43a4611e9f11d9b87b798dc57f393adfac499645272775305486fa31aab26c"
+    },
+    {
+      "path": "src/features.py",
+      "sha256": "88610bb5a944b88b7b0d8f34382ce69bca83e99f7d265cfce7cd8a5abd9c8f45"
+    },
+    {
+      "path": "src/inspect_grids.py",
+      "sha256": "1af2526a7d860e356279be3631aa82f63d83ce2a7e8b8c2f2bf19689acf3b6e4"
+    },
+    {
+      "path": "src/landsat.py",
+      "sha256": "b394b5bf47522de095e8b99afc1c39c955321db9b3320ed1e0c7f26e280abcf8"
+    },
+    {
+      "path": "src/prepare_training.py",
+      "sha256": "37eb3ca1612472f1ae145a5218fd601572f45968265ec3d7ea612e945eb3459e"
+    },
+    {
+      "path": "src/pretraining_reports.py",
+      "sha256": "aebbaea4356ecf95beaf21854e16a97323e81e6584a19a1757c8b97a27ca6687"
+    },
+    {
+      "path": "src/spatial_split.py",
+      "sha256": "83e770968d336f634847950ba848cd8e369bd7d3693e55b4e2cf083a125e393e"
+    },
+    {
+      "path": "src/study_data.py",
+      "sha256": "65e92423f398aec3ef28d17ffc9b38d1d6843f4baff39d4b4ee449322a2bd74f"
+    },
+    {
+      "path": "src/temperature.py",
+      "sha256": "be38902cd8e471da22060261cdde15d272ebd44cc9b3014a93094541617046eb"
+    },
+    {
+      "path": "src/validate.py",
+      "sha256": "84af572e7b2e10d871bf8fa49d16d6a307530516bc9f07894609c86da0ff49fe"
+    },
+    {
+      "path": "run.py",
+      "sha256": "4251e2e69329bec2d429bc80a0e810cad9c12530c0e37f26547a216c301824cb"
+    },
+    {
+      "path": "configs/pretraining.yaml",
+      "sha256": "6a649684572f2efc37dd2dcd5790bf8a07232aa067dbcfb8d310a69f54791ad0"
+    }
+  ],
+  "counts": {
+    "city_full_grids": 1731,
+    "development": 1380,
+    "holdout": 308,
+    "quality_failed": 3,
+    "holdout_gap_all": 40
+  },
+  "validation": {
+    "passed": true,
+    "unique_ids": true,
+    "same_rows_for_A_and_B": true,
+    "no_target_or_metadata_in_X": true,
+    "spatial_gap_m": 300,
+    "each_development_grid_validates_once": true,
+    "cv_counts": [
+      {
+        "fold": 0,
+        "train": 951,
+        "validation": 391,
+        "buffer": 38
+      },
+      {
+        "fold": 1,
+        "train": 1006,
+        "validation": 298,
+        "buffer": 76
+      },
+      {
+        "fold": 2,
+        "train": 1008,
+        "validation": 301,
+        "buffer": 71
+      },
+      {
+        "fold": 3,
+        "train": 950,
+        "validation": 390,
+        "buffer": 40
+      }
+    ]
+  },
+  "temperature_area_check": {
+    "method": "Independent 15 m equal-area bookkeeping pieces; no new temperature raster",
+    "grid_count": 1731,
+    "maximum_mean_error_c": 2.1316282072803006e-14,
+    "passed": true
+  },
+  "holdout_target_eda_performed": false,
+  "models_fitted": false,
+  "development_diagnostics": {
+    "development_rows": 1380,
+    "development_lst_range_c": [
+      30.991031028050017,
+      51.48755539520002
+    ],
+    "zero_vegetation_grids": 751,
+    "grids_with_negative_dem_pixels": 8,
+    "mean_low_confidence_pixel_fraction": 0.3586312399355878,
+    "water_distance_capped_grids": 0,
+    "constant_predictors": [],
+    "holdout_target_eda_performed": false,
+    "interpretation": "Single-date mapped land cover and surface temperature; observational association only."
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/18/query",
+  "query": {
+    "where": "STATE='06' AND NAME='Irvine city'",
+    "outFields": "*",
+    "outSR": "4326",
+    "returnGeometry": "true",
+    "f": "geojson"
+  },
+  "boundary_vintage": "ACS 2025 / January 1, 2025",
+  "properties": {
+    "AREALAND": 169947566,
+    "AREAWATER": 794805,
+    "BASENAME": "Irvine",
+    "CBSAPCI": "Y",
+    "CENTLAT": "+33.6772013",
+    "CENTLON": "-117.7738402",
+    "FUNCSTAT": "A",
+    "GEOID": "0636770",
+    "INTPTLAT": "+33.6783986",
+    "INTPTLON": "-117.7712541",
+    "LSADC": "25",
+    "MTFCC": "G4110",
+    "NAME": "Irvine city",
+    "NECTAPCI": "N",
+    "OBJECTID": 32561,
+    "OID": "278551136120215",
+    "PLACE": "36770",
+    "PLACECC": "C1",
+    "PLACENS": "02410116",
+    "STATE": "06",
+    "DISP_CLR": 5
+  }
+}

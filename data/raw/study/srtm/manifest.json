@@ -1,0 +1,30 @@
+{
+  "image_id": "USGS/SRTMGL1_003",
+  "geometry": {
+    "crs": "EPSG:32611",
+    "pilot_bounds": [
+      419400,
+      3717900,
+      437400,
+      3737400
+    ],
+    "context_bounds": [
+      416400,
+      3714900,
+      440400,
+      3740400
+    ],
+    "grid_size_m": 300,
+    "context_buffer_m": 3000,
+    "scope": "Complete 300 m cells inside the official 2025 Irvine city boundary"
+  },
+  "files": [
+    {
+      "path": "data/raw/study/srtm/elevation_30m.tif",
+      "sha256": "7803dda8c6e217112f2918a9c58bdcb67dc816beafa14a37696ba624d21277cb",
+      "resolution_m": 30,
+      "nodata": -32768
+    }
+  ],
+  "observation_period": "February 2000"
+}

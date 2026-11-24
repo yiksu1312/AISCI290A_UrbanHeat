@@ -1,0 +1,46 @@
+{
+  "image_id": "GOOGLE/DYNAMICWORLD/V1/20250616T182919_20250616T184204_T11SMT",
+  "geometry": {
+    "crs": "EPSG:32611",
+    "pilot_bounds": [
+      419400,
+      3717900,
+      437400,
+      3737400
+    ],
+    "context_bounds": [
+      416400,
+      3714900,
+      440400,
+      3740400
+    ],
+    "grid_size_m": 300,
+    "context_buffer_m": 3000,
+    "scope": "Complete 300 m cells inside the official 2025 Irvine city boundary"
+  },
+  "properties": {
+    "dynamicworld_algorithm_version": "3.5",
+    "qa_algorithm_version": "1",
+    "system:time_start": 1750099498984
+  },
+  "files": [
+    {
+      "path": "data/raw/study/dynamic_world/label_10m.tif",
+      "sha256": "2d1975148f5ba68126cb5e3b5c53ac3d012aebb4b688bc156749fc79cc93e024",
+      "resolution_m": 10,
+      "nodata": 255
+    },
+    {
+      "path": "data/raw/study/dynamic_world/valid_mask_10m.tif",
+      "sha256": "ace75e4816d97aeabe394d084adcf752943a9a0d964239f3bcf0b31ad4bda2d6",
+      "resolution_m": 10,
+      "nodata": null
+    },
+    {
+      "path": "data/raw/study/dynamic_world/top1_probability_10m.tif",
+      "sha256": "641ec9bef15ec2881ea343228b680c9df15f693a689eeca8b0227ff49a6b8272",
+      "resolution_m": 10,
+      "nodata": -9999
+    }
+  ]
+}

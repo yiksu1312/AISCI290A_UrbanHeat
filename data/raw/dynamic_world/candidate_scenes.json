@@ -1,0 +1,26 @@
+[
+  {
+    "date_delta_days": 1.011811261574074,
+    "dynamicworld_algorithm_version": "3.5",
+    "pilot_valid_fraction": 1,
+    "qa_algorithm_version": "1",
+    "system:index": "20250616T182919_20250616T184204_T11SMT",
+    "system:time_start": 1750099498984
+  },
+  {
+    "date_delta_days": 3.9879516782407407,
+    "dynamicworld_algorithm_version": "3.5",
+    "pilot_valid_fraction": 0,
+    "qa_algorithm_version": "1",
+    "system:index": "20250611T182941_20250611T183458_T11SMT",
+    "system:time_start": 1749667519466
+  },
+  {
+    "date_delta_days": 6.012036099537037,
+    "dynamicworld_algorithm_version": "3.5",
+    "pilot_valid_fraction": 0.6105380116959064,
+    "qa_algorithm_version": "1",
+    "system:index": "20250621T182941_20250621T183446_T11SMT",
+    "system:time_start": 1750531518410
+  }
+]
