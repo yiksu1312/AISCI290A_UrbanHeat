@@ -1,0 +1,14 @@
+project: irvine_urban_heat
+crs: EPSG:32611
+pilot_bbox_wgs84: [-117.83, 33.67, -117.77, 33.72]
+grid_size_m: 300
+context_buffer_m: 900
+summer_start: '2025-06-01'
+summer_end: '2025-09-01'
+max_scene_cloud_percent: 20
+min_pilot_valid_fraction: 0.80
+dynamic_world_window_days: 7
+dynamic_world_min_valid_fraction: 0.80
+earth_engine_project: null
+landsat_image_id: null
+dynamic_world_image_id: null

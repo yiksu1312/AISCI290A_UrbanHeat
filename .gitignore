@@ -1,0 +1,25 @@
+# Current GitHub scope: notebooks, data, and shared project configuration.
+# Other root files and folders remain local until explicitly included.
+/*
+!/notebooks/
+!/data/
+!/configs/
+!/.vscode/
+!/Project2_UrbanHeat.code-workspace
+!/requirements.txt
+!/requirements-lock.txt
+!/.gitignore
+
+# Local caches, credentials, and incomplete downloads.
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.env*
+!/.env.example
+/configs/local.yaml
+credentials*
+*.pem
+*.key
+*.part
+.DS_Store
+Thumbs.db

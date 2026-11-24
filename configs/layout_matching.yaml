@@ -1,0 +1,33 @@
+experiment: vegetation_layout_matches_v1
+prepared_directory: data/processed/study
+output_directory: reports/layout_matching
+
+# These are practical comparison rules, not universal scientific cutoffs.
+# Fractions use 0..1: 0.05 means five percentage points.
+calipers:
+  vegetation_fraction: 0.05
+  tree_fraction: 0.05
+  grass_fraction: 0.05
+  shrub_fraction: 0.05
+  built_fraction: 0.05
+  water_fraction: 0.05
+  crops_fraction: 0.05
+  bare_fraction: 0.05
+  flooded_vegetation_fraction: 0.05
+  elevation_mean_m: 20
+  distance_to_water_m: 300
+maximum_separation_m: 2000
+maximum_vegetation_ratio: 1.5
+
+# Compare only within the same existing development spatial region.
+# Each grid appears at most once within each profile/metric comparison.
+profiles:
+  strict: 1.0
+  relaxed: 2.0  # Double calipers and geographic radius; keep ratio/contrasts fixed.
+layout_contrasts:
+  largest_patch_vegetation_fraction: 0.25
+  vegetation_patch_count: 3
+  vegetation_edge_density_m_per_ha: 50
+primary_metric: largest_patch_vegetation_fraction
+sensitivity_minimum_vegetation_fraction: 0.10
+number_of_example_pairs: 3

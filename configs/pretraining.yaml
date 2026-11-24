@@ -1,0 +1,43 @@
+project: irvine_urban_heat
+crs: EPSG:32611
+pilot_bbox_wgs84:
+- -117.83
+- 33.67
+- -117.77
+- 33.72
+grid_size_m: 300
+context_buffer_m: 900
+summer_start: '2025-06-01'
+summer_end: '2025-09-01'
+max_scene_cloud_percent: 20
+min_pilot_valid_fraction: 0.8
+dynamic_world_window_days: 7
+dynamic_world_min_valid_fraction: 0.8
+earth_engine_project: null
+landsat_image_id: null
+dynamic_world_image_id: null
+study:
+  crs: EPSG:32611
+  grid_size_m: 300
+  context_buffer_m: 3000
+  boundary_layer_url: https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/18
+  landsat_scene_id: LC08_L2SP_041036_20250615_02_T1
+  dynamic_world_image_id: GOOGLE/DYNAMICWORLD/V1/20250616T182919_20250616T184204_T11SMT
+  vegetation_classes:
+  - 1
+  - 2
+  - 5
+  water_distance_cap_m: 3000
+  quality:
+    minimum_lst_valid_fraction: 0.8
+    require_complete_landcover: true
+    exclude_snow_ice_cells: true
+    minimum_dem_valid_fraction: 1.0
+    probability_threshold: null
+  split:
+    block_size_m: 1200
+    holdout_fraction: 0.2
+    gap_m: 300
+    cv_folds: 4
+    previous_pilot_east_m: 428700
+  seed: 42

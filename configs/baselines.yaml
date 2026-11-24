@@ -1,0 +1,3 @@
+experiment: first_spatial_baselines_v1
+prepared_directory: data/processed/study
+output_directory: reports/baselines
