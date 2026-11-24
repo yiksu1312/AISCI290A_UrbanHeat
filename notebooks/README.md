@@ -1,10 +1,10 @@
-# Notebook learning sequence
+# Notebook sequence
 
 Start with [00_Project_Overview.ipynb](00_Project_Overview.ipynb), then read 01-13 in order. Select the project `.venv/Scripts/python.exe` kernel in VS Code.
 
-All explanations, comments, figures, and exercises are in English. Key formulas and training loops are visible in code cells. Each notebook supports Restart Kernel > Run All using cached local data. Notebook 03 recalculates development features; notebook 05 runs all 200 RF fits, taking about 64 seconds in the recorded verification run.
+All explanations, comments, and figures are in English. Key formulas and training loops are visible in code cells. Each notebook supports Restart Kernel > Run All using cached local data. Notebook 03 recalculates development features; notebook 05 runs all 200 RF fits, taking about 64 seconds in the recorded verification run.
 
-Course foundations include pandas selection/filtering, NumPy, loops, X/y, fit/predict, MAE, Pipeline, and CV. Project extensions include remote-sensing QA, projection, rasters, overlap areas, connected patches, spatial gaps, and matching.
+Methods include pandas and NumPy, model fitting and validation, raster quality checks, coordinate projection, overlap-area weighting, connected patches, spatial separation, and matching.
 
 Outputs are in `reports/notebooks/`; original data and earlier reports are retained. All seven notebooks previously passed a fresh-kernel run, totaling 58 code cells. Translation preserved every code cell and output. During execution verification, 120 protected originals were unchanged and final-holdout access was blocked.
 
