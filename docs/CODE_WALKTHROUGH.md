@@ -63,7 +63,7 @@ The old `pilot_grid_audit.csv` contains the original aligned-raster approximatio
 
 ## Course connections
 
-Variables, functions, loops, conditions, lists, dictionaries, Boolean masks, means, proportions, and matrix dimensions connect to programming and statistics foundations. X/y and observations/features connect to 220. CV, StandardScaler, and Pipeline connect to 210 Week 7 and 290A preprocessing. Correlation versus causation and anomaly checking connect to Project 1.
+Variables, functions, loops, conditions, lists, dictionaries, Boolean masks, means, proportions, and matrix dimensions connect to programming and statistics foundations. X/y and observations/features connect to 220. CV, StandardScaler, and Pipeline connect to earlier preprocessing lessons. Correlation versus causation and anomaly checking connect to Project 1.
 
 CRS, GeoTIFF, QA bits, exact pixel geometry, connected patches, edge conventions, spatial bands, and gaps are project extensions. PCA, KNN and K-means were not added simply because they appeared in recent classes. Notebook 11 adds the requested small NN and real learning curves, using the reviewed backpropagation and epoch-recording concepts.
 

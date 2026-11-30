@@ -6,7 +6,7 @@ This account uses the conversation, project code, and archived course materials.
 
 ## Knowledge and authorship are different
 
-Modeling, data handling, and evaluation build on courses 210, 220, 290A, and Project 1. Remote sensing and the specific spatial designs extend that material.
+Modeling, data handling, and evaluation build on prior coursework and Project 1. Remote sensing and the specific spatial designs extend that material.
 
 OpenAI Codex drafted, revised, and executed most of the current implementation, including simple models, RF tuning, preprocessing, figures, tests, project setup, and explanations. Disclosure must include the modeling code, not only GIS.
 
@@ -18,7 +18,7 @@ The student's recorded contributions include providing the research question and
 |---|---|---|
 | CSV, masks, `.loc`, means, proportions | Python exercises and Project 1 | Complete implementation remains AI-assisted |
 | Mean baseline, OLS, X/y, MAE/RMSE | Regression, RSS, fitting and prediction | Exact estimator APIs and experiment loops |
-| StandardScaler and Pipeline | 210 Week 7 and 290A Week 5 | Applied within spatial training folds |
+| StandardScaler and Pipeline | Earlier preprocessing lessons and 290A Week 5 | Applied within spatial training folds |
 | A/B and OOF comparisons | CV and fair evaluation | Saved ID lists; equal-fold versus pooled weighting |
 | Land-cover counts and quality filters | Arrays, Boolean masks, division | DW classes, vegetation definition, missing-data rules |
 | Area-weighted temperature | Weighted means and rectangle areas | Native raster coordinates, QA bits, thermal scaling |
@@ -51,7 +51,7 @@ If you personally rewrite and explain a section, document that specific contribu
 
 ## Suggested explanation to Daniel
 
-> I used Codex to draft most of the implementation, including modeling, geospatial preprocessing, tests, and project setup. The modeling concepts build on 210, 220, and 290A: separating X and y, fitting regression, cross-validation, evaluating error, and fitting preprocessing only on training data.
+> I used Codex to draft most of the implementation, including modeling, geospatial preprocessing, tests, and project setup. The modeling concepts build on prior coursework: separating X and y, fitting regression, cross-validation, evaluating error, and fitting preprocessing only on training data.
 >
 > The GIS work extends the material I have reviewed. It includes downloading and aligning rasters, reading quality flags, calculating exact pixel-overlap areas, patch metrics, and buffered spatial validation. Codex helped with both implementation and technical design choices.
 >
@@ -116,7 +116,7 @@ The network has one ReLU hidden layer and a numerical regression output. The pre
 
 The epoch loop follows the reviewed course idea of `partial_fit()` and recorded losses. The curves use measured inner training/validation prediction MSE in squared Celsius; the optimizer's scaled objective is saved separately. There is no random early-stopping subset, outer-score-based epoch selection, seed search or full-development final refit. Original OLS/RF artifacts are verified and reused. Numerical weight arrays allow an explicit NumPy forward-pass check.
 
-ReLU, dense-layer parameter counts, backpropagation, epoch curves, scaling, X/y and CV connect to the reviewed 210/290A material. The precise nested geographic design, gaps, audit records and experiment decisions are project extensions. Codex generated the implementation and interpretation and executed checks; this includes the familiar modeling portions, not only geospatial support. Student understanding and independent authorship should not be inferred from successful execution.
+ReLU, dense-layer parameter counts, backpropagation, epoch curves, scaling, X/y and CV connect to the reviewed machine learning material. The precise nested geographic design, gaps, audit records and experiment decisions are project extensions. Codex generated the implementation and interpretation and executed checks; this includes the familiar modeling portions, not only geospatial support. Student understanding and independent authorship should not be inferred from successful execution.
 
 ## Notebook 12 spatial early stopping
 
@@ -137,7 +137,7 @@ Conditions, counters, loops, means and validation build on the reviewed foundati
 ## Sources and scope
 
 See initial course sync (local course record), Week 7 (local course record), Project 1 feedback (local course record), and the [code guide](CODE_WALKTHROUGH.md).
-The course sync does not cover all historical materials. The 210 Week 7 record used the supplied video list and notes, not a fresh viewing of every video. "Project extension" means not directly established in the reviewed records; it does not claim the courses never mentioned it.
+The course sync does not cover all historical materials. "Project extension" means not directly established in the reviewed records; it does not claim the courses never mentioned it.
 
 ## Final protocol notebook (2026-11-30)
 
@@ -151,7 +151,7 @@ Codex wrote the record-reading cells, feature/fold/model tables, counter example
 input checks, protocol export, and explanations. This stage fixes rules; it does
 not fit models, select final numerical parameters or epochs, or evaluate the
 holdout. The student should review and understand these choices before explaining
-them. Work for a future 210 extension remains separate.
+them.
 
 Automated verification for notebook 14 passed all eight code cells from a fresh kernel, with external Python network and holdout-file access blocked. The 137 protected original files were unchanged. These checks verify the planning workflow; they do not establish student understanding or final model performance.
 

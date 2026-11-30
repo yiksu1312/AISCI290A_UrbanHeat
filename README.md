@@ -2,7 +2,7 @@
 
 **Question:** Does vegetation layout improve land surface temperature prediction in unseen Irvine areas, beyond land-cover fractions and environmental controls?
 
-The final comparison is complete. [urban_heat.py](urban_heat.py) reconstructs the study table from cached rasters, fits the seven models with previously selected settings, evaluates the same holdout, and saves scores and maps. The [17 notebooks](notebooks/README.md) retain the exploration, model selection, and original outputs. This project is separate from a future AI SCI 210 extension.
+The final comparison is complete. [urban_heat.py](urban_heat.py) reconstructs the study table from cached rasters, fits the seven models with previously selected settings, evaluates the same holdout, and saves scores and maps. The [17 notebooks](notebooks/README.md) retain the exploration, model selection, and original outputs.
 
 ## Run the final workflow
 
