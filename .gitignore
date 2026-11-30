@@ -1,19 +1,54 @@
-# Current GitHub scope: notebooks, data, and shared project configuration.
-# Other root files and folders remain local until explicitly included.
+# Publish the final workflow, notebooks, data, and their execution dependencies.
+# Presentation files, local environments, credentials, and new runs stay local.
 /*
+!/.gitignore
+!/.gitattributes
+!/README.md
+!/START_HERE.md
+!/urban_heat.py
+!/run.py
+!/requirements.txt
+!/requirements-lock.txt
+!/requirements-final.txt
+!/Project2_UrbanHeat.code-workspace
+!/.vscode/
 !/notebooks/
 !/data/
 !/configs/
-!/.vscode/
-!/Project2_UrbanHeat.code-workspace
-!/requirements.txt
-!/requirements-lock.txt
-!/.gitignore
+!/src/
 
-# Local caches, credentials, and incomplete downloads.
+# Only the documentation needed to understand and run the project.
+!/docs/
+/docs/*
+!/docs/RUNNING.md
+!/docs/AI_USE_DISCLOSURE.md
+!/docs/CODE_WALKTHROUGH.md
+!/docs/DATA_DICTIONARY.md
+!/docs/data_dictionary.csv
+!/docs/PRETRAINING_PROTOCOL.md
+
+# Saved scientific records used by notebook comparisons and reference checks.
+!/reports/
+/reports/*
+!/reports/baselines/
+!/reports/random_forest/
+!/reports/layout_matching/
+!/reports/pretraining/
+!/reports/grid_inspection/
+!/reports/temperature_area_weighted/
+!/reports/notebooks/
+/reports/notebooks/*
+!/reports/notebooks/[0-1][0-9]_*/
+!/reports/final_integration_audit/
+/reports/final_integration_audit/*
+!/reports/final_integration_audit/notebook_text_edits.json
+!/reports/final_integration_audit/verification.json
+
+# Local caches, credentials, incomplete downloads, and slides.
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
+.venv*/
 .env*
 !/.env.example
 /configs/local.yaml
@@ -21,5 +56,12 @@ credentials*
 *.pem
 *.key
 *.part
+*.ppt
+*.pptx
+*.keynote
+*.pdf
+*.log
+slides/
+presentations/
 .DS_Store
 Thumbs.db

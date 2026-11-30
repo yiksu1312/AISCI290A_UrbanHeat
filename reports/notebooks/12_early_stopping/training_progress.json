@@ -1,0 +1,7 @@
+{
+  "network_fits": 32,
+  "expected_network_fits": 32,
+  "epoch_updates": 2060,
+  "last_outer_fold": 3,
+  "last_feature_set": "B"
+}

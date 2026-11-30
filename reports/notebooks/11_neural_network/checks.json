@@ -1,0 +1,47 @@
+{
+  "development_rows": 1380,
+  "feature_sets": {
+    "A": [
+      "tree_fraction",
+      "grass_fraction",
+      "shrub_fraction",
+      "built_fraction",
+      "elevation_mean_m",
+      "water_fraction",
+      "distance_to_water_m"
+    ],
+    "B": [
+      "tree_fraction",
+      "grass_fraction",
+      "shrub_fraction",
+      "built_fraction",
+      "elevation_mean_m",
+      "water_fraction",
+      "distance_to_water_m",
+      "vegetation_patch_count",
+      "vegetation_edge_density_m_per_ha",
+      "largest_patch_vegetation_fraction"
+    ]
+  },
+  "vegetation_classes": [
+    1,
+    2,
+    5
+  ],
+  "network_fits": 200,
+  "epoch_updates": 60000,
+  "same_outer_and_inner_splits_as_rf": true,
+  "spatial_gaps_checked": true,
+  "all_training_only_x_and_y_scalers_checked": 200,
+  "all_original_comparison_inputs_and_outputs_verified": true,
+  "all_oof_ids_targets_and_scores_checked": true,
+  "all_inner_scores_match_final_epochs": true,
+  "all_candidates_selected_by_final_inner_mae": true,
+  "saved_numpy_forward_predictions_match": true,
+  "inner_curve_rows": 57600,
+  "outer_training_curve_rows": 2400,
+  "all_declared_contrasts_reported": true,
+  "source_and_comparison_artifacts_unchanged": true,
+  "final_holdout_read": false,
+  "full_development_refit": false
+}

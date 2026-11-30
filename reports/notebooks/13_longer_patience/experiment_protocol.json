@@ -1,0 +1,482 @@
+{
+  "date": "2026-11-22",
+  "experiment": "longer_patience_50_controlled_v1",
+  "inputs": [
+    {
+      "path": "data/processed/study/development.csv",
+      "sha256": "e1768dd95c240fbc8711f41aa29219f1b11b8f8f5044b1cc8669add41c216396"
+    },
+    {
+      "path": "data/processed/study/feature_sets.json",
+      "sha256": "8b1d3bdbcacf143ab2612e6ce8078a638b447828265407bf6293bd04fdfe3962"
+    },
+    {
+      "path": "data/processed/study/cv_splits.json",
+      "sha256": "2657932538d4f272f95de22537fdda732caedbb7639c8131d9c2ed8c9c72865e"
+    },
+    {
+      "path": "data/processed/study/geography_lock.json",
+      "sha256": "832e5484320af81261edef6f06cc2ffc147eb599658f43effa03f4eeee17e374"
+    },
+    {
+      "path": "data/processed/study/pretraining_manifest.json",
+      "sha256": "08a4a52b2d3b6e7d319ff6895a45c87a09d5fb83249b3d0bcbf8454ac9ebbcfb"
+    }
+  ],
+  "previous_records": [
+    {
+      "path": "reports/notebooks/11_neural_network/candidate_grid.csv",
+      "sha256": "233a5b745b5118deb5082bc3441b2d1f33a88ef1da7584708c9548c852016e2f"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/candidate_scores.csv",
+      "sha256": "0abc8621daabb8169e4ce0ed049ba8b1781f6e4b2121e8dc3e3bef6b008db087"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/checks.json",
+      "sha256": "f8de40833f3bb2026670ec986a2311b2b257e0f00f4701e9dbd942c41cb88302"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/comparison_fold_metrics.csv",
+      "sha256": "872c4415b598a7088374f15a06b346e4c2c0266230d912562712139a95f4324e"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/contrast_summary.csv",
+      "sha256": "77690e92d5cecf43b9c4e2f57160afa2780b30e3ea13d0bd1146d86335884f95"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/curve_diagnostics.csv",
+      "sha256": "f2c0a2c3d2c14dad78b7f74e8ac9f81fda54e3d4488fb7308fed3aa06b9370ba"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/experiment_protocol.json",
+      "sha256": "ad9a1280b1adb759999206663e81c8e673d4b1778925eb1704f2b9117a5fbb37"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/fold_metrics.csv",
+      "sha256": "8ec5c4d469df2f7b9b3f9842eaec642215277d4d21f1bf9e159840cd79dd2fe2"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/initial_training_fingerprints.json",
+      "sha256": "9cf2e272552b1fbf06e30749351c4b4984cbb60271ef9b181a3faa8183927001"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/inner_epoch_curves.csv",
+      "sha256": "237361dc6483c766aba800b6025ccff0a9f8810e6b9605529d6db99d981cb258"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/inner_fold_scores.csv",
+      "sha256": "8528a13b737d076d4d49252e4c8b3b6a40d665bf2e65fc5371c380908f11321f"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/learning_curves.png",
+      "sha256": "e08f5a2a5494d84afbda46574db74b31f673b5ee7e048f19d26b72b21763a9a6"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/model_comparison.csv",
+      "sha256": "3ca8d21b42ad4fbc1ba21f28504bf84a31b1a8edeffdc0619e07f74e428d3eff"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/model_comparison.png",
+      "sha256": "b2503a9138293bce37b5fefff4c1b0e93b3cbaf72d8610d96e03e44eb808fb87"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/nested_splits.json",
+      "sha256": "9cc0f1f319ee2c443f7742407f2c2dac980b44195b59b318c2a7ae606a01bc28"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/network_capacity.csv",
+      "sha256": "6105c9685e5380864813f5dc03d25d652c7686b4d8e0e95d45ec16ca9f1a2c2c"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/oof_predictions.csv",
+      "sha256": "78e02e47568aa57d2bd72ede02aeb0f36b4e90cdec436dbfe4ec4896c7e6111c"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/outer_training_curves.csv",
+      "sha256": "6e495ff655a6f01f41f6a0a9ba73b280eea81299ba7476e7d2cfbbfba3513a48"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/paired_fold_differences.csv",
+      "sha256": "cd0268ad72f11eb3367d4aa37ef9d73f67d2cad2ba71a61d16342419519edb1c"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/RESULTS.md",
+      "sha256": "c2cf98d2845a8b8f2ebe2529bf0fdd90cdfb21032c1050eb0abd9f8b23fc42d4"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/scaler_audit.json",
+      "sha256": "dbfd844bb40fd2f0866f2c0ae655567d164035c49e32e15549d1ccbad8778cba"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/selected_inner_epoch_curves.csv",
+      "sha256": "7239dcd293c7267d2df677c6b8502d8cb30bdc9eb304d53d4cc5ed03d7667f2f"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/selected_parameters.json",
+      "sha256": "ea8c080cd269bc202925c9df1927c5d14780b7b7c3d2e4f70a253d0fc6fdf9cf"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/summary.csv",
+      "sha256": "6cf8226420cfb508d959287c357cd3423f7f8b35f956da3aaaf44594fe1ccfc6"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/training_progress.json",
+      "sha256": "cb8267a50f8c335e1d9403c2ea84f260d42f17934eca475cd68655749700038d"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/models/nn_a_fold_0.npz",
+      "sha256": "f0ba71c25f32cbe23546f60d64465e748104e5ac9e885f6111254f4a75137e16"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/models/nn_a_fold_1.npz",
+      "sha256": "4c9b8cebfb070a5cc23553fffd90265a060a209b8135b5e9583d2a2f68dbe86c"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/models/nn_a_fold_2.npz",
+      "sha256": "2d0eb640a5f4222d7266110abacffb9e2f42768a711eb6c565edfc04d1e4bd0a"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/models/nn_a_fold_3.npz",
+      "sha256": "22482988df6e13f67ba839bc49e33fbb6a0e7b988e1dde09255aacb2684fc3f5"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/models/nn_b_fold_0.npz",
+      "sha256": "98e4a62a9a8ee8b04c7b37f5f66dfbfa3542d12c83ecbcffdedbfbc407c8c04e"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/models/nn_b_fold_1.npz",
+      "sha256": "e3d542e1f236915db51b5b51aaa852d55c53b81bb972f42c9791334e7642f712"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/models/nn_b_fold_2.npz",
+      "sha256": "ab565f1fd0f06c67bec8ab94568531931093e064be17f97a63cceafdb3e9f00f"
+    },
+    {
+      "path": "reports/notebooks/11_neural_network/models/nn_b_fold_3.npz",
+      "sha256": "0f0de6b24c5bdd2da813f4e83f31cc02e6f9fd7d868363710eb327da2a6cefcd"
+    }
+  ],
+  "comparison_records": [
+    {
+      "path": "reports/baselines/fold_metrics.csv",
+      "sha256": "c0c76227dacc6f5da8db67b14c0080bde61d6238137c05355ac61e043e75d32b"
+    },
+    {
+      "path": "reports/baselines/oof_predictions.csv",
+      "sha256": "b0ded1e788ac973e14a63c92eb651a26f99953dba7d0f8edffdd582acb7aab02"
+    },
+    {
+      "path": "reports/baselines/summary.csv",
+      "sha256": "ddde4cbc98a8f212e6763a2ddbb8414de8c6254c61f15cb1b4ae7829eaec8006"
+    },
+    {
+      "path": "reports/random_forest/fold_metrics.csv",
+      "sha256": "51397f50e2cc45e5873f9140ca68071538e73b905e35f61d46211fa47b152144"
+    },
+    {
+      "path": "reports/random_forest/oof_predictions.csv",
+      "sha256": "cf3424cc93a6509971420db7eb6d0fdba795e3b16a3fb741ae386c705c3cf0a2"
+    },
+    {
+      "path": "reports/random_forest/summary.csv",
+      "sha256": "bd8ed81f7cee52220d590a9143d2452185604bf5d98e447847d1281880eda2cb"
+    }
+  ],
+  "short_records": [
+    {
+      "path": "reports/notebooks/12_early_stopping/checks.json",
+      "sha256": "3236ae2375a77ab88364342ed5c1ab7edf3dcb2f3481d03e989e622f3130db42"
+    },
+    {
+      "path": "reports/notebooks/12_early_stopping/comparison_fold_metrics.csv",
+      "sha256": "0e6e85047c6e4ebae0afc5ff4bd881c16f3f11eff206811a587e2ea218ae291b"
+    },
+    {
+      "path": "reports/notebooks/12_early_stopping/contrast_summary.csv",
+      "sha256": "74bbf7a2a21dfdf088a3c316e3dd58fed61cf426d32464a738a3958ada5bc014"
+    },
+    {
+      "path": "reports/notebooks/12_early_stopping/documentation_verification.json",
+      "sha256": "f6f3011983f601e982d98b7e7355a11f3f3ab7f2e50921a9c0366b20621192a2"
+    },
+    {
+      "path": "reports/notebooks/12_early_stopping/early_stopping_curves.png",
+      "sha256": "52ed799e1dbbb36dc32104cbe989b135df27cbb41fc0ee8d8960bc96407811e8"
+    },
+    {
+      "path": "reports/notebooks/12_early_stopping/experiment_protocol.json",
+      "sha256": "d25bdcf862435ee6ffc3773eeb055b4101684e12617d63ed3a75bea7eaadd143"
+    },
+    {
+      "path": "reports/notebooks/12_early_stopping/fold_metrics.csv",
+      "sha256": "30fe06a5381820b309e02365a1d7c6538e0f0c3a6d7044378d2588dcab6402f8"
+    },
+    {
+      "path": "reports/notebooks/12_early_stopping/inner_epoch_curves.csv",
+      "sha256": "91f9c08379af7557430ca2d0a54f041a9d042d231520f949f25dc94ca77e334a"
+    },
+    {
+      "path": "reports/notebooks/12_early_stopping/model_comparison.csv",
+      "sha256": "b399b1012c2f0e0655d114267c216e3e9e1bb9a31741aaa875e2abbebd07b725"
+    },
+    {
+      "path": "reports/notebooks/12_early_stopping/model_comparison.png",
+      "sha256": "14d58409eb4ca2d5aa6b8a0e68543aa6e1374940fe3393d4937633b36f0651e5"
+    },
+    {
+      "path": "reports/notebooks/12_early_stopping/nested_splits.json",
+      "sha256": "9cc0f1f319ee2c443f7742407f2c2dac980b44195b59b318c2a7ae606a01bc28"
+    },
+    {
+      "path": "reports/notebooks/12_early_stopping/oof_predictions.csv",
+      "sha256": "77352c8f693609b9b344d438a91fc0fcd273ed8a8bf31977598c1463b94b64ec"
+    },
+    {
+      "path": "reports/notebooks/12_early_stopping/outer_training_curves.csv",
+      "sha256": "680e1ab5f89add6a2d2c47e6369152b17218a3ac84a669e33615ef06c9fd7099"
+    },
+    {
+      "path": "reports/notebooks/12_early_stopping/overfitting_diagnostics.csv",
+      "sha256": "718b8cf9ef6eb202fe8e62808dfa64f29d69cdc4ab4e2dfe655e8b2d74c8d2ce"
+    },
+    {
+      "path": "reports/notebooks/12_early_stopping/paired_fold_differences.csv",
+      "sha256": "5ca517f7e670fde28c40654fe6914a59b6441a366613ffa116043d99243f1b57"
+    },
+    {
+      "path": "reports/notebooks/12_early_stopping/RESULTS.md",
+      "sha256": "4d6347b1cf2b2316e265a6604a4a6c0efb109db55769c953d6c706f63580d72e"
+    },
+    {
+      "path": "reports/notebooks/12_early_stopping/scaler_audit.json",
+      "sha256": "3da8e2e6d98850866acb498bef2d1d05388168d4c60f2272a82ed1aaae211a0b"
+    },
+    {
+      "path": "reports/notebooks/12_early_stopping/selected_epochs.json",
+      "sha256": "93bea3895fab237381528b9821a303f2112f2836e86321ffb5abda83c8b45be3"
+    },
+    {
+      "path": "reports/notebooks/12_early_stopping/stopping_history.csv",
+      "sha256": "76406d624730f31e31a61b4538457b6fa6721c9b021d46c22008ebd8a9bee91e"
+    },
+    {
+      "path": "reports/notebooks/12_early_stopping/summary.csv",
+      "sha256": "4b78933dd4c0bb53322e7987a65cd4243796c663fbf72896767c22067960f023"
+    },
+    {
+      "path": "reports/notebooks/12_early_stopping/training_progress.json",
+      "sha256": "80192991835928acc7d580e165957a8c1681f9e9c83b2ebfac299db01e0bfdc8"
+    },
+    {
+      "path": "reports/notebooks/12_early_stopping/models/es_a_fold_0.npz",
+      "sha256": "4521516ff0126515a4a93e665ab7393535f7bd753c1410a0cb074fafe102b70b"
+    },
+    {
+      "path": "reports/notebooks/12_early_stopping/models/es_a_fold_1.npz",
+      "sha256": "3a0503add5c1f5c006a9f43095a0df9acf999797151aaa021267f0e038afce80"
+    },
+    {
+      "path": "reports/notebooks/12_early_stopping/models/es_a_fold_2.npz",
+      "sha256": "b7b62b0eb84849c54e7e69c304288542436157c493beb9927ad2232df496b97d"
+    },
+    {
+      "path": "reports/notebooks/12_early_stopping/models/es_a_fold_3.npz",
+      "sha256": "28046df83360864362b7989aa098181c92bb312874124265c4f4835746455c29"
+    },
+    {
+      "path": "reports/notebooks/12_early_stopping/models/es_b_fold_0.npz",
+      "sha256": "1916a3bc4e6005357477323f7b47466384680388e6443e15296acadd088b990b"
+    },
+    {
+      "path": "reports/notebooks/12_early_stopping/models/es_b_fold_1.npz",
+      "sha256": "e64ce5e42303e924f982458e345e735fc4135bbc8093247012c8ebf9c65aa946"
+    },
+    {
+      "path": "reports/notebooks/12_early_stopping/models/es_b_fold_2.npz",
+      "sha256": "14e866ad5d29d3993bfd3c71cef53d687fdbaad45bbd4d0c263318000fe889ce"
+    },
+    {
+      "path": "reports/notebooks/12_early_stopping/models/es_b_fold_3.npz",
+      "sha256": "9b07a4976a10c38011442aff6d1756904d58421c3a3db7f1a433737f8518fa35"
+    }
+  ],
+  "features": {
+    "A": [
+      "tree_fraction",
+      "grass_fraction",
+      "shrub_fraction",
+      "built_fraction",
+      "elevation_mean_m",
+      "water_fraction",
+      "distance_to_water_m"
+    ],
+    "B": [
+      "tree_fraction",
+      "grass_fraction",
+      "shrub_fraction",
+      "built_fraction",
+      "elevation_mean_m",
+      "water_fraction",
+      "distance_to_water_m",
+      "vegetation_patch_count",
+      "vegetation_edge_density_m_per_ha",
+      "largest_patch_vegetation_fraction"
+    ]
+  },
+  "vegetation_classes": [
+    1,
+    2,
+    5
+  ],
+  "fixed_choices": [
+    {
+      "outer_fold": 0,
+      "feature_set": "A",
+      "candidate_id": 0,
+      "parameters": {
+        "alpha": 0.0001,
+        "hidden_units": 8,
+        "learning_rate_init": 0.001
+      }
+    },
+    {
+      "outer_fold": 0,
+      "feature_set": "B",
+      "candidate_id": 6,
+      "parameters": {
+        "alpha": 0.01,
+        "hidden_units": 16,
+        "learning_rate_init": 0.001
+      }
+    },
+    {
+      "outer_fold": 1,
+      "feature_set": "A",
+      "candidate_id": 6,
+      "parameters": {
+        "alpha": 0.01,
+        "hidden_units": 16,
+        "learning_rate_init": 0.001
+      }
+    },
+    {
+      "outer_fold": 1,
+      "feature_set": "B",
+      "candidate_id": 0,
+      "parameters": {
+        "alpha": 0.0001,
+        "hidden_units": 8,
+        "learning_rate_init": 0.001
+      }
+    },
+    {
+      "outer_fold": 2,
+      "feature_set": "A",
+      "candidate_id": 2,
+      "parameters": {
+        "alpha": 0.0001,
+        "hidden_units": 16,
+        "learning_rate_init": 0.001
+      }
+    },
+    {
+      "outer_fold": 2,
+      "feature_set": "B",
+      "candidate_id": 4,
+      "parameters": {
+        "alpha": 0.01,
+        "hidden_units": 8,
+        "learning_rate_init": 0.001
+      }
+    },
+    {
+      "outer_fold": 3,
+      "feature_set": "A",
+      "candidate_id": 5,
+      "parameters": {
+        "alpha": 0.01,
+        "hidden_units": 8,
+        "learning_rate_init": 0.01
+      }
+    },
+    {
+      "outer_fold": 3,
+      "feature_set": "B",
+      "candidate_id": 6,
+      "parameters": {
+        "alpha": 0.01,
+        "hidden_units": 16,
+        "learning_rate_init": 0.001
+      }
+    }
+  ],
+  "fixed_parameters": {
+    "activation": "relu",
+    "solver": "adam",
+    "loss": "squared_error",
+    "batch_size": 64,
+    "shuffle": true,
+    "early_stopping": false,
+    "max_iter": 1,
+    "tol": 0.0,
+    "n_iter_no_change": 301
+  },
+  "seed": 42,
+  "max_epochs": 300,
+  "patience": 50,
+  "reference_patience": 20,
+  "new_patience_values_tried": [
+    50
+  ],
+  "min_delta_mae_c": 0.001,
+  "stopping": "Accept score < last accepted best - min_delta; otherwise increment wait; stop when wait >= patience",
+  "monitor": "Equal-weight mean of three inner spatial validation MAEs at the same epoch",
+  "refit": "Fresh network on all outer training IDs for the accepted best epoch; no outer monitoring",
+  "network_fits": 32,
+  "maximum_epoch_updates": 9600,
+  "new_network_parameter_search": false,
+  "contrasts": [
+    [
+      "p50_a",
+      "p20_a"
+    ],
+    [
+      "p50_b",
+      "p20_b"
+    ],
+    [
+      "p50_a",
+      "nn_a"
+    ],
+    [
+      "p50_b",
+      "nn_b"
+    ],
+    [
+      "p50_b",
+      "p50_a"
+    ],
+    [
+      "p50_a",
+      "ols_a"
+    ],
+    [
+      "p50_b",
+      "ols_b"
+    ],
+    [
+      "p50_a",
+      "rf_a"
+    ],
+    [
+      "p50_b",
+      "rf_b"
+    ]
+  ],
+  "primary_score": "Equal-fold mean outer MAE",
+  "python_version": "3.12.15",
+  "sklearn_version": "1.9.1",
+  "blas_threads": 1,
+  "scope": "Exploratory follow-up on previously examined development data; final holdout excluded"
+}

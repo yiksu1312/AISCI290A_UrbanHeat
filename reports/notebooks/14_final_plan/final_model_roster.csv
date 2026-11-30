@@ -1,0 +1,8 @@
+final_model_id,family,feature_set,training_rule
+mean,Mean baseline,None,Training-target mean
+ols_a,OLS,A,Ordinary least squares with an intercept
+ols_b,OLS,B,Ordinary least squares with an intercept
+rf_a,Random Forest,A,Select from the existing eight settings
+rf_b,Random Forest,B,Select from the existing eight settings
+nn_a,Small neural network,A,"Select settings, then use patience 50"
+nn_b,Small neural network,B,"Select settings, then use patience 50"

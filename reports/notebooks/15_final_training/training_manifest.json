@@ -1,0 +1,104 @@
+{
+  "stage": "final_development_selection_and_refit_complete",
+  "date": "2026-11-30",
+  "protocol_sha256": "855c018009bbf372208c5114beab9b7110a66b39a475a7f72b67ee110c899aac",
+  "selection_sha256": "bec631e1f5ea40c9337ab878b7a2ef2d6a91da4a85a5fa65979ced73f65fbdd7",
+  "run_setup": {
+    "protocol_sha256": "855c018009bbf372208c5114beab9b7110a66b39a475a7f72b67ee110c899aac",
+    "code_sha256": "c9eee467b143d2342f2265fc0a243ff187c3199e4c7c5d13e4b98aa9f64ad36c",
+    "python_version": "3.12.15",
+    "sklearn_version": "1.9.1",
+    "numpy_version": "2.5.4",
+    "pandas_version": "2.3.3",
+    "joblib_version": "1.6.0",
+    "development_rows": 1380,
+    "rf_tuning_fits": 64,
+    "nn_tuning_fits": 64,
+    "final_fits": 7,
+    "final_holdout_read": false
+  },
+  "checks": {
+    "training_rows_per_final_model": 1380,
+    "rf_tuning_fits": 64,
+    "nn_tuning_fits": 64,
+    "final_fits": 7,
+    "total_fits": 135,
+    "nn_epoch_updates": 19303,
+    "all_64_tuning_nn_scalers_checked": true,
+    "spatial_ids_and_gaps_checked": true,
+    "seven_serialized_models_reproduce_predictions": true,
+    "mean_and_ols_and_nn_predictions_checked": true,
+    "prior_notebook_and_experiment_files_unchanged": 213,
+    "final_holdout_read": false,
+    "final_holdout_evaluated": false
+  },
+  "models": [
+    {
+      "model": "mean",
+      "path": "reports/notebooks/15_final_training/models/mean.joblib",
+      "sha256": "d1aeef0b8877b4d3c828375107c8d69eabc92b72e365179861df260f32cbf014"
+    },
+    {
+      "model": "ols_a",
+      "path": "reports/notebooks/15_final_training/models/ols_a.joblib",
+      "sha256": "3a1d7c2ccf304f8c5f643207ba33d6460c109fc8d85998d363cf854675334575"
+    },
+    {
+      "model": "ols_b",
+      "path": "reports/notebooks/15_final_training/models/ols_b.joblib",
+      "sha256": "817a772bb7ce750ba0c1cf92501f5e6ffc0f7ac7efe062afbdded5456c1462e3"
+    },
+    {
+      "model": "rf_a",
+      "path": "reports/notebooks/15_final_training/models/rf_a.joblib",
+      "sha256": "02822a1ca2bdf4f73581d8c110b09fc55a869a645cafc03bd929e50fac5a32a0"
+    },
+    {
+      "model": "rf_b",
+      "path": "reports/notebooks/15_final_training/models/rf_b.joblib",
+      "sha256": "157975f3c39e6cce1f62d46f842ccf056fb529aa2e0226ae079993a7a48c364c"
+    },
+    {
+      "model": "nn_a",
+      "path": "reports/notebooks/15_final_training/models/nn_a.joblib",
+      "sha256": "1eca1818a75a2edfdbd2e2cdb24d0eaf36f074a2fc0171a91f31db8e1f2d88a9"
+    },
+    {
+      "model": "nn_b",
+      "path": "reports/notebooks/15_final_training/models/nn_b.joblib",
+      "sha256": "da1d9cc33a33e72719539b71e08e613544e95d207ad05c5be232c6266a1d1212"
+    }
+  ],
+  "output_sha256": {
+    "reports/notebooks/15_final_training/checks.json": "93848c3d19be27c729c02625d5f473bedc5f159110391d2785db756f04b25205",
+    "reports/notebooks/15_final_training/development_fit_predictions.csv": "bf3cfb3fc72816428191c78774544c937c2b54d94a40db649eb6ffc3a950ae40",
+    "reports/notebooks/15_final_training/development_training_ids.csv": "15ff427816db9603bc54c430c59ea3f13a6890eab5ec3490e27648377fd85691",
+    "reports/notebooks/15_final_training/final_fit_summary.csv": "ac2d829ba05fbb83ff669e90fe9d17ab378fda2bdf88f935d79f14e6148979e7",
+    "reports/notebooks/15_final_training/final_model_choices.json": "bec631e1f5ea40c9337ab878b7a2ef2d6a91da4a85a5fa65979ced73f65fbdd7",
+    "reports/notebooks/15_final_training/final_nn_training_curves.csv": "d1fd4ef45076bcdbf9c1cd9dbf191ba4b833fbf30043928de3fc7092fe9f6c78",
+    "reports/notebooks/15_final_training/final_nn_training_curves.png": "5fbffd3cdec322668197b507b678d0e85ecaa97742476eb3324b6bbe108f40ff",
+    "reports/notebooks/15_final_training/models/mean.joblib": "d1aeef0b8877b4d3c828375107c8d69eabc92b72e365179861df260f32cbf014",
+    "reports/notebooks/15_final_training/models/nn_a.joblib": "1eca1818a75a2edfdbd2e2cdb24d0eaf36f074a2fc0171a91f31db8e1f2d88a9",
+    "reports/notebooks/15_final_training/models/nn_b.joblib": "da1d9cc33a33e72719539b71e08e613544e95d207ad05c5be232c6266a1d1212",
+    "reports/notebooks/15_final_training/models/ols_a.joblib": "3a1d7c2ccf304f8c5f643207ba33d6460c109fc8d85998d363cf854675334575",
+    "reports/notebooks/15_final_training/models/ols_b.joblib": "817a772bb7ce750ba0c1cf92501f5e6ffc0f7ac7efe062afbdded5456c1462e3",
+    "reports/notebooks/15_final_training/models/rf_a.joblib": "02822a1ca2bdf4f73581d8c110b09fc55a869a645cafc03bd929e50fac5a32a0",
+    "reports/notebooks/15_final_training/models/rf_b.joblib": "157975f3c39e6cce1f62d46f842ccf056fb529aa2e0226ae079993a7a48c364c",
+    "reports/notebooks/15_final_training/nn_candidate_scores.csv": "2f97cc0e46fc995be559f9dd5d408dda6ff2b4d5f47d59969a52375963eb3172",
+    "reports/notebooks/15_final_training/nn_duration_selection.png": "bafef4037b5adb99db7da342f9ce620f97d3fd1e62ad79077c5c9cfc6773cf41",
+    "reports/notebooks/15_final_training/nn_scaler_audit.json": "0fe02ec80d18001989bd01963a73501d03c048ff329d8290489b9b6b0dd40ce7",
+    "reports/notebooks/15_final_training/nn_selected_durations.csv": "e28484cfe13dd5551c04f4823288eb9ad288e0695e5dccb2a187bc938967e340",
+    "reports/notebooks/15_final_training/nn_selected_epoch_history.csv": "ca93bbfbd75623a57ccd41d2baa971764d46fc8340c6ef503919ec900ad3e8e5",
+    "reports/notebooks/15_final_training/nn_stopping_history.csv": "1a196da48408b0b0f34f889a84f762a560b16194437cbe66df53bcd4680ae593",
+    "reports/notebooks/15_final_training/nn_tuning_epoch_history.csv": "6571e05bdc06aba946cba196a960695c0e51ac871e929f172f03df9ef1257dc7",
+    "reports/notebooks/15_final_training/nn_tuning_fold_scores.csv": "b6257cf7310c19b1eea4c9bc8c854fc8e34f37df5a5feda51970e2be12248957",
+    "reports/notebooks/15_final_training/ols_coefficients_original_units.csv": "1e691394a9dc4645cb93c50d03285ef24c8271296d602ce3eb964fffbeec0c8e",
+    "reports/notebooks/15_final_training/prior_artifacts_before.json": "026554b1e19557a6e980ac67a49e76eabe90a9e3cf66a47da73c0306922c0e04",
+    "reports/notebooks/15_final_training/rf_candidate_scores.csv": "37f828edc818ad21d6ce7a9988be868c5b11277332cd20cbf270e58474d9a752",
+    "reports/notebooks/15_final_training/rf_tuning_fold_scores.csv": "c6422edf12d48983af64f69ea0457a3f8e5bb385f8d3150e4b8565c9f0c33a39",
+    "reports/notebooks/15_final_training/run_setup.json": "82fb0d0a24c283b2432914d1007bc8b35eaf0f3ba7a39628a44399fa541f3136",
+    "reports/notebooks/15_final_training/selection_fold_counts.csv": "f34e09b9fbfabf730a7e6c2a0fc2ab9fdec506487c0ca4e5ba23824ec61b74df",
+    "reports/notebooks/15_final_training/training_fit_metrics.csv": "193f7102d3b5d9d520d11b5d0b53c4d84839011fe2090c4d963ff7948b114b2e",
+    "reports/notebooks/15_final_training/training_progress.json": "194a2d755a21f96a96121f76ba049e58df5b6eaf87a7b790fac421a2a86d2949"
+  }
+}

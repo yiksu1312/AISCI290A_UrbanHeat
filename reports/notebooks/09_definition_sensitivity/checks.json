@@ -1,0 +1,14 @@
+{
+  "fixed_cohort_grids": 629,
+  "both_definition_layouts_verified": true,
+  "original_features_and_pair_ids_reproduced": true,
+  "original_48_quality_summaries_reproduced": true,
+  "all_96_summaries_reported": true,
+  "fixed_pair_eligibility_matches_actual_candidates": true,
+  "calipers_geography_contrasts_nonreuse_checked": true,
+  "saved_selections_unchanged_after_temperatures": true,
+  "zero_pair_means_missing": true,
+  "raw_labels_development_and_original_pairs_unchanged": true,
+  "prediction_models_refitted": false,
+  "final_holdout_loaded": false
+}

@@ -1,0 +1,11 @@
+# Final offline workflow; Python 3.12.15
+joblib==1.6.0
+matplotlib==3.11.2
+numpy==2.5.4
+pandas==2.3.3
+pyproj==3.8.0
+rasterio==1.5.2
+scikit-learn==1.9.1
+scipy==1.18.1
+shapely==2.2.0
+threadpoolctl==3.8.0

@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-22",
+  "full_training_receipt": "reports/notebooks/execution_verification_10.json",
+  "changes_after_full_run": "Added recorded-result Markdown and reran only the report writer on saved verified tables.",
+  "feature_and_training_code_unchanged": true,
+  "saved_notebook_outputs_unchanged": true,
+  "report_writer_executed": true,
+  "additional_model_fits": 0,
+  "all_other_experiment_outputs_unchanged": true,
+  "final_holdout_read": false,
+  "report_writer_stdout": "Saved complete scores, all contrasts, and checks. Original inputs are unchanged."
+}

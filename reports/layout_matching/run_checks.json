@@ -1,0 +1,16 @@
+{
+  "development_grids": 1380,
+  "zero_vegetation_grids": 751,
+  "positive_vegetation_grids": 629,
+  "pair_selection_sha256": "677969eb3fbf880e73249fcc5fcb70161fc0200cebd22fe5bd1b77af10d5eb22",
+  "saved_pairs_unchanged_after_temperature": true,
+  "development_input_unchanged": true,
+  "maximum_covariate_gap_fraction": 1.0,
+  "holdout_loaded": false,
+  "temperature_used_to_select_pairs": false,
+  "code_sha256": {
+    "src/layout_matching.py": "d343cde8e415b2376196ee4fa5681f4085031cb3a1f84b331349564d403647c6",
+    "src/layout_matching_reports.py": "ad70d4a01002f88cd1fbc0c54d1062ab0a4e1669236d8e5658ebbd255a3d4859",
+    "run.py": "efd9964ef115770df34acb073257143d8a39bf4d3d1e3d68871891f4e5a5e96b"
+  }
+}

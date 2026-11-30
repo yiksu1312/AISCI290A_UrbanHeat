@@ -1,0 +1,10 @@
+{
+  "date": "2026-11-22",
+  "full_execution_receipt": "reports/notebooks/execution_verification_12.json",
+  "post_execution_changes": "Added recorded-result Markdown; clarified curve provenance; reran report writer on saved tables.",
+  "training_and_scoring_code_unchanged": true,
+  "all_notebook_outputs_unchanged": true,
+  "all_other_stage_artifacts_unchanged": true,
+  "additional_model_fits": 0,
+  "final_holdout_read": false
+}

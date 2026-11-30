@@ -1,0 +1,124 @@
+{
+  "stage": "first_development_cv_models_complete",
+  "inputs": [
+    {
+      "path": "data/processed/study/development.csv",
+      "sha256": "e1768dd95c240fbc8711f41aa29219f1b11b8f8f5044b1cc8669add41c216396"
+    },
+    {
+      "path": "data/processed/study/feature_sets.json",
+      "sha256": "8b1d3bdbcacf143ab2612e6ce8078a638b447828265407bf6293bd04fdfe3962"
+    },
+    {
+      "path": "data/processed/study/cv_splits.json",
+      "sha256": "2657932538d4f272f95de22537fdda732caedbb7639c8131d9c2ed8c9c72865e"
+    },
+    {
+      "path": "data/processed/study/geography_lock.json",
+      "sha256": "832e5484320af81261edef6f06cc2ffc147eb599658f43effa03f4eeee17e374"
+    },
+    {
+      "path": "data/processed/study/pretraining_manifest.json",
+      "sha256": "08a4a52b2d3b6e7d319ff6895a45c87a09d5fb83249b3d0bcbf8454ac9ebbcfb"
+    }
+  ],
+  "code_and_environment": [
+    {
+      "path": "run.py",
+      "sha256": "61704764fb74b088eb69fd2c91454f914eccb37d79c44e8d46e8a371665592db"
+    },
+    {
+      "path": "src/baselines.py",
+      "sha256": "f5a3f35b96ca6a29890e1f4c7b8cbaa4d44dd95cbbcb594e93e1d957e9e693ab"
+    },
+    {
+      "path": "src/baseline_reports.py",
+      "sha256": "6ebbf0568d04cfe344d8a71df6f8419685d37fbd829d531e68ac479c014cf2d9"
+    },
+    {
+      "path": "src/features.py",
+      "sha256": "88610bb5a944b88b7b0d8f34382ce69bca83e99f7d265cfce7cd8a5abd9c8f45"
+    },
+    {
+      "path": "src/spatial_split.py",
+      "sha256": "83e770968d336f634847950ba848cd8e369bd7d3693e55b4e2cf083a125e393e"
+    },
+    {
+      "path": "src/common.py",
+      "sha256": "2fea14b158592cca7c7434c4c58328132efefd40195a8762cec034fcf7b040f8"
+    },
+    {
+      "path": "configs/baselines.yaml",
+      "sha256": "206c8d3b5ce6301c4138425d81a3857f2329995a9999b980f3b07dbd36707c58"
+    },
+    {
+      "path": "requirements-lock.txt",
+      "sha256": "12c51c41975b8ce43c98d49a8894e890617eb1091cc1c6bae54caa3d9ebce91d"
+    }
+  ],
+  "python_version": "3.12.15",
+  "sklearn_version": "1.9.1",
+  "outputs": [
+    {
+      "path": "reports/baselines/fold_metrics.csv",
+      "sha256": "c0c76227dacc6f5da8db67b14c0080bde61d6238137c05355ac61e043e75d32b"
+    },
+    {
+      "path": "reports/baselines/oof_predictions.csv",
+      "sha256": "b0ded1e788ac973e14a63c92eb651a26f99953dba7d0f8edffdd582acb7aab02"
+    },
+    {
+      "path": "reports/baselines/coefficients.csv",
+      "sha256": "f71e90134c8cbbea1c4823f585107ffce343fbb7eb7b87010e608f3f5f2aa91c"
+    },
+    {
+      "path": "reports/baselines/summary.csv",
+      "sha256": "ddde4cbc98a8f212e6763a2ddbb8414de8c6254c61f15cb1b4ae7829eaec8006"
+    },
+    {
+      "path": "reports/baselines/paired_fold_differences.csv",
+      "sha256": "8651104b4ee03096f4d20c3d69535dcf1e06b9cfe57d4d23ad43bf061b02b351"
+    },
+    {
+      "path": "reports/baselines/fit_audit.json",
+      "sha256": "8303e318f3497aa6350e27b014d41a97be2b01a1f508337293316433deae9674"
+    },
+    {
+      "path": "reports/baselines/experiment_protocol.json",
+      "sha256": "7a1a17ea386eadf098877c8279bd0cc0c926f7d4ece35ccf0fb6c668dfb85db0"
+    },
+    {
+      "path": "reports/baselines/RESULTS.md",
+      "sha256": "a61a3ad1d8929b989344bfa2f2d20840f6162e842f0c11bd1de824e343b16104"
+    },
+    {
+      "path": "reports/baselines/cv_comparison.png",
+      "sha256": "7604de651c090e3478d324d4c395a95dbc560b334b8f37b2f4ac3d96aaec8725"
+    },
+    {
+      "path": "reports/baselines/oof_predictions.png",
+      "sha256": "4ae062fbcedff426b645c5a1e142209f00d52ca535c78bc0b25363b7a18eb67e"
+    },
+    {
+      "path": "reports/baselines/oof_error_maps.png",
+      "sha256": "65e3fb4851169644b0c6a170e0db89bbf2cec04e5512bcb81ab21aea4fdb7054"
+    },
+    {
+      "path": "reports/baselines/lesson_grid_predictions.csv",
+      "sha256": "cc6a0cb80637dac604d3aa47ca0dd8aea4625845ec5414357bf03b311bf6ebc2"
+    },
+    {
+      "path": "reports/baselines/lesson_feature_contributions.csv",
+      "sha256": "36134b776825b65e59c28aa167cbed29ca62c8fc591a6ec2e21aa65c712c903a"
+    }
+  ],
+  "holdout_read": false,
+  "hyperparameter_search_performed": false,
+  "n_fits": 12,
+  "n_oof_rows_per_model": 1380,
+  "checks": {
+    "same_validation_rows_and_targets": true,
+    "each_development_grid_predicted_once_per_model": true,
+    "scalers_and_mean_baselines_checked_against_training_rows": true
+  }
+}

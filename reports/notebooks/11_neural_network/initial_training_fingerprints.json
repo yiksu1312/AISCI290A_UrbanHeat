@@ -1,0 +1,33 @@
+{
+  "initial_run": "All 200 networks and scoring/check cells completed; plotting failed on string formatting.",
+  "repair": "Fixed escaped newlines in figure title and report writer; no modeling/protocol change.",
+  "network_fits_before_verification_rerun": 200,
+  "outputs": {
+    "candidate_grid.csv": "233a5b745b5118deb5082bc3441b2d1f33a88ef1da7584708c9548c852016e2f",
+    "candidate_scores.csv": "0abc8621daabb8169e4ce0ed049ba8b1781f6e4b2121e8dc3e3bef6b008db087",
+    "comparison_fold_metrics.csv": "872c4415b598a7088374f15a06b346e4c2c0266230d912562712139a95f4324e",
+    "contrast_summary.csv": "77690e92d5cecf43b9c4e2f57160afa2780b30e3ea13d0bd1146d86335884f95",
+    "experiment_protocol.json": "ad9a1280b1adb759999206663e81c8e673d4b1778925eb1704f2b9117a5fbb37",
+    "fold_metrics.csv": "8ec5c4d469df2f7b9b3f9842eaec642215277d4d21f1bf9e159840cd79dd2fe2",
+    "inner_epoch_curves.csv": "237361dc6483c766aba800b6025ccff0a9f8810e6b9605529d6db99d981cb258",
+    "inner_fold_scores.csv": "8528a13b737d076d4d49252e4c8b3b6a40d665bf2e65fc5371c380908f11321f",
+    "model_comparison.csv": "3ca8d21b42ad4fbc1ba21f28504bf84a31b1a8edeffdc0619e07f74e428d3eff",
+    "nested_splits.json": "9cc0f1f319ee2c443f7742407f2c2dac980b44195b59b318c2a7ae606a01bc28",
+    "network_capacity.csv": "6105c9685e5380864813f5dc03d25d652c7686b4d8e0e95d45ec16ca9f1a2c2c",
+    "oof_predictions.csv": "78e02e47568aa57d2bd72ede02aeb0f36b4e90cdec436dbfe4ec4896c7e6111c",
+    "outer_training_curves.csv": "6e495ff655a6f01f41f6a0a9ba73b280eea81299ba7476e7d2cfbbfba3513a48",
+    "paired_fold_differences.csv": "cd0268ad72f11eb3367d4aa37ef9d73f67d2cad2ba71a61d16342419519edb1c",
+    "scaler_audit.json": "dbfd844bb40fd2f0866f2c0ae655567d164035c49e32e15549d1ccbad8778cba",
+    "selected_parameters.json": "ea8c080cd269bc202925c9df1927c5d14780b7b7c3d2e4f70a253d0fc6fdf9cf",
+    "summary.csv": "6cf8226420cfb508d959287c357cd3423f7f8b35f956da3aaaf44594fe1ccfc6",
+    "training_progress.json": "cb8267a50f8c335e1d9403c2ea84f260d42f17934eca475cd68655749700038d",
+    "models/nn_a_fold_0.npz": "f0ba71c25f32cbe23546f60d64465e748104e5ac9e885f6111254f4a75137e16",
+    "models/nn_a_fold_1.npz": "4c9b8cebfb070a5cc23553fffd90265a060a209b8135b5e9583d2a2f68dbe86c",
+    "models/nn_a_fold_2.npz": "2d0eb640a5f4222d7266110abacffb9e2f42768a711eb6c565edfc04d1e4bd0a",
+    "models/nn_a_fold_3.npz": "22482988df6e13f67ba839bc49e33fbb6a0e7b988e1dde09255aacb2684fc3f5",
+    "models/nn_b_fold_0.npz": "98e4a62a9a8ee8b04c7b37f5f66dfbfa3542d12c83ecbcffdedbfbc407c8c04e",
+    "models/nn_b_fold_1.npz": "e3d542e1f236915db51b5b51aaa852d55c53b81bb972f42c9791334e7642f712",
+    "models/nn_b_fold_2.npz": "ab565f1fd0f06c67bec8ab94568531931093e064be17f97a63cceafdb3e9f00f",
+    "models/nn_b_fold_3.npz": "0f0de6b24c5bdd2da813f4e83f31cc02e6f9fd7d868363710eb327da2a6cefcd"
+  }
+}

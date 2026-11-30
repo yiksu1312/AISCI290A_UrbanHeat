@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "unit_tests_passed": 28,
+  "pip_check": "No broken requirements found",
+  "working_directory": "C:\\Users\\giorg",
+  "holdout_file_open_guard_active": true,
+  "network_disabled": true,
+  "same_five_output_hashes": true,
+  "maximum_prediction_reconstruction_error_c": 8.756302349866019e-10,
+  "clean_environment_install_test": false
+}

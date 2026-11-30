@@ -1,0 +1,13 @@
+{
+  "notebook": "16_Final_Holdout_Evaluation.ipynb",
+  "code_cells": 11,
+  "seconds": 9.44,
+  "errors": 0,
+  "holdout_read_authorized": true,
+  "holdout_evaluated": true,
+  "fit_methods_blocked": true,
+  "new_model_fits": 0,
+  "external_python_network_blocked": true,
+  "protected_files_unchanged": 405,
+  "protected_inputs_include_holdout_and_seven_models": true
+}

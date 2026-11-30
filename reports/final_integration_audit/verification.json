@@ -1,0 +1,80 @@
+{
+  "date": "2026-11-30",
+  "passed": true,
+  "scope": "Final fixed-parameter workflow from cached raw rasters; no new source download or tuning",
+  "script": "urban_heat.py",
+  "script_sha256": "b8c0a5a116d976a77fb48f25e9959f8d611d8afc39c482a27d465a769473f163",
+  "notebooks_retained": 17,
+  "notebook_code_cells_and_outputs_unchanged": 171,
+  "notebook_schema_validation": "passed",
+  "original_protected_non_notebook_files_unchanged": 389,
+  "original_training_and_holdout_artifact_hashes": "passed",
+  "original_model_files_unchanged": 7,
+  "frozen_model_choices_identical": true,
+  "existing_environment_run": {
+    "city_grids": 1731,
+    "development_grids": 1380,
+    "holdout_grids": 308,
+    "quality_excluded": 3,
+    "gap_grids": 40,
+    "final_models_fitted": 7,
+    "nn_epochs": {
+      "A": 25,
+      "B": 78
+    },
+    "new_parameter_search": false,
+    "model_reload_predictions_checked": true,
+    "reference_comparison_requested": true,
+    "reference_comparison": {
+      "development_features_max_abs_difference": 0.0,
+      "holdout_features_max_abs_difference": 0.0,
+      "development_predictions_max_abs_difference_c": 7.105427357601002e-15,
+      "holdout_predictions_max_abs_difference_c": 7.105427357601002e-15
+    },
+    "seconds": 10.04
+  },
+  "clean_environment_run": {
+    "city_grids": 1731,
+    "development_grids": 1380,
+    "holdout_grids": 308,
+    "quality_excluded": 3,
+    "gap_grids": 40,
+    "final_models_fitted": 7,
+    "nn_epochs": {
+      "A": 25,
+      "B": 78
+    },
+    "new_parameter_search": false,
+    "model_reload_predictions_checked": true,
+    "reference_comparison_requested": true,
+    "reference_comparison": {
+      "development_features_max_abs_difference": 0.0,
+      "holdout_features_max_abs_difference": 0.0,
+      "development_predictions_max_abs_difference_c": 7.105427357601002e-15,
+      "holdout_predictions_max_abs_difference_c": 7.105427357601002e-15
+    },
+    "seconds": 10.27
+  },
+  "clean_environment": {
+    "python": "3.12.15",
+    "executable": "C:\\Users\\giorg\\Desktop\\290A\\Project2_UrbanHeat\\.venv-final-check\\Scripts\\python.exe",
+    "isolated_environment": true,
+    "external_network_blocked": true,
+    "entrypoint": "urban_heat.py",
+    "starting_point": "cached source rasters and city boundary",
+    "clean_install": "requirements-final.txt constrained by requirements-lock.txt"
+  },
+  "pip_check": "No broken requirements found.",
+  "independent_metric_recalculation": "passed",
+  "two_runs_identical_files": [
+    "development.csv",
+    "holdout.csv",
+    "cv_splits.json",
+    "holdout_metrics.csv",
+    "holdout_predictions.csv",
+    "layout_comparison.csv",
+    "grid_layout_error_changes.csv"
+  ],
+  "figure_review": "Study map, model comparison, residual maps and layout-change maps inspected for readable labels and color scales.",
+  "historical_notebook_hash_note": "Original Markdown snapshots retained; old manifests were not rewritten. Use the final script for fresh reproduction."
+}

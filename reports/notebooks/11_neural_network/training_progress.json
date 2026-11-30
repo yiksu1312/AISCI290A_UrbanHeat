@@ -1,0 +1,7 @@
+{
+  "networks_completed": 200,
+  "networks_expected": 200,
+  "epoch_updates_completed": 60000,
+  "last_outer_fold": 3,
+  "last_feature_set": "B"
+}

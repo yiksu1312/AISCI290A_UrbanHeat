@@ -1,0 +1,7 @@
+profile,metric,original_pairs,still_eligible,contrast_still_met
+relaxed,largest_patch_vegetation_fraction,27,14,16
+relaxed,vegetation_edge_density_m_per_ha,19,7,8
+relaxed,vegetation_patch_count,9,0,1
+strict,largest_patch_vegetation_fraction,6,4,4
+strict,vegetation_edge_density_m_per_ha,4,2,2
+strict,vegetation_patch_count,2,0,0

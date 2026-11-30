@@ -1,0 +1,25 @@
+{
+  "development_rows": 1380,
+  "vegetation_classes": [
+    1,
+    2,
+    5
+  ],
+  "network_fits": 32,
+  "epoch_updates": 3252,
+  "maximum_epoch_updates": 9600,
+  "only_patience_changed": true,
+  "reference_patience": 20,
+  "new_patience": 50,
+  "training_only_scalers_verified": 32,
+  "same_outer_and_inner_spatial_splits": true,
+  "fixed300_and_patience20_training_prefixes_reproduced": true,
+  "stopping_replay_checked": true,
+  "unchanged_selected_epochs_reproduce_outer_predictions": true,
+  "outer_prediction_ids_targets_and_scores_checked": true,
+  "saved_numpy_predictions_match": true,
+  "all_declared_contrasts_reported": true,
+  "previous_artifacts_unchanged": true,
+  "final_holdout_read": false,
+  "full_development_refit": false
+}

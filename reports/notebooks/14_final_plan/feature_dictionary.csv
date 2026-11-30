@@ -1,0 +1,11 @@
+variable,used_in,meaning
+tree_fraction,A and B,Tree area fraction
+grass_fraction,A and B,Grass area fraction
+shrub_fraction,A and B,Shrub/scrub area fraction
+built_fraction,A and B,Built-up area fraction
+elevation_mean_m,A and B,Mean elevation (meters)
+water_fraction,A and B,Water area fraction
+distance_to_water_m,A and B,"Distance to mapped water (meters; capped at 3,000)"
+vegetation_patch_count,B only,Number of separate vegetation patches
+vegetation_edge_density_m_per_ha,B only,Internal vegetation edge length per hectare
+largest_patch_vegetation_fraction,B only,Largest patch area / total vegetation area

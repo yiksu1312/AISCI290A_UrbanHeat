@@ -1,0 +1,90 @@
+[
+  {
+    "outer_fold": 0,
+    "model": "rf_a",
+    "candidate_id": 4,
+    "parameters": {
+      "max_depth": null,
+      "max_features": 0.7,
+      "min_samples_leaf": 2
+    },
+    "inner_mean_mae_c": 1.8291199296589824
+  },
+  {
+    "outer_fold": 0,
+    "model": "rf_b",
+    "candidate_id": 0,
+    "parameters": {
+      "max_depth": 6,
+      "max_features": 0.7,
+      "min_samples_leaf": 2
+    },
+    "inner_mean_mae_c": 1.8620891904399475
+  },
+  {
+    "outer_fold": 1,
+    "model": "rf_a",
+    "candidate_id": 1,
+    "parameters": {
+      "max_depth": 6,
+      "max_features": 0.7,
+      "min_samples_leaf": 8
+    },
+    "inner_mean_mae_c": 1.7910513549360783
+  },
+  {
+    "outer_fold": 1,
+    "model": "rf_b",
+    "candidate_id": 0,
+    "parameters": {
+      "max_depth": 6,
+      "max_features": 0.7,
+      "min_samples_leaf": 2
+    },
+    "inner_mean_mae_c": 1.850826825744739
+  },
+  {
+    "outer_fold": 2,
+    "model": "rf_a",
+    "candidate_id": 0,
+    "parameters": {
+      "max_depth": 6,
+      "max_features": 0.7,
+      "min_samples_leaf": 2
+    },
+    "inner_mean_mae_c": 1.9381120822770217
+  },
+  {
+    "outer_fold": 2,
+    "model": "rf_b",
+    "candidate_id": 0,
+    "parameters": {
+      "max_depth": 6,
+      "max_features": 0.7,
+      "min_samples_leaf": 2
+    },
+    "inner_mean_mae_c": 1.98859531100738
+  },
+  {
+    "outer_fold": 3,
+    "model": "rf_a",
+    "candidate_id": 0,
+    "parameters": {
+      "max_depth": 6,
+      "max_features": 0.7,
+      "min_samples_leaf": 2
+    },
+    "inner_mean_mae_c": 2.349469628070248
+  },
+  {
+    "outer_fold": 3,
+    "model": "rf_b",
+    "candidate_id": 0,
+    "parameters": {
+      "max_depth": 6,
+      "max_features": 0.7,
+      "min_samples_leaf": 2
+    },
+    "inner_mean_mae_c": 2.471345791479776
+  }
+]

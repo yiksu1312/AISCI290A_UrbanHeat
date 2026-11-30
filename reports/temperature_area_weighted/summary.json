@@ -1,0 +1,138 @@
+{
+  "computed_at_utc": "2026-11-17T00:17:37.766633+00:00",
+  "source_scene": "LC08_L2SP_041036_20250615_02_T1",
+  "source_datetime": "2025-06-15T18:27:58.491521Z",
+  "geometry": {
+    "crs": "EPSG:32611",
+    "requested_bbox_wgs84": [
+      -117.83,
+      33.67,
+      -117.77,
+      33.72
+    ],
+    "pilot_bounds": [
+      423000,
+      3725700,
+      428700,
+      3731700
+    ],
+    "context_bounds": [
+      422100,
+      3724800,
+      429600,
+      3732600
+    ],
+    "grid_size_m": 300,
+    "context_buffer_m": 900
+  },
+  "native_transform": [
+    30.0,
+    0.0,
+    422085.0,
+    0.0,
+    -30.0,
+    3732615.0
+  ],
+  "inputs": [
+    {
+      "path": "data/raw/landsat/LC08_L2SP_041036_20250615_02_T1/ST_B10.tif",
+      "sha256": "ad28d2509438ae6e0f540254a1edfe87595252effc3161df45a0cb07423eb875"
+    },
+    {
+      "path": "data/raw/landsat/LC08_L2SP_041036_20250615_02_T1/QA_PIXEL.tif",
+      "sha256": "5c3165e64056ca70fa1915076fb6d94d0a934c4f0a1976d67c0a32ab52011ca8"
+    },
+    {
+      "path": "data/raw/landsat/LC08_L2SP_041036_20250615_02_T1/QA_RADSAT.tif",
+      "sha256": "c8c89d8b5d47b45767f7f26b02048eca2babfb26eb5fd450522470c2c84e46ae"
+    }
+  ],
+  "implementation_sha256": "be38902cd8e471da22060261cdde15d272ebd44cc9b3014a93094541617046eb",
+  "target_table": {
+    "path": "data/processed/pilot_grid_temperature.csv",
+    "sha256": "eb47582625aff20250be7d0f522cc5221ead290ade496ee011a51c5060caf1b5",
+    "temperature_column": "lst_mean_c",
+    "coverage_column": "lst_valid_area_fraction"
+  },
+  "grid_count": 380,
+  "coverage_threshold": 0.8,
+  "coverage_eligible_grids": 380,
+  "grids_with_incomplete_valid_area": 4,
+  "minimum_valid_area_fraction": 0.9925,
+  "total_grid_area_m2": 34200000.0,
+  "total_valid_area_m2": 34198200.0,
+  "total_invalid_area_m2": 1800.0,
+  "independent_check": {
+    "method": "Independent 15 m equal-area bookkeeping pieces; no new temperature raster",
+    "grid_count": 380,
+    "maximum_mean_error_c": 2.842170943040401e-14,
+    "passed": true
+  },
+  "study_area_partition_check_passed": true,
+  "temperature_formula": "DN * 0.00341802 + 149 - 273.15 (float64)",
+  "qa_rule": "DN > 0; QA_PIXEL bits 0..5 clear; QA_RADSAT == 0; water retained",
+  "mean_formula": "sum(temperature_c * valid_overlap_area_m2) / sum(valid_overlap_area_m2)",
+  "zero_valid_area_rule": "Blank/NaN mean; coverage 0; ineligible; never replace with zero temperature",
+  "examples": {
+    "C": {
+      "grid_id": "utm11n_423000_3725700_300",
+      "easting_min": 423000,
+      "northing_min": 3725700,
+      "grid_area_m2": 90000.0,
+      "lst_mean_c": 43.36567336130002,
+      "lst_valid_area_m2": 90000.0,
+      "lst_invalid_area_m2": 0.0,
+      "lst_valid_area_fraction": 1.0,
+      "lst_weighted_numerator_c_m2": 3902910.602517002,
+      "native_intersecting_pixels": 121,
+      "native_valid_intersecting_pixels": 121,
+      "lst_coverage_eligible": true
+    },
+    "A": {
+      "grid_id": "utm11n_425400_3726000_300",
+      "easting_min": 425400,
+      "northing_min": 3726000,
+      "grid_area_m2": 90000.0,
+      "lst_mean_c": 38.68470351635002,
+      "lst_valid_area_m2": 90000.0,
+      "lst_invalid_area_m2": 0.0,
+      "lst_valid_area_fraction": 1.0,
+      "lst_weighted_numerator_c_m2": 3481623.3164715017,
+      "native_intersecting_pixels": 121,
+      "native_valid_intersecting_pixels": 121,
+      "lst_coverage_eligible": true
+    },
+    "B": {
+      "grid_id": "utm11n_428100_3726600_300",
+      "easting_min": 428100,
+      "northing_min": 3726600,
+      "grid_area_m2": 90000.0,
+      "lst_mean_c": 38.24118978620002,
+      "lst_valid_area_m2": 90000.0,
+      "lst_invalid_area_m2": 0.0,
+      "lst_valid_area_fraction": 1.0,
+      "lst_weighted_numerator_c_m2": 3441707.0807580017,
+      "native_intersecting_pixels": 121,
+      "native_valid_intersecting_pixels": 121,
+      "lst_coverage_eligible": true
+    }
+  },
+  "comparison": {
+    "old_table_sha256": "ffb10df3926f23e511bd85610969eb2ebeb7430b167636686689313a5738c5d9",
+    "difference_definition": "new weighted minus old aligned",
+    "mean_difference_c": 0.010181526949401899,
+    "mean_absolute_difference_c": 0.11038014362895628,
+    "maximum_absolute_difference_c": 0.8063296046499744,
+    "minimum_difference_c": -0.8063296046499744,
+    "maximum_difference_c": 0.7333402097000246,
+    "grids_abs_change_over_0_1_c": 153,
+    "grids_abs_change_over_0_5_c": 8
+  },
+  "notes": [
+    "Areas are calculated in the shared UTM metre grid.",
+    "Treating each delivered source pixel as constant makes the rectangle overlap calculation exact for that raster representation.",
+    "The old audit and aligned raster are retained for comparison. Use this new table for grid temperature targets.",
+    "Area weighting does not remove retrieval uncertainty, mixed pixels or thermal spatial correlation.",
+    "This pilot temperature table is not a complete feature/training dataset."
+  ]
+}

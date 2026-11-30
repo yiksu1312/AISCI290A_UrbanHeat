@@ -1,0 +1,116 @@
+{
+  "date": "2026-11-22",
+  "notebooks": [
+    {
+      "name": "00_Project_Overview.ipynb",
+      "executed_code_cells": 4
+    },
+    {
+      "name": "01_Data_Setup.ipynb",
+      "executed_code_cells": 5
+    },
+    {
+      "name": "02_Grid_Check_and_Temperature.ipynb",
+      "executed_code_cells": 7
+    },
+    {
+      "name": "03_City_Data_and_Features.ipynb",
+      "executed_code_cells": 10
+    },
+    {
+      "name": "04_Baseline_Models.ipynb",
+      "executed_code_cells": 8
+    },
+    {
+      "name": "05_Random_Forest.ipynb",
+      "executed_code_cells": 11
+    },
+    {
+      "name": "06_Layout_Comparison.ipynb",
+      "executed_code_cells": 13
+    },
+    {
+      "name": "07_Layout_Reliability_Check.ipynb",
+      "executed_code_cells": 11
+    },
+    {
+      "name": "08_Reference_Image_Review.ipynb",
+      "executed_code_cells": 8
+    },
+    {
+      "name": "09_Vegetation_Definition_Sensitivity.ipynb",
+      "executed_code_cells": 13
+    },
+    {
+      "name": "10_Crop_Layout_Prediction.ipynb",
+      "executed_code_cells": 13
+    },
+    {
+      "name": "11_Simple_Neural_Network.ipynb",
+      "executed_code_cells": 11
+    },
+    {
+      "name": "12_Neural_Network_Early_Stopping.ipynb",
+      "executed_code_cells": 11
+    }
+  ],
+  "total_executed_code_cells": 125,
+  "new_notebook_code_cells": 11,
+  "new_embedded_figures": 2,
+  "full_execution_seconds": 15.64,
+  "network_fits": 32,
+  "epoch_updates": 2060,
+  "additional_fits_after_execution": 0,
+  "new_network_hyperparameter_search": false,
+  "syntax_and_notebook_format_valid": true,
+  "no_saved_errors": true,
+  "english_text_checks_passed": true,
+  "all_source_snapshots_match": true,
+  "updated_local_links_resolve": true,
+  "mean_inner_monitor_independently_recomputed": true,
+  "inner_training_prefixes_reproduced": true,
+  "outer_training_prefixes_reproduced": true,
+  "figures_visually_inspected": [
+    "model_comparison.png",
+    "early_stopping_curves.png"
+  ],
+  "protected_original_files_unchanged": 137,
+  "previous_stage_outputs_unchanged": {
+    "10_crop_layout_prediction": 20,
+    "11_neural_network": 33
+  },
+  "final_holdout_evaluated": false,
+  "full_development_refit": false,
+  "limitations": "Fixed previously selected network settings; one stopping rule and seed; prior development exploration; mixed regional gains and premature stopping; no causal or independent final-test claim.",
+  "output_sha256": {
+    "checks.json": "3236ae2375a77ab88364342ed5c1ab7edf3dcb2f3481d03e989e622f3130db42",
+    "comparison_fold_metrics.csv": "0e6e85047c6e4ebae0afc5ff4bd881c16f3f11eff206811a587e2ea218ae291b",
+    "contrast_summary.csv": "74bbf7a2a21dfdf088a3c316e3dd58fed61cf426d32464a738a3958ada5bc014",
+    "documentation_verification.json": "f6f3011983f601e982d98b7e7355a11f3f3ab7f2e50921a9c0366b20621192a2",
+    "early_stopping_curves.png": "52ed799e1dbbb36dc32104cbe989b135df27cbb41fc0ee8d8960bc96407811e8",
+    "experiment_protocol.json": "d25bdcf862435ee6ffc3773eeb055b4101684e12617d63ed3a75bea7eaadd143",
+    "fold_metrics.csv": "30fe06a5381820b309e02365a1d7c6538e0f0c3a6d7044378d2588dcab6402f8",
+    "inner_epoch_curves.csv": "91f9c08379af7557430ca2d0a54f041a9d042d231520f949f25dc94ca77e334a",
+    "model_comparison.csv": "b399b1012c2f0e0655d114267c216e3e9e1bb9a31741aaa875e2abbebd07b725",
+    "model_comparison.png": "14d58409eb4ca2d5aa6b8a0e68543aa6e1374940fe3393d4937633b36f0651e5",
+    "nested_splits.json": "9cc0f1f319ee2c443f7742407f2c2dac980b44195b59b318c2a7ae606a01bc28",
+    "oof_predictions.csv": "77352c8f693609b9b344d438a91fc0fcd273ed8a8bf31977598c1463b94b64ec",
+    "outer_training_curves.csv": "680e1ab5f89add6a2d2c47e6369152b17218a3ac84a669e33615ef06c9fd7099",
+    "overfitting_diagnostics.csv": "718b8cf9ef6eb202fe8e62808dfa64f29d69cdc4ab4e2dfe655e8b2d74c8d2ce",
+    "paired_fold_differences.csv": "5ca517f7e670fde28c40654fe6914a59b6441a366613ffa116043d99243f1b57",
+    "RESULTS.md": "4d6347b1cf2b2316e265a6604a4a6c0efb109db55769c953d6c706f63580d72e",
+    "scaler_audit.json": "3da8e2e6d98850866acb498bef2d1d05388168d4c60f2272a82ed1aaae211a0b",
+    "selected_epochs.json": "93bea3895fab237381528b9821a303f2112f2836e86321ffb5abda83c8b45be3",
+    "stopping_history.csv": "76406d624730f31e31a61b4538457b6fa6721c9b021d46c22008ebd8a9bee91e",
+    "summary.csv": "4b78933dd4c0bb53322e7987a65cd4243796c663fbf72896767c22067960f023",
+    "training_progress.json": "80192991835928acc7d580e165957a8c1681f9e9c83b2ebfac299db01e0bfdc8",
+    "models/es_a_fold_0.npz": "4521516ff0126515a4a93e665ab7393535f7bd753c1410a0cb074fafe102b70b",
+    "models/es_a_fold_1.npz": "3a0503add5c1f5c006a9f43095a0df9acf999797151aaa021267f0e038afce80",
+    "models/es_a_fold_2.npz": "b7b62b0eb84849c54e7e69c304288542436157c493beb9927ad2232df496b97d",
+    "models/es_a_fold_3.npz": "28046df83360864362b7989aa098181c92bb312874124265c4f4835746455c29",
+    "models/es_b_fold_0.npz": "1916a3bc4e6005357477323f7b47466384680388e6443e15296acadd088b990b",
+    "models/es_b_fold_1.npz": "e64ce5e42303e924f982458e345e735fc4135bbc8093247012c8ebf9c65aa946",
+    "models/es_b_fold_2.npz": "14e866ad5d29d3993bfd3c71cef53d687fdbaad45bbd4d0c263318000fe889ce",
+    "models/es_b_fold_3.npz": "9b07a4976a10c38011442aff6d1756904d58421c3a3db7f1a433737f8518fa35"
+  }
+}

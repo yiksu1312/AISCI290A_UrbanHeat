@@ -1,0 +1,197 @@
+{
+  "date": "2026-11-22",
+  "experiment": "crop_layout_predictive_sensitivity_v1",
+  "input_records": [
+    {
+      "path": "data/processed/study/development.csv",
+      "sha256": "e1768dd95c240fbc8711f41aa29219f1b11b8f8f5044b1cc8669add41c216396"
+    },
+    {
+      "path": "data/processed/study/feature_sets.json",
+      "sha256": "8b1d3bdbcacf143ab2612e6ce8078a638b447828265407bf6293bd04fdfe3962"
+    },
+    {
+      "path": "data/processed/study/cv_splits.json",
+      "sha256": "2657932538d4f272f95de22537fdda732caedbb7639c8131d9c2ed8c9c72865e"
+    },
+    {
+      "path": "data/processed/study/geography_lock.json",
+      "sha256": "832e5484320af81261edef6f06cc2ffc147eb599658f43effa03f4eeee17e374"
+    },
+    {
+      "path": "data/processed/study/pretraining_manifest.json",
+      "sha256": "08a4a52b2d3b6e7d319ff6895a45c87a09d5fb83249b3d0bcbf8454ac9ebbcfb"
+    }
+  ],
+  "raw_label_sha256": "2d1975148f5ba68126cb5e3b5c53ac3d012aebb4b688bc156749fc79cc93e024",
+  "rf_config_sha256": "fee47df0978228424b2b89a3ecdcf3694b1d120ba101c5888623287c452ae39d",
+  "population": "All 1380 original development grids, with identical validation rows and targets",
+  "features": {
+    "A": [
+      "tree_fraction",
+      "grass_fraction",
+      "shrub_fraction",
+      "built_fraction",
+      "elevation_mean_m",
+      "water_fraction",
+      "distance_to_water_m"
+    ],
+    "B": [
+      "tree_fraction",
+      "grass_fraction",
+      "shrub_fraction",
+      "built_fraction",
+      "elevation_mean_m",
+      "water_fraction",
+      "distance_to_water_m",
+      "vegetation_patch_count",
+      "vegetation_edge_density_m_per_ha",
+      "largest_patch_vegetation_fraction"
+    ],
+    "C": [
+      "tree_fraction",
+      "grass_fraction",
+      "shrub_fraction",
+      "built_fraction",
+      "elevation_mean_m",
+      "water_fraction",
+      "distance_to_water_m",
+      "vegetation_patch_count_with_crops",
+      "vegetation_edge_density_m_per_ha_with_crops",
+      "largest_patch_vegetation_fraction_with_crops"
+    ],
+    "A_crop": [
+      "tree_fraction",
+      "grass_fraction",
+      "shrub_fraction",
+      "built_fraction",
+      "elevation_mean_m",
+      "water_fraction",
+      "distance_to_water_m",
+      "crops_fraction"
+    ],
+    "B_crop": [
+      "tree_fraction",
+      "grass_fraction",
+      "shrub_fraction",
+      "built_fraction",
+      "elevation_mean_m",
+      "water_fraction",
+      "distance_to_water_m",
+      "crops_fraction",
+      "vegetation_patch_count",
+      "vegetation_edge_density_m_per_ha",
+      "largest_patch_vegetation_fraction"
+    ],
+    "C_crop": [
+      "tree_fraction",
+      "grass_fraction",
+      "shrub_fraction",
+      "built_fraction",
+      "elevation_mean_m",
+      "water_fraction",
+      "distance_to_water_m",
+      "crops_fraction",
+      "vegetation_patch_count_with_crops",
+      "vegetation_edge_density_m_per_ha_with_crops",
+      "largest_patch_vegetation_fraction_with_crops"
+    ]
+  },
+  "original_vegetation_classes": [
+    1,
+    2,
+    5
+  ],
+  "new_vegetation_classes": [
+    1,
+    2,
+    4,
+    5
+  ],
+  "primary_score": "Unweighted mean of four outer-fold MAEs",
+  "declared_contrasts": [
+    "B-A",
+    "C-A",
+    "C-B",
+    "B_crop-A_crop",
+    "C_crop-A_crop",
+    "C_crop-B_crop"
+  ],
+  "rf_candidates": [
+    {
+      "max_depth": 6,
+      "max_features": 0.7,
+      "min_samples_leaf": 2
+    },
+    {
+      "max_depth": 6,
+      "max_features": 0.7,
+      "min_samples_leaf": 8
+    },
+    {
+      "max_depth": 6,
+      "max_features": 1.0,
+      "min_samples_leaf": 2
+    },
+    {
+      "max_depth": 6,
+      "max_features": 1.0,
+      "min_samples_leaf": 8
+    },
+    {
+      "max_depth": null,
+      "max_features": 0.7,
+      "min_samples_leaf": 2
+    },
+    {
+      "max_depth": null,
+      "max_features": 0.7,
+      "min_samples_leaf": 8
+    },
+    {
+      "max_depth": null,
+      "max_features": 1.0,
+      "min_samples_leaf": 2
+    },
+    {
+      "max_depth": null,
+      "max_features": 1.0,
+      "min_samples_leaf": 8
+    }
+  ],
+  "rf_fixed_parameters": {
+    "n_estimators": 200,
+    "criterion": "squared_error",
+    "bootstrap": true,
+    "random_state": 42,
+    "n_jobs": 1
+  },
+  "rf_estimator_defaults": {
+    "bootstrap": true,
+    "ccp_alpha": 0.0,
+    "criterion": "squared_error",
+    "max_depth": null,
+    "max_features": 1.0,
+    "max_leaf_nodes": null,
+    "max_samples": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 1,
+    "min_samples_split": 2,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "n_estimators": 100,
+    "n_jobs": null,
+    "oob_score": false,
+    "random_state": null,
+    "verbose": 0,
+    "warm_start": false
+  },
+  "ols_preprocessing": "StandardScaler fitted inside each outer training fold; OLS with intercept",
+  "expected_ols_fits": 24,
+  "expected_rf_fits": 600,
+  "selection": "Lowest unweighted inner-fold MAE; ties use candidate order",
+  "python_version": "3.12.15",
+  "sklearn_version": "1.9.1",
+  "design_status": "Exploratory development sensitivity after prior analyses; no new test set",
+  "final_holdout_evaluated": false
+}

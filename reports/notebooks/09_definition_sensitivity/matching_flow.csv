@@ -1,0 +1,13 @@
+definition,profile,metric,input_grids,similar_candidate_pairs,layout_eligible_pairs,selected_pairs,selected_grids
+original,strict,largest_patch_vegetation_fraction,629,104,8,6,12
+original,strict,vegetation_patch_count,629,104,2,2,4
+original,strict,vegetation_edge_density_m_per_ha,629,104,4,4,8
+original,relaxed,largest_patch_vegetation_fraction,629,787,73,27,54
+original,relaxed,vegetation_patch_count,629,787,24,9,18
+original,relaxed,vegetation_edge_density_m_per_ha,629,787,35,19,38
+with_crops,strict,largest_patch_vegetation_fraction,629,110,9,7,14
+with_crops,strict,vegetation_patch_count,629,110,2,2,4
+with_crops,strict,vegetation_edge_density_m_per_ha,629,110,3,3,6
+with_crops,relaxed,largest_patch_vegetation_fraction,629,841,73,22,44
+with_crops,relaxed,vegetation_patch_count,629,841,6,4,8
+with_crops,relaxed,vegetation_edge_density_m_per_ha,629,841,21,17,34

@@ -1,0 +1,22 @@
+grid_id,pixel_row,pixel_col,center_x,center_y,source_elevation_m,grid_mean_original_m,grid_mean_excluding_negative_m,action
+utm11n_420900_3723900_300,5,9,421185.0,3724035.0,-1.0,4.66,4.717171717171717,Retained original value; exclusion mean is diagnostic only.
+utm11n_421200_3723900_300,0,2,421275.0,3724185.0,-1.0,6.56,6.875,Retained original value; exclusion mean is diagnostic only.
+utm11n_421200_3723900_300,1,2,421275.0,3724155.0,-1.0,6.56,6.875,Retained original value; exclusion mean is diagnostic only.
+utm11n_421200_3723900_300,5,0,421215.0,3724035.0,-1.0,6.56,6.875,Retained original value; exclusion mean is diagnostic only.
+utm11n_421200_3723900_300,6,0,421215.0,3724005.0,-1.0,6.56,6.875,Retained original value; exclusion mean is diagnostic only.
+utm11n_420600_3724200_300,8,4,420735.0,3724245.0,-1.0,5.33,5.393939393939394,Retained original value; exclusion mean is diagnostic only.
+utm11n_421200_3724200_300,9,0,421215.0,3724215.0,-2.0,7.31,7.489795918367347,Retained original value; exclusion mean is diagnostic only.
+utm11n_421200_3724200_300,9,1,421245.0,3724215.0,-1.0,7.31,7.489795918367347,Retained original value; exclusion mean is diagnostic only.
+utm11n_420600_3724500_300,5,3,420705.0,3724635.0,-1.0,4.29,4.510416666666667,Retained original value; exclusion mean is diagnostic only.
+utm11n_420600_3724500_300,5,4,420735.0,3724635.0,-1.0,4.29,4.510416666666667,Retained original value; exclusion mean is diagnostic only.
+utm11n_420600_3724500_300,6,4,420735.0,3724605.0,-1.0,4.29,4.510416666666667,Retained original value; exclusion mean is diagnostic only.
+utm11n_420600_3724500_300,6,5,420765.0,3724605.0,-1.0,4.29,4.510416666666667,Retained original value; exclusion mean is diagnostic only.
+utm11n_420900_3724500_300,0,2,420975.0,3724785.0,-1.0,5.19,5.252525252525253,Retained original value; exclusion mean is diagnostic only.
+utm11n_421500_3724500_300,5,2,421575.0,3724635.0,-1.0,6.31,6.870967741935484,Retained original value; exclusion mean is diagnostic only.
+utm11n_421500_3724500_300,6,1,421545.0,3724605.0,-1.0,6.31,6.870967741935484,Retained original value; exclusion mean is diagnostic only.
+utm11n_421500_3724500_300,6,2,421575.0,3724605.0,-2.0,6.31,6.870967741935484,Retained original value; exclusion mean is diagnostic only.
+utm11n_421500_3724500_300,7,2,421575.0,3724575.0,-1.0,6.31,6.870967741935484,Retained original value; exclusion mean is diagnostic only.
+utm11n_421500_3724500_300,7,6,421695.0,3724575.0,-1.0,6.31,6.870967741935484,Retained original value; exclusion mean is diagnostic only.
+utm11n_421500_3724500_300,7,7,421725.0,3724575.0,-1.0,6.31,6.870967741935484,Retained original value; exclusion mean is diagnostic only.
+utm11n_421500_3724500_300,8,6,421695.0,3724545.0,-1.0,6.31,6.870967741935484,Retained original value; exclusion mean is diagnostic only.
+utm11n_420900_3724800_300,9,2,420975.0,3724815.0,-1.0,5.81,5.878787878787879,Retained original value; exclusion mean is diagnostic only.

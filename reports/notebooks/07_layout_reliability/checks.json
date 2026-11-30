@@ -1,0 +1,11 @@
+{
+  "raw_grids_verified": 629,
+  "all_quality_limits_reported": true,
+  "unfiltered_summaries_match_previous_results": true,
+  "quality_subsets_nested": true,
+  "original_pair_differences_preserved": true,
+  "empty_subset_means_are_missing": true,
+  "raw_inputs_unchanged": true,
+  "rematching_performed": false,
+  "final_holdout_loaded": false
+}

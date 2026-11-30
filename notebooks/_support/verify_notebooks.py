@@ -15,8 +15,11 @@ OUT = ROOT / 'reports/notebooks'
 OUT.mkdir(parents=True, exist_ok=True)
 parser = argparse.ArgumentParser()
 parser.add_argument('--start', default='00')
+parser.add_argument('--end', default='15', help='Last development notebook to run (two digits; maximum 15).')
 parser.add_argument('--offline', action='store_true', help='Block external Python socket connections during execution.')
 args = parser.parse_args()
+if args.end > '15' or args.start > args.end:
+    parser.error('Development verification covers 00-15. Use verify_holdout_notebook.py for the final evaluation.')
 
 def fingerprint(path):
     digest = hashlib.sha256()
@@ -64,7 +67,7 @@ _audit_sys.addaudithook(_block_external_network)
 reference_cache_existed = (ROOT / 'data/raw/layout_reference_review/manifest.json').exists()
 records = []
 for path in sorted((ROOT / 'notebooks').glob('*.ipynb')):
-    if path.name[:2] < args.start:
+    if path.name[:2] < args.start or path.name[:2] > args.end:
         continue
     nb = nbformat.read(path, as_version=4)
     first_code = next(c for c in nb.cells if c.cell_type == 'code')

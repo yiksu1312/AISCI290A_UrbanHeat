@@ -1,0 +1,62 @@
+{
+  "experiment": "first_spatial_baselines_v1",
+  "inputs": [
+    {
+      "path": "data/processed/study/development.csv",
+      "sha256": "e1768dd95c240fbc8711f41aa29219f1b11b8f8f5044b1cc8669add41c216396"
+    },
+    {
+      "path": "data/processed/study/feature_sets.json",
+      "sha256": "8b1d3bdbcacf143ab2612e6ce8078a638b447828265407bf6293bd04fdfe3962"
+    },
+    {
+      "path": "data/processed/study/cv_splits.json",
+      "sha256": "2657932538d4f272f95de22537fdda732caedbb7639c8131d9c2ed8c9c72865e"
+    },
+    {
+      "path": "data/processed/study/geography_lock.json",
+      "sha256": "832e5484320af81261edef6f06cc2ffc147eb599658f43effa03f4eeee17e374"
+    },
+    {
+      "path": "data/processed/study/pretraining_manifest.json",
+      "sha256": "08a4a52b2d3b6e7d319ff6895a45c87a09d5fb83249b3d0bcbf8454ac9ebbcfb"
+    }
+  ],
+  "models": [
+    "training_mean",
+    "StandardScaler + OLS_A",
+    "StandardScaler + OLS_B"
+  ],
+  "feature_sets": {
+    "A": [
+      "tree_fraction",
+      "grass_fraction",
+      "shrub_fraction",
+      "built_fraction",
+      "elevation_mean_m",
+      "water_fraction",
+      "distance_to_water_m"
+    ],
+    "B": [
+      "tree_fraction",
+      "grass_fraction",
+      "shrub_fraction",
+      "built_fraction",
+      "elevation_mean_m",
+      "water_fraction",
+      "distance_to_water_m",
+      "vegetation_patch_count",
+      "vegetation_edge_density_m_per_ha",
+      "largest_patch_vegetation_fraction"
+    ]
+  },
+  "primary_score": "Unweighted mean of four spatial-fold MAEs (C)",
+  "secondary_scores": [
+    "mean fold RMSE (C)",
+    "pooled OOF MAE and RMSE (C)"
+  ],
+  "tuning": "None: fixed mean baseline and unregularized OLS",
+  "sample_weighting": "Each grid has equal weight within a fold.",
+  "holdout_read": false,
+  "refit_on_all_development": false
+}

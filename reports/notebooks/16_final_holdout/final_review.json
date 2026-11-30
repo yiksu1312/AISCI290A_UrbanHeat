@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-30",
+  "execution": {
+    "notebook": "16_Final_Holdout_Evaluation.ipynb",
+    "code_cells": 11,
+    "seconds": 9.44,
+    "errors": 0,
+    "holdout_read_authorized": true,
+    "holdout_evaluated": true,
+    "fit_methods_blocked": true,
+    "new_model_fits": 0,
+    "external_python_network_blocked": true,
+    "protected_files_unchanged": 405,
+    "protected_inputs_include_holdout_and_seven_models": true
+  },
+  "metrics_recomputed_from_saved_predictions": true,
+  "observed_targets_and_coordinates_verified": true,
+  "paired_layout_changes_and_counts_verified": true,
+  "frozen_mean_OLS_NN_predictions_checked_by_equations": true,
+  "four_figures_visually_reviewed": true,
+  "all_405_protected_files_still_unchanged": true,
+  "new_model_fits": 0,
+  "holdout_evaluated": true,
+  "notebook_sha256": "2e9c14feb2c83a9c63faf15070c14744e22f7e47f633220bcd5574d70cc41c8a",
+  "results_sha256": "0958a77bcd7f6d6b38c32d4ce8ee1daa2d3a80ddb49b1e663dc9625898ef2470",
+  "initial_execution": {
+    "notebook": "16_Final_Holdout_Evaluation.ipynb",
+    "code_cells": 11,
+    "seconds": 9.93,
+    "errors": 0,
+    "holdout_read_authorized": true,
+    "holdout_evaluated": true,
+    "fit_methods_blocked": true,
+    "new_model_fits": 0,
+    "external_python_network_blocked": true,
+    "protected_files_unchanged": 405,
+    "protected_inputs_include_holdout_and_seven_models": true
+  },
+  "current_code_sha256_matches_manifest": true,
+  "report_metadata_only_revision": "Manifest records stable scientific outputs and excludes changing verification metadata.",
+  "unchanged_evaluation_replay": {
+    "scientific_outputs_reproduced_byte_for_byte": 13,
+    "new_model_fits": 0,
+    "new_parameter_choices": 0
+  }
+}

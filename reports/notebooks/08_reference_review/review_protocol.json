@@ -1,0 +1,24 @@
+{
+  "target_date": "2025-06-16",
+  "sentinel2_id": "COPERNICUS/S2_HARMONIZED/20250616T182919_20250616T184204_T11SMT",
+  "naip_collection": "USDA/NAIP/DOQQ",
+  "naip_search_start": "2020-01-01",
+  "naip_search_end_exclusive": "2025-06-17",
+  "naip_selection": "Latest date on or before target date, per context; same-date tiles sorted by ID",
+  "context_buffer_m": 150,
+  "naip_export_resolution_m": 1,
+  "sentinel2_export_resolution_m": 10,
+  "crs": "EPSG:32611",
+  "resampling": "nearest",
+  "grid_ids": [
+    "utm11n_422700_3725100_300",
+    "utm11n_422700_3725700_300",
+    "utm11n_423000_3724200_300",
+    "utm11n_423000_3724800_300",
+    "utm11n_430200_3734100_300",
+    "utm11n_430500_3733500_300",
+    "utm11n_430800_3734400_300",
+    "utm11n_430800_3735000_300"
+  ],
+  "pair_list_sha256": "19e9ec144ab8d8cfa6825914ee3198f5101b47c6bfe739873eb04c6a97699c78"
+}

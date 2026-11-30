@@ -1,0 +1,15 @@
+{
+  "training_rows_per_final_model": 1380,
+  "rf_tuning_fits": 64,
+  "nn_tuning_fits": 64,
+  "final_fits": 7,
+  "total_fits": 135,
+  "nn_epoch_updates": 19303,
+  "all_64_tuning_nn_scalers_checked": true,
+  "spatial_ids_and_gaps_checked": true,
+  "seven_serialized_models_reproduce_predictions": true,
+  "mean_and_ols_and_nn_predictions_checked": true,
+  "prior_notebook_and_experiment_files_unchanged": 213,
+  "final_holdout_read": false,
+  "final_holdout_evaluated": false
+}

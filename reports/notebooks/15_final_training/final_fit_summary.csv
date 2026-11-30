@@ -1,0 +1,8 @@
+model,n_train,n_features,epochs
+mean,1380,0,
+ols_a,1380,7,
+ols_b,1380,10,
+rf_a,1380,7,
+rf_b,1380,10,
+nn_a,1380,7,25.0
+nn_b,1380,10,78.0

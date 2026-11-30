@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "unit_tests_passed": 32,
+  "holdout_file_open_guard_active_during_full_run": true,
+  "network_disabled_during_full_run": true,
+  "elapsed_seconds": 63.81449450000218,
+  "note": "Main nested CV completed under access guards; no clean-environment install test."
+}

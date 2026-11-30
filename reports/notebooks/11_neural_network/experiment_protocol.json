@@ -1,0 +1,182 @@
+{
+  "date": "2026-11-22",
+  "experiment": "small_mlp_original_layout_spatial_v1",
+  "inputs": [
+    {
+      "path": "data/processed/study/development.csv",
+      "sha256": "e1768dd95c240fbc8711f41aa29219f1b11b8f8f5044b1cc8669add41c216396"
+    },
+    {
+      "path": "data/processed/study/feature_sets.json",
+      "sha256": "8b1d3bdbcacf143ab2612e6ce8078a638b447828265407bf6293bd04fdfe3962"
+    },
+    {
+      "path": "data/processed/study/cv_splits.json",
+      "sha256": "2657932538d4f272f95de22537fdda732caedbb7639c8131d9c2ed8c9c72865e"
+    },
+    {
+      "path": "data/processed/study/geography_lock.json",
+      "sha256": "832e5484320af81261edef6f06cc2ffc147eb599658f43effa03f4eeee17e374"
+    },
+    {
+      "path": "data/processed/study/pretraining_manifest.json",
+      "sha256": "08a4a52b2d3b6e7d319ff6895a45c87a09d5fb83249b3d0bcbf8454ac9ebbcfb"
+    }
+  ],
+  "comparison_records": [
+    {
+      "path": "reports/baselines/fold_metrics.csv",
+      "sha256": "c0c76227dacc6f5da8db67b14c0080bde61d6238137c05355ac61e043e75d32b"
+    },
+    {
+      "path": "reports/baselines/oof_predictions.csv",
+      "sha256": "b0ded1e788ac973e14a63c92eb651a26f99953dba7d0f8edffdd582acb7aab02"
+    },
+    {
+      "path": "reports/baselines/summary.csv",
+      "sha256": "ddde4cbc98a8f212e6763a2ddbb8414de8c6254c61f15cb1b4ae7829eaec8006"
+    },
+    {
+      "path": "reports/random_forest/fold_metrics.csv",
+      "sha256": "51397f50e2cc45e5873f9140ca68071538e73b905e35f61d46211fa47b152144"
+    },
+    {
+      "path": "reports/random_forest/oof_predictions.csv",
+      "sha256": "cf3424cc93a6509971420db7eb6d0fdba795e3b16a3fb741ae386c705c3cf0a2"
+    },
+    {
+      "path": "reports/random_forest/summary.csv",
+      "sha256": "bd8ed81f7cee52220d590a9143d2452185604bf5d98e447847d1281880eda2cb"
+    }
+  ],
+  "features": {
+    "A": [
+      "tree_fraction",
+      "grass_fraction",
+      "shrub_fraction",
+      "built_fraction",
+      "elevation_mean_m",
+      "water_fraction",
+      "distance_to_water_m"
+    ],
+    "B": [
+      "tree_fraction",
+      "grass_fraction",
+      "shrub_fraction",
+      "built_fraction",
+      "elevation_mean_m",
+      "water_fraction",
+      "distance_to_water_m",
+      "vegetation_patch_count",
+      "vegetation_edge_density_m_per_ha",
+      "largest_patch_vegetation_fraction"
+    ]
+  },
+  "vegetation_classes": [
+    1,
+    2,
+    5
+  ],
+  "candidates": [
+    {
+      "alpha": 0.0001,
+      "hidden_units": 8,
+      "learning_rate_init": 0.001
+    },
+    {
+      "alpha": 0.0001,
+      "hidden_units": 8,
+      "learning_rate_init": 0.01
+    },
+    {
+      "alpha": 0.0001,
+      "hidden_units": 16,
+      "learning_rate_init": 0.001
+    },
+    {
+      "alpha": 0.0001,
+      "hidden_units": 16,
+      "learning_rate_init": 0.01
+    },
+    {
+      "alpha": 0.01,
+      "hidden_units": 8,
+      "learning_rate_init": 0.001
+    },
+    {
+      "alpha": 0.01,
+      "hidden_units": 8,
+      "learning_rate_init": 0.01
+    },
+    {
+      "alpha": 0.01,
+      "hidden_units": 16,
+      "learning_rate_init": 0.001
+    },
+    {
+      "alpha": 0.01,
+      "hidden_units": 16,
+      "learning_rate_init": 0.01
+    }
+  ],
+  "fixed_parameters": {
+    "activation": "relu",
+    "solver": "adam",
+    "loss": "squared_error",
+    "batch_size": 64,
+    "shuffle": true,
+    "early_stopping": false,
+    "max_iter": 1,
+    "tol": 0.0,
+    "n_iter_no_change": 301
+  },
+  "epochs": 300,
+  "seed": 42,
+  "rng": "A fresh numpy RandomState(42) per network, advanced across epochs",
+  "scaling": "X and y StandardScaler fitted only on each training subset",
+  "selection": "Lowest mean inner MAE at fixed epoch 300; ties by candidate ID",
+  "primary_score": "Unweighted mean of four outer-fold MAEs",
+  "expected_network_fits": 200,
+  "expected_epoch_updates": 60000,
+  "declared_contrasts": [
+    "nn_b-nn_a",
+    "ols_b-ols_a",
+    "rf_b-rf_a",
+    "nn_a-ols_a",
+    "nn_b-ols_b",
+    "nn_a-rf_a",
+    "nn_b-rf_b"
+  ],
+  "python_version": "3.12.15",
+  "sklearn_version": "1.9.1",
+  "mlp_defaults": {
+    "activation": "relu",
+    "alpha": 0.0001,
+    "batch_size": "auto",
+    "beta_1": 0.9,
+    "beta_2": 0.999,
+    "early_stopping": false,
+    "epsilon": 1e-08,
+    "hidden_layer_sizes": [
+      100
+    ],
+    "learning_rate": "constant",
+    "learning_rate_init": 0.001,
+    "loss": "squared_error",
+    "max_fun": 15000,
+    "max_iter": 200,
+    "momentum": 0.9,
+    "n_iter_no_change": 10,
+    "nesterovs_momentum": true,
+    "power_t": 0.5,
+    "random_state": null,
+    "shuffle": true,
+    "solver": "adam",
+    "tol": 0.0001,
+    "validation_fraction": 0.1,
+    "verbose": false,
+    "warm_start": false
+  },
+  "blas_threads": 1,
+  "status": "Exploratory development comparison; no final holdout or full-development refit"
+}

@@ -1,0 +1,14 @@
+{
+  "development_rows": 1380,
+  "development_lst_range_c": [
+    30.991031028050017,
+    51.48755539520002
+  ],
+  "zero_vegetation_grids": 751,
+  "grids_with_negative_dem_pixels": 8,
+  "mean_low_confidence_pixel_fraction": 0.3586312399355878,
+  "water_distance_capped_grids": 0,
+  "constant_predictors": [],
+  "holdout_target_eda_performed": false,
+  "interpretation": "Single-date mapped land cover and surface temperature; observational association only."
+}

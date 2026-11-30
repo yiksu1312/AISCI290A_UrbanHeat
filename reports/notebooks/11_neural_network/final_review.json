@@ -1,0 +1,113 @@
+{
+  "date": "2026-11-22",
+  "notebooks": [
+    {
+      "name": "00_Project_Overview.ipynb",
+      "executed_code_cells": 4
+    },
+    {
+      "name": "01_Data_Setup.ipynb",
+      "executed_code_cells": 5
+    },
+    {
+      "name": "02_Grid_Check_and_Temperature.ipynb",
+      "executed_code_cells": 7
+    },
+    {
+      "name": "03_City_Data_and_Features.ipynb",
+      "executed_code_cells": 10
+    },
+    {
+      "name": "04_Baseline_Models.ipynb",
+      "executed_code_cells": 8
+    },
+    {
+      "name": "05_Random_Forest.ipynb",
+      "executed_code_cells": 11
+    },
+    {
+      "name": "06_Layout_Comparison.ipynb",
+      "executed_code_cells": 13
+    },
+    {
+      "name": "07_Layout_Reliability_Check.ipynb",
+      "executed_code_cells": 11
+    },
+    {
+      "name": "08_Reference_Image_Review.ipynb",
+      "executed_code_cells": 8
+    },
+    {
+      "name": "09_Vegetation_Definition_Sensitivity.ipynb",
+      "executed_code_cells": 13
+    },
+    {
+      "name": "10_Crop_Layout_Prediction.ipynb",
+      "executed_code_cells": 13
+    },
+    {
+      "name": "11_Simple_Neural_Network.ipynb",
+      "executed_code_cells": 11
+    }
+  ],
+  "total_executed_code_cells": 114,
+  "new_notebook_executed_code_cells": 11,
+  "new_embedded_figures": 2,
+  "full_execution_seconds": 204.29,
+  "primary_experiment_network_fits": 200,
+  "verification_repeat_network_fits": 200,
+  "total_network_fits_performed": 400,
+  "epoch_updates_per_full_run": 60000,
+  "same_protocol_seed_and_training_code_on_repeat": true,
+  "initial_training_artifacts_reproduced_byte_identical": 26,
+  "syntax_and_notebook_format_valid": true,
+  "no_saved_execution_errors": true,
+  "english_only_checks_passed": true,
+  "all_source_snapshots_match": true,
+  "updated_navigation_links_resolve": true,
+  "candidate_averages_independently_recomputed": true,
+  "figures_visually_inspected": [
+    "model_comparison.png",
+    "learning_curves.png"
+  ],
+  "original_files_unchanged": 137,
+  "prior_crop_sensitivity_outputs_unchanged": 20,
+  "final_holdout_evaluated": false,
+  "full_development_refit": false,
+  "limitations": "Exploratory single-date development comparison; small fixed-duration single-seed NN; classification uncertainty and spatial dependence; no causal cooling or final-test claim.",
+  "output_sha256": {
+    "candidate_grid.csv": "233a5b745b5118deb5082bc3441b2d1f33a88ef1da7584708c9548c852016e2f",
+    "candidate_scores.csv": "0abc8621daabb8169e4ce0ed049ba8b1781f6e4b2121e8dc3e3bef6b008db087",
+    "checks.json": "f8de40833f3bb2026670ec986a2311b2b257e0f00f4701e9dbd942c41cb88302",
+    "comparison_fold_metrics.csv": "872c4415b598a7088374f15a06b346e4c2c0266230d912562712139a95f4324e",
+    "contrast_summary.csv": "77690e92d5cecf43b9c4e2f57160afa2780b30e3ea13d0bd1146d86335884f95",
+    "curve_diagnostics.csv": "f2c0a2c3d2c14dad78b7f74e8ac9f81fda54e3d4488fb7308fed3aa06b9370ba",
+    "experiment_protocol.json": "ad9a1280b1adb759999206663e81c8e673d4b1778925eb1704f2b9117a5fbb37",
+    "fold_metrics.csv": "8ec5c4d469df2f7b9b3f9842eaec642215277d4d21f1bf9e159840cd79dd2fe2",
+    "initial_training_fingerprints.json": "9cf2e272552b1fbf06e30749351c4b4984cbb60271ef9b181a3faa8183927001",
+    "inner_epoch_curves.csv": "237361dc6483c766aba800b6025ccff0a9f8810e6b9605529d6db99d981cb258",
+    "inner_fold_scores.csv": "8528a13b737d076d4d49252e4c8b3b6a40d665bf2e65fc5371c380908f11321f",
+    "learning_curves.png": "e08f5a2a5494d84afbda46574db74b31f673b5ee7e048f19d26b72b21763a9a6",
+    "model_comparison.csv": "3ca8d21b42ad4fbc1ba21f28504bf84a31b1a8edeffdc0619e07f74e428d3eff",
+    "model_comparison.png": "b2503a9138293bce37b5fefff4c1b0e93b3cbaf72d8610d96e03e44eb808fb87",
+    "nested_splits.json": "9cc0f1f319ee2c443f7742407f2c2dac980b44195b59b318c2a7ae606a01bc28",
+    "network_capacity.csv": "6105c9685e5380864813f5dc03d25d652c7686b4d8e0e95d45ec16ca9f1a2c2c",
+    "oof_predictions.csv": "78e02e47568aa57d2bd72ede02aeb0f36b4e90cdec436dbfe4ec4896c7e6111c",
+    "outer_training_curves.csv": "6e495ff655a6f01f41f6a0a9ba73b280eea81299ba7476e7d2cfbbfba3513a48",
+    "paired_fold_differences.csv": "cd0268ad72f11eb3367d4aa37ef9d73f67d2cad2ba71a61d16342419519edb1c",
+    "RESULTS.md": "c2cf98d2845a8b8f2ebe2529bf0fdd90cdfb21032c1050eb0abd9f8b23fc42d4",
+    "scaler_audit.json": "dbfd844bb40fd2f0866f2c0ae655567d164035c49e32e15549d1ccbad8778cba",
+    "selected_inner_epoch_curves.csv": "7239dcd293c7267d2df677c6b8502d8cb30bdc9eb304d53d4cc5ed03d7667f2f",
+    "selected_parameters.json": "ea8c080cd269bc202925c9df1927c5d14780b7b7c3d2e4f70a253d0fc6fdf9cf",
+    "summary.csv": "6cf8226420cfb508d959287c357cd3423f7f8b35f956da3aaaf44594fe1ccfc6",
+    "training_progress.json": "cb8267a50f8c335e1d9403c2ea84f260d42f17934eca475cd68655749700038d",
+    "models/nn_a_fold_0.npz": "f0ba71c25f32cbe23546f60d64465e748104e5ac9e885f6111254f4a75137e16",
+    "models/nn_a_fold_1.npz": "4c9b8cebfb070a5cc23553fffd90265a060a209b8135b5e9583d2a2f68dbe86c",
+    "models/nn_a_fold_2.npz": "2d0eb640a5f4222d7266110abacffb9e2f42768a711eb6c565edfc04d1e4bd0a",
+    "models/nn_a_fold_3.npz": "22482988df6e13f67ba839bc49e33fbb6a0e7b988e1dde09255aacb2684fc3f5",
+    "models/nn_b_fold_0.npz": "98e4a62a9a8ee8b04c7b37f5f66dfbfa3542d12c83ecbcffdedbfbc407c8c04e",
+    "models/nn_b_fold_1.npz": "e3d542e1f236915db51b5b51aaa852d55c53b81bb972f42c9791334e7642f712",
+    "models/nn_b_fold_2.npz": "ab565f1fd0f06c67bec8ab94568531931093e064be17f97a63cceafdb3e9f00f",
+    "models/nn_b_fold_3.npz": "0f0de6b24c5bdd2da813f4e83f31cc02e6f9fd7d868363710eb327da2a6cefcd"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "protocol_sha256": "855c018009bbf372208c5114beab9b7110a66b39a475a7f72b67ee110c899aac",
+  "code_sha256": "c9eee467b143d2342f2265fc0a243ff187c3199e4c7c5d13e4b98aa9f64ad36c",
+  "python_version": "3.12.15",
+  "sklearn_version": "1.9.1",
+  "numpy_version": "2.5.4",
+  "pandas_version": "2.3.3",
+  "joblib_version": "1.6.0",
+  "development_rows": 1380,
+  "rf_tuning_fits": 64,
+  "nn_tuning_fits": 64,
+  "final_fits": 7,
+  "final_holdout_read": false
+}

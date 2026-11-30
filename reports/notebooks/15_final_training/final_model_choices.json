@@ -1,0 +1,185 @@
+{
+  "protocol_sha256": "855c018009bbf372208c5114beab9b7110a66b39a475a7f72b67ee110c899aac",
+  "training_setup": {
+    "protocol_sha256": "855c018009bbf372208c5114beab9b7110a66b39a475a7f72b67ee110c899aac",
+    "code_sha256": "c9eee467b143d2342f2265fc0a243ff187c3199e4c7c5d13e4b98aa9f64ad36c",
+    "python_version": "3.12.15",
+    "sklearn_version": "1.9.1",
+    "numpy_version": "2.5.4",
+    "pandas_version": "2.3.3",
+    "joblib_version": "1.6.0",
+    "development_rows": 1380,
+    "rf_tuning_fits": 64,
+    "nn_tuning_fits": 64,
+    "final_fits": 7,
+    "final_holdout_read": false
+  },
+  "selection_data": "development only",
+  "final_holdout_read": false,
+  "training_rows": 1380,
+  "models": {
+    "mean": {
+      "family": "mean",
+      "feature_set": null,
+      "columns": [],
+      "parameters": {
+        "strategy": "mean"
+      }
+    },
+    "ols_a": {
+      "family": "ols",
+      "feature_set": "A",
+      "columns": [
+        "tree_fraction",
+        "grass_fraction",
+        "shrub_fraction",
+        "built_fraction",
+        "elevation_mean_m",
+        "water_fraction",
+        "distance_to_water_m"
+      ],
+      "parameters": {
+        "fit_intercept": true
+      }
+    },
+    "ols_b": {
+      "family": "ols",
+      "feature_set": "B",
+      "columns": [
+        "tree_fraction",
+        "grass_fraction",
+        "shrub_fraction",
+        "built_fraction",
+        "elevation_mean_m",
+        "water_fraction",
+        "distance_to_water_m",
+        "vegetation_patch_count",
+        "vegetation_edge_density_m_per_ha",
+        "largest_patch_vegetation_fraction"
+      ],
+      "parameters": {
+        "fit_intercept": true
+      }
+    },
+    "rf_a": {
+      "family": "rf",
+      "feature_set": "A",
+      "columns": [
+        "tree_fraction",
+        "grass_fraction",
+        "shrub_fraction",
+        "built_fraction",
+        "elevation_mean_m",
+        "water_fraction",
+        "distance_to_water_m"
+      ],
+      "candidate_id": 2,
+      "parameters": {
+        "n_estimators": 200,
+        "criterion": "squared_error",
+        "bootstrap": true,
+        "random_state": 42,
+        "n_jobs": 1,
+        "max_depth": 6,
+        "max_features": 1.0,
+        "min_samples_leaf": 2
+      }
+    },
+    "rf_b": {
+      "family": "rf",
+      "feature_set": "B",
+      "columns": [
+        "tree_fraction",
+        "grass_fraction",
+        "shrub_fraction",
+        "built_fraction",
+        "elevation_mean_m",
+        "water_fraction",
+        "distance_to_water_m",
+        "vegetation_patch_count",
+        "vegetation_edge_density_m_per_ha",
+        "largest_patch_vegetation_fraction"
+      ],
+      "candidate_id": 2,
+      "parameters": {
+        "n_estimators": 200,
+        "criterion": "squared_error",
+        "bootstrap": true,
+        "random_state": 42,
+        "n_jobs": 1,
+        "max_depth": 6,
+        "max_features": 1.0,
+        "min_samples_leaf": 2
+      }
+    },
+    "nn_a": {
+      "family": "nn",
+      "feature_set": "A",
+      "columns": [
+        "tree_fraction",
+        "grass_fraction",
+        "shrub_fraction",
+        "built_fraction",
+        "elevation_mean_m",
+        "water_fraction",
+        "distance_to_water_m"
+      ],
+      "candidate_id": 6,
+      "parameters": {
+        "alpha": 0.01,
+        "hidden_units": 16,
+        "learning_rate_init": 0.001
+      },
+      "fixed_parameters": {
+        "activation": "relu",
+        "solver": "adam",
+        "loss": "squared_error",
+        "batch_size": 64,
+        "shuffle": true,
+        "early_stopping": false,
+        "max_iter": 1,
+        "tol": 0.0,
+        "n_iter_no_change": 301
+      },
+      "seed": 42,
+      "selected_epoch": 25,
+      "stopped_epoch": 75
+    },
+    "nn_b": {
+      "family": "nn",
+      "feature_set": "B",
+      "columns": [
+        "tree_fraction",
+        "grass_fraction",
+        "shrub_fraction",
+        "built_fraction",
+        "elevation_mean_m",
+        "water_fraction",
+        "distance_to_water_m",
+        "vegetation_patch_count",
+        "vegetation_edge_density_m_per_ha",
+        "largest_patch_vegetation_fraction"
+      ],
+      "candidate_id": 6,
+      "parameters": {
+        "alpha": 0.01,
+        "hidden_units": 16,
+        "learning_rate_init": 0.001
+      },
+      "fixed_parameters": {
+        "activation": "relu",
+        "solver": "adam",
+        "loss": "squared_error",
+        "batch_size": 64,
+        "shuffle": true,
+        "early_stopping": false,
+        "max_iter": 1,
+        "tol": 0.0,
+        "n_iter_no_change": 301
+      },
+      "seed": 42,
+      "selected_epoch": 78,
+      "stopped_epoch": 128
+    }
+  }
+}

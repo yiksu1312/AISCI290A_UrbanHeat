@@ -1,0 +1,155 @@
+{
+  "stage": "random_forest_nested_spatial_cv_complete",
+  "inputs": [
+    {
+      "path": "data/processed/study/development.csv",
+      "sha256": "e1768dd95c240fbc8711f41aa29219f1b11b8f8f5044b1cc8669add41c216396"
+    },
+    {
+      "path": "data/processed/study/feature_sets.json",
+      "sha256": "8b1d3bdbcacf143ab2612e6ce8078a638b447828265407bf6293bd04fdfe3962"
+    },
+    {
+      "path": "data/processed/study/cv_splits.json",
+      "sha256": "2657932538d4f272f95de22537fdda732caedbb7639c8131d9c2ed8c9c72865e"
+    },
+    {
+      "path": "data/processed/study/geography_lock.json",
+      "sha256": "832e5484320af81261edef6f06cc2ffc147eb599658f43effa03f4eeee17e374"
+    },
+    {
+      "path": "data/processed/study/pretraining_manifest.json",
+      "sha256": "08a4a52b2d3b6e7d319ff6895a45c87a09d5fb83249b3d0bcbf8454ac9ebbcfb"
+    }
+  ],
+  "baseline_comparison_inputs": [
+    {
+      "path": "reports/baselines/summary.csv",
+      "sha256": "ddde4cbc98a8f212e6763a2ddbb8414de8c6254c61f15cb1b4ae7829eaec8006"
+    },
+    {
+      "path": "reports/baselines/fold_metrics.csv",
+      "sha256": "c0c76227dacc6f5da8db67b14c0080bde61d6238137c05355ac61e043e75d32b"
+    },
+    {
+      "path": "reports/baselines/oof_predictions.csv",
+      "sha256": "b0ded1e788ac973e14a63c92eb651a26f99953dba7d0f8edffdd582acb7aab02"
+    }
+  ],
+  "code_and_environment": [
+    {
+      "path": "run.py",
+      "sha256": "014b2b7a3248f92aed11bf6a5e13f39ecd32b0064e9824c276b38d68416cda9e"
+    },
+    {
+      "path": "src/random_forest.py",
+      "sha256": "681e75b72764095a04c04573400a589b8973bf39bb44a93d28cb64c26f9a6416"
+    },
+    {
+      "path": "src/random_forest_reports.py",
+      "sha256": "91cba4cbb32adb0a5188fd0ace7d003a061dba31ca93fda1a18c86f32a26c771"
+    },
+    {
+      "path": "src/baselines.py",
+      "sha256": "f5a3f35b96ca6a29890e1f4c7b8cbaa4d44dd95cbbcb594e93e1d957e9e693ab"
+    },
+    {
+      "path": "src/spatial_split.py",
+      "sha256": "83e770968d336f634847950ba848cd8e369bd7d3693e55b4e2cf083a125e393e"
+    },
+    {
+      "path": "src/features.py",
+      "sha256": "88610bb5a944b88b7b0d8f34382ce69bca83e99f7d265cfce7cd8a5abd9c8f45"
+    },
+    {
+      "path": "src/common.py",
+      "sha256": "2fea14b158592cca7c7434c4c58328132efefd40195a8762cec034fcf7b040f8"
+    },
+    {
+      "path": "configs/random_forest.yaml",
+      "sha256": "fee47df0978228424b2b89a3ecdcf3694b1d120ba101c5888623287c452ae39d"
+    },
+    {
+      "path": "requirements-lock.txt",
+      "sha256": "12c51c41975b8ce43c98d49a8894e890617eb1091cc1c6bae54caa3d9ebce91d"
+    }
+  ],
+  "python_version": "3.12.15",
+  "sklearn_version": "1.9.1",
+  "outputs": [
+    {
+      "path": "reports/random_forest/fold_metrics.csv",
+      "sha256": "51397f50e2cc45e5873f9140ca68071538e73b905e35f61d46211fa47b152144"
+    },
+    {
+      "path": "reports/random_forest/oof_predictions.csv",
+      "sha256": "cf3424cc93a6509971420db7eb6d0fdba795e3b16a3fb741ae386c705c3cf0a2"
+    },
+    {
+      "path": "reports/random_forest/summary.csv",
+      "sha256": "bd8ed81f7cee52220d590a9143d2452185604bf5d98e447847d1281880eda2cb"
+    },
+    {
+      "path": "reports/random_forest/paired_fold_differences.csv",
+      "sha256": "a584b83b85b97d00f57bd58a720f0e940f8fff8a06de53657e9cd2be593f550e"
+    },
+    {
+      "path": "reports/random_forest/inner_fold_scores.csv",
+      "sha256": "ebb425361c4357b57bb4e4d6d706aeb69859c1bc12d659803a3fcdb92cc2349f"
+    },
+    {
+      "path": "reports/random_forest/candidate_scores.csv",
+      "sha256": "94a945a70b1db888f150bb92fe7c1d5739d467f8acb7bf36653af49a6b6655e6"
+    },
+    {
+      "path": "reports/random_forest/model_comparison.csv",
+      "sha256": "f83211430c70430bbfd15428137b720cbcdf26940b9682bc04d53f40c74a5b16"
+    },
+    {
+      "path": "reports/random_forest/selected_parameters.json",
+      "sha256": "c444a9d307118d39c91e9f98d2ca7b2352f9728db167b55d4e42977fc2706591"
+    },
+    {
+      "path": "reports/random_forest/experiment_protocol.json",
+      "sha256": "f65eab12b01495958afdc65b40cc597e0cb8e498c15ec587834ba55716b02dce"
+    },
+    {
+      "path": "reports/random_forest/nested_splits.json",
+      "sha256": "23f86f0e9846915e1f2f8dbbde545ed88972d60cb175c3d8a52789b0f2fd6ae4"
+    },
+    {
+      "path": "reports/random_forest/split_audit.json",
+      "sha256": "7d7b33f5d99203d6348fdd4975e767863114ebe890b52568713905c68d2af5de"
+    },
+    {
+      "path": "reports/random_forest/RESULTS.md",
+      "sha256": "b83f1263e79224c7fb734e8284a4755b54cd1242f5fa641c37758216f4f52750"
+    },
+    {
+      "path": "reports/random_forest/cv_comparison.png",
+      "sha256": "7982629683084048f96c3c49ffb32abdc3d389c6692d15ab22080d9df794b896"
+    },
+    {
+      "path": "reports/random_forest/model_comparison.png",
+      "sha256": "9e0e4ecde4fe0a935b1fd498995fcce5277b1e933a2bc6f400408797ca5a671b"
+    },
+    {
+      "path": "reports/random_forest/oof_error_maps.png",
+      "sha256": "717518ec16f10d7c5bfda45b6f648a5b197a48c8f43fb88e0cbcf48b46f4e7f4"
+    },
+    {
+      "path": "reports/random_forest/lesson_grid_predictions.csv",
+      "sha256": "8835153b2f8702cfe4e7a02a3092171f48396a4898061be1f186373e6ef11e6d"
+    }
+  ],
+  "actual_fit_count": 200,
+  "n_fits_per_feature_set": 100,
+  "holdout_read": false,
+  "final_parameters_selected_on_all_development": false,
+  "checks": {
+    "same_outer_rows_targets_and_folds_as_OLS": true,
+    "matched_A_B_budget": true,
+    "outer_validation_excluded_from_tuning": true,
+    "inner_spatial_gaps_checked": true
+  }
+}

@@ -1,0 +1,279 @@
+{
+  "protocol_id": "290a_final_comparison_v1",
+  "decision_date": "2026-11-30",
+  "course": "AI SCI 290A",
+  "stage": "training_rules_frozen_before_final_selection",
+  "decision_basis": "Previously explored development results; holdout has not been evaluated.",
+  "question": "Does vegetation layout add predictive information beyond cover and environmental controls?",
+  "target": "lst_mean_c",
+  "features": {
+    "A": [
+      "tree_fraction",
+      "grass_fraction",
+      "shrub_fraction",
+      "built_fraction",
+      "elevation_mean_m",
+      "water_fraction",
+      "distance_to_water_m"
+    ],
+    "B": [
+      "tree_fraction",
+      "grass_fraction",
+      "shrub_fraction",
+      "built_fraction",
+      "elevation_mean_m",
+      "water_fraction",
+      "distance_to_water_m",
+      "vegetation_patch_count",
+      "vegetation_edge_density_m_per_ha",
+      "largest_patch_vegetation_fraction"
+    ]
+  },
+  "vegetation_classes": [
+    1,
+    2,
+    5
+  ],
+  "data_definition": {
+    "crs": "EPSG:32611",
+    "grid_size_m": 300,
+    "context_buffer_m": 3000,
+    "boundary_layer_url": "https://tigerweb.geo.census.gov/arcgis/rest/services/TIGERweb/Places_CouSub_ConCity_SubMCD/MapServer/18",
+    "landsat_scene_id": "LC08_L2SP_041036_20250615_02_T1",
+    "dynamic_world_image_id": "GOOGLE/DYNAMICWORLD/V1/20250616T182919_20250616T184204_T11SMT",
+    "vegetation_classes": [
+      1,
+      2,
+      5
+    ],
+    "water_distance_cap_m": 3000,
+    "quality": {
+      "minimum_lst_valid_fraction": 0.8,
+      "require_complete_landcover": true,
+      "exclude_snow_ice_cells": true,
+      "minimum_dem_valid_fraction": 1.0,
+      "probability_threshold": null
+    },
+    "split": {
+      "block_size_m": 1200,
+      "holdout_fraction": 0.2,
+      "gap_m": 300,
+      "cv_folds": 4,
+      "previous_pilot_east_m": 428700
+    },
+    "seed": 42
+  },
+  "sample_counts": {
+    "city_full_grids": 1731,
+    "development": 1380,
+    "holdout": 308,
+    "quality_failed": 3,
+    "holdout_gap_all": 40
+  },
+  "model_roster": [
+    {
+      "final_model_id": "mean",
+      "family": "Mean baseline",
+      "feature_set": "None",
+      "training_rule": "Training-target mean"
+    },
+    {
+      "final_model_id": "ols_a",
+      "family": "OLS",
+      "feature_set": "A",
+      "training_rule": "Ordinary least squares with an intercept"
+    },
+    {
+      "final_model_id": "ols_b",
+      "family": "OLS",
+      "feature_set": "B",
+      "training_rule": "Ordinary least squares with an intercept"
+    },
+    {
+      "final_model_id": "rf_a",
+      "family": "Random Forest",
+      "feature_set": "A",
+      "training_rule": "Select from the existing eight settings"
+    },
+    {
+      "final_model_id": "rf_b",
+      "family": "Random Forest",
+      "feature_set": "B",
+      "training_rule": "Select from the existing eight settings"
+    },
+    {
+      "final_model_id": "nn_a",
+      "family": "Small neural network",
+      "feature_set": "A",
+      "training_rule": "Select settings, then use patience 50"
+    },
+    {
+      "final_model_id": "nn_b",
+      "family": "Small neural network",
+      "feature_set": "B",
+      "training_rule": "Select settings, then use patience 50"
+    }
+  ],
+  "training_rules": {
+    "seed": 42,
+    "mean": {
+      "strategy": "mean of the training targets"
+    },
+    "ols": {
+      "scale_X": true,
+      "scale_y": false,
+      "fit_intercept": true
+    },
+    "rf": {
+      "fixed_parameters": {
+        "n_estimators": 200,
+        "criterion": "squared_error",
+        "bootstrap": true,
+        "random_state": 42,
+        "n_jobs": 1
+      },
+      "candidates": [
+        {
+          "max_depth": 6,
+          "max_features": 0.7,
+          "min_samples_leaf": 2
+        },
+        {
+          "max_depth": 6,
+          "max_features": 0.7,
+          "min_samples_leaf": 8
+        },
+        {
+          "max_depth": 6,
+          "max_features": 1.0,
+          "min_samples_leaf": 2
+        },
+        {
+          "max_depth": 6,
+          "max_features": 1.0,
+          "min_samples_leaf": 8
+        },
+        {
+          "max_depth": null,
+          "max_features": 0.7,
+          "min_samples_leaf": 2
+        },
+        {
+          "max_depth": null,
+          "max_features": 0.7,
+          "min_samples_leaf": 8
+        },
+        {
+          "max_depth": null,
+          "max_features": 1.0,
+          "min_samples_leaf": 2
+        },
+        {
+          "max_depth": null,
+          "max_features": 1.0,
+          "min_samples_leaf": 8
+        }
+      ],
+      "scale_X": false
+    },
+    "nn": {
+      "fixed_parameters": {
+        "activation": "relu",
+        "solver": "adam",
+        "loss": "squared_error",
+        "batch_size": 64,
+        "shuffle": true,
+        "early_stopping": false,
+        "max_iter": 1,
+        "tol": 0.0,
+        "n_iter_no_change": 301
+      },
+      "candidates": [
+        {
+          "alpha": 0.0001,
+          "hidden_units": 8,
+          "learning_rate_init": 0.001
+        },
+        {
+          "alpha": 0.0001,
+          "hidden_units": 8,
+          "learning_rate_init": 0.01
+        },
+        {
+          "alpha": 0.0001,
+          "hidden_units": 16,
+          "learning_rate_init": 0.001
+        },
+        {
+          "alpha": 0.0001,
+          "hidden_units": 16,
+          "learning_rate_init": 0.01
+        },
+        {
+          "alpha": 0.01,
+          "hidden_units": 8,
+          "learning_rate_init": 0.001
+        },
+        {
+          "alpha": 0.01,
+          "hidden_units": 8,
+          "learning_rate_init": 0.01
+        },
+        {
+          "alpha": 0.01,
+          "hidden_units": 16,
+          "learning_rate_init": 0.001
+        },
+        {
+          "alpha": 0.01,
+          "hidden_units": 16,
+          "learning_rate_init": 0.01
+        }
+      ],
+      "scale_X": true,
+      "scale_y": true,
+      "candidate_selection_epoch": 300,
+      "maximum_epochs": 300,
+      "patience": 50,
+      "min_delta_mae_c": 0.001,
+      "duration_rule": "Replay the selected candidate's mean four-fold MAE from epoch 1; stop at 50 non-improving epochs.",
+      "accepted_improvement": "current_mae < last_accepted_best_mae - 0.001",
+      "refit_epochs": "accepted best epoch, not stopping epoch",
+      "random_state": "Fresh numpy RandomState(42) per network, advanced across partial_fit epochs",
+      "builtin_random_validation_early_stopping": false,
+      "blas_threads": 1
+    },
+    "selection": "Lowest equal-weight mean four-fold validation MAE; exact ties use candidate_id.",
+    "refit": "Fresh estimator and any scalers on all 1,380 development rows."
+  },
+  "selection_folds": "data/processed/study/cv_splits.json",
+  "metrics": [
+    "MAE_C",
+    "RMSE_C"
+  ],
+  "primary_metric": "MAE_C",
+  "layout_comparison": "B minus A, separately within OLS, RF, and NN",
+  "residual": "predicted_C minus observed_C",
+  "test_rule": "Report all seven frozen models once on the same 308 grids; no test-driven tuning or row selection.",
+  "selected_final_parameters": null,
+  "selected_final_nn_epochs": null,
+  "model_fits_in_this_notebook": 0,
+  "final_holdout_read": false,
+  "input_sha256": {
+    "data/processed/study/development.csv": "e1768dd95c240fbc8711f41aa29219f1b11b8f8f5044b1cc8669add41c216396",
+    "data/processed/study/feature_sets.json": "8b1d3bdbcacf143ab2612e6ce8078a638b447828265407bf6293bd04fdfe3962",
+    "data/processed/study/cv_splits.json": "2657932538d4f272f95de22537fdda732caedbb7639c8131d9c2ed8c9c72865e",
+    "data/processed/study/geography_lock.json": "832e5484320af81261edef6f06cc2ffc147eb599658f43effa03f4eeee17e374",
+    "data/processed/study/pretraining_manifest.json": "08a4a52b2d3b6e7d319ff6895a45c87a09d5fb83249b3d0bcbf8454ac9ebbcfb",
+    "reports/random_forest/experiment_protocol.json": "f65eab12b01495958afdc65b40cc597e0cb8e498c15ec587834ba55716b02dce",
+    "reports/notebooks/11_neural_network/experiment_protocol.json": "ad9a1280b1adb759999206663e81c8e673d4b1778925eb1704f2b9117a5fbb37",
+    "reports/notebooks/13_longer_patience/experiment_protocol.json": "c8e302a8d5095fda6c49e770f43a124efd08246a6261db4b0cf17eaffd512cfa",
+    "requirements-lock.txt": "044329b053e4fcf59738e23a33b7bcf2a79955ac1bafccc3559de261ebd54da8",
+    "reports/baselines/summary.csv": "ddde4cbc98a8f212e6763a2ddbb8414de8c6254c61f15cb1b4ae7829eaec8006",
+    "reports/baselines/fold_metrics.csv": "c0c76227dacc6f5da8db67b14c0080bde61d6238137c05355ac61e043e75d32b",
+    "reports/random_forest/summary.csv": "bd8ed81f7cee52220d590a9143d2452185604bf5d98e447847d1281880eda2cb",
+    "reports/random_forest/fold_metrics.csv": "51397f50e2cc45e5873f9140ca68071538e73b905e35f61d46211fa47b152144",
+    "reports/notebooks/13_longer_patience/summary.csv": "a83aa5cfa0da79a16af07825acbe78d3104a39b0b43864722f8626bed971e7fb",
+    "reports/notebooks/13_longer_patience/fold_metrics.csv": "8c972267bb815534983fd784611d7368ce2f05b5dd0e9068292b45431f3e0a04"
+  }
+}

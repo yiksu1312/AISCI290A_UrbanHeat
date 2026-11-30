@@ -1,0 +1,5 @@
+feature_set,inputs,hidden_neurons,trainable_parameters
+A,7,8,73
+A,7,16,145
+B,10,8,97
+B,10,16,193

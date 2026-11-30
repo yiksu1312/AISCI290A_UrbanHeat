@@ -1,0 +1,114 @@
+[
+  {
+    "outer_fold": 0,
+    "feature_set": "A",
+    "candidate_id": 0,
+    "parameters": {
+      "alpha": 0.0001,
+      "hidden_units": 8,
+      "learning_rate_init": 0.001
+    },
+    "selected_epoch": 17,
+    "stopped_epoch": 67,
+    "best_mean_inner_mae_c": 2.0230789112777057,
+    "stop_reason": "patience"
+  },
+  {
+    "outer_fold": 0,
+    "feature_set": "B",
+    "candidate_id": 6,
+    "parameters": {
+      "alpha": 0.01,
+      "hidden_units": 16,
+      "learning_rate_init": 0.001
+    },
+    "selected_epoch": 15,
+    "stopped_epoch": 65,
+    "best_mean_inner_mae_c": 1.8280641004159293,
+    "stop_reason": "patience"
+  },
+  {
+    "outer_fold": 1,
+    "feature_set": "A",
+    "candidate_id": 6,
+    "parameters": {
+      "alpha": 0.01,
+      "hidden_units": 16,
+      "learning_rate_init": 0.001
+    },
+    "selected_epoch": 44,
+    "stopped_epoch": 94,
+    "best_mean_inner_mae_c": 1.7219788470480861,
+    "stop_reason": "patience"
+  },
+  {
+    "outer_fold": 1,
+    "feature_set": "B",
+    "candidate_id": 0,
+    "parameters": {
+      "alpha": 0.0001,
+      "hidden_units": 8,
+      "learning_rate_init": 0.001
+    },
+    "selected_epoch": 191,
+    "stopped_epoch": 241,
+    "best_mean_inner_mae_c": 1.7839358567529544,
+    "stop_reason": "patience"
+  },
+  {
+    "outer_fold": 2,
+    "feature_set": "A",
+    "candidate_id": 2,
+    "parameters": {
+      "alpha": 0.0001,
+      "hidden_units": 16,
+      "learning_rate_init": 0.001
+    },
+    "selected_epoch": 37,
+    "stopped_epoch": 87,
+    "best_mean_inner_mae_c": 1.796175755637844,
+    "stop_reason": "patience"
+  },
+  {
+    "outer_fold": 2,
+    "feature_set": "B",
+    "candidate_id": 4,
+    "parameters": {
+      "alpha": 0.01,
+      "hidden_units": 8,
+      "learning_rate_init": 0.001
+    },
+    "selected_epoch": 193,
+    "stopped_epoch": 243,
+    "best_mean_inner_mae_c": 1.8609371924956053,
+    "stop_reason": "patience"
+  },
+  {
+    "outer_fold": 3,
+    "feature_set": "A",
+    "candidate_id": 5,
+    "parameters": {
+      "alpha": 0.01,
+      "hidden_units": 8,
+      "learning_rate_init": 0.01
+    },
+    "selected_epoch": 1,
+    "stopped_epoch": 51,
+    "best_mean_inner_mae_c": 2.550432825062661,
+    "stop_reason": "patience"
+  },
+  {
+    "outer_fold": 3,
+    "feature_set": "B",
+    "candidate_id": 6,
+    "parameters": {
+      "alpha": 0.01,
+      "hidden_units": 16,
+      "learning_rate_init": 0.001
+    },
+    "selected_epoch": 15,
+    "stopped_epoch": 65,
+    "best_mean_inner_mae_c": 2.1414326700980677,
+    "stop_reason": "patience"
+  }
+]
