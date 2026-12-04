@@ -1,7 +1,0 @@
-profile,metric,original_pairs,with_crops_pairs,same_unordered_pairs,original_only_pairs,with_crops_only_pairs
-strict,largest_patch_vegetation_fraction,6,7,4,2,3
-strict,vegetation_patch_count,2,2,0,2,2
-strict,vegetation_edge_density_m_per_ha,4,3,2,2,1
-relaxed,largest_patch_vegetation_fraction,27,22,11,16,11
-relaxed,vegetation_patch_count,9,4,0,9,4
-relaxed,vegetation_edge_density_m_per_ha,19,17,7,12,10

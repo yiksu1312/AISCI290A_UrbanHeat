@@ -1,8 +1,0 @@
-file,crs,pixel_width_m,rows,columns,nodata
-landsat/ST_B10.tif,EPSG:32611,30.0,851,801,0.0
-landsat/QA_PIXEL.tif,EPSG:32611,30.0,851,801,
-landsat/QA_RADSAT.tif,EPSG:32611,30.0,851,801,
-dynamic_world/label_10m.tif,EPSG:32611,10.0,2550,2400,255.0
-dynamic_world/valid_mask_10m.tif,EPSG:32611,10.0,2550,2400,
-dynamic_world/top1_probability_10m.tif,EPSG:32611,10.0,2550,2400,-9999.0
-srtm/elevation_30m.tif,EPSG:32611,30.0,850,800,-32768.0

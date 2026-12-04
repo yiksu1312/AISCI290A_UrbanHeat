@@ -1,9 +1,0 @@
-{
-  "passed": true,
-  "pilot_rows": 380,
-  "common_complete_city_grids": 278,
-  "maximum_temperature_difference_c": 0.0,
-  "old_sha256": "eb47582625aff20250be7d0f522cc5221ead290ade496ee011a51c5060caf1b5",
-  "new_sha256": "e1768dd95c240fbc8711f41aa29219f1b11b8f8f5044b1cc8669add41c216396",
-  "predictor_overlap_check": "The full original pilot DW and DEM exports were compared with matching windows of city exports: identical pixels."
-}

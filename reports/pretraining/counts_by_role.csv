@@ -1,4 +1,0 @@
-role,before_quality,after_quality,quality_removed
-development,1380,1380,0
-holdout,311,308,3
-holdout_gap,40,40,0

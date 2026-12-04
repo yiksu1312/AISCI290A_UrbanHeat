@@ -97,23 +97,32 @@ Sections 2–4 include the more specialized geospatial work. You do not need to 
 | `figures/holdout_layout_change_maps.png` | Absolute error B minus A; blue means layout improves prediction |
 | `run_checks.json` | Counts, selected epochs, reload checks, optional reference comparison and runtime |
 
-## Research notebooks and historical records
+## Eight research notebooks
 
-All original notebooks remain. Repeated Markdown coaching/AI paragraphs were cleaned up without changing code cells or saved outputs. The before/after text audit is included in `reports/final_integration_audit/`. Original pre-cleanup notebook copies are retained only in the local archive. Scientific limitations and the dedicated AI disclosure remain.
+The [project README](../README.md#files-to-use) links to the notebook folder. Follow the 01-08 sequence. Install `requirements.txt` with `-c requirements-lock.txt` for the notebook environment, select the project kernel, and use Restart Kernel then Run All. Running 01-08 reproduces all original experiments. The final script remains the shorter route when only the fixed final workflow is needed.
 
-Historical manifests describe the files at the time of each experiment. Their whole-notebook hashes predate this authorized Markdown cleanup and are retained as historical records, not silently rewritten. In particular, the original notebook-15 historical-file check assumes that earlier notebook files have their original text. For a new full run, use `urban_heat.py`, which is independent of those historical notebook-file hashes and writes to a new directory. Do not rerun exploratory searches to change final choices after examining holdout results.
+New notebook outputs are saved under `reports/notebook_runs/01/` through `08/`, which stay local. Required earlier reports keep their historical directory names and exact contents so saved model and input checks remain valid. Some later experiments deliberately compare against those verified saved records.
 
-The integration verification report is `reports/final_integration_audit/verification.json`. It records the actual clean-environment run, numerical comparison and checks that the original data, model files and experiment outputs were preserved.
+Notebook 07 writes a new training record and checks its selected settings against the unchanged frozen configuration. Notebook 08 reads that completed rerun if available; otherwise it reads the original saved models. Its output folder states whether the models were reproduced or original. Neither path permits holdout-based tuning.
 
-## Verification completed on November 30, 2026
+## Reports, plots and local archives
 
-Both the existing environment and a newly installed isolated environment completed the full workflow. The clean run blocked network access and started with cached source rasters. Its pipeline runtime was 10.27 seconds on this computer, excluding package installation and interpreter startup.
+The tracked files in `reports/` are frozen inputs for comparisons and saved-model verification. Do not rename or edit these records. The notebooks write new outputs to `reports/notebook_runs/01/` through `08/`; the final script writes to the selected `--output` folder.
 
-Rebuilt development and holdout model features matched the original tables exactly. Predictions for all seven models matched the original notebook results to within 7.1e-15 C (floating-point roundoff). Independent metric recalculation passed, and both runs produced identical main data, split and score files. All seven original model files and the original experiment outputs remained unchanged. All 17 notebooks passed format validation; their 171 code cells and saved outputs were preserved.
+On this computer, `plots/` collects research figures for convenient browsing. Its numbered folders follow the current notebooks, `final_workflow/` contains the five main-workflow figures, and `reference/` contains earlier plots. `plots/index.csv` records the source and checksum of each copy. This collection is a snapshot, not a required input; new runs still save figures under `reports/`.
 
-This verifies computational reproduction of the fixed experiment. It does not validate source classifications or supply an additional independent test.
+Local backups, obsolete notebook-building tools, duplicate runs and maintenance checks are under `archive/2026-12-03_cleanup/`. The original notebook backup is at `archive/2026-12-03_cleanup/reports/notebook_merge_audit/original_notebooks_2026-12-01.zip`. Older verification records describe the files and counts at the time they were created.
 
+If notebook 07 reports that its saved setup differs after a code or environment change, move the previous `reports/notebook_runs/07/training/` to a dated local archive before rerunning. Do not edit the saved checksums to bypass this check. Run notebook 08 after the new training run has completed.
+
+## Verification
+
+On December 3, all eight notebooks (173 code cells) completed from fresh kernels with external network access blocked. A dependency trace identified the saved report files each experiment reads. Those files and the protocol/model manifest inputs were checked byte-for-byte in the smaller publication copy. That copy also passed notebooks 01, 02 and standalone 08, plus the complete final script with `--verify-reference`. The holdout checks blocked model fitting. Fixed model settings, including NN durations A: 25 and B: 78, were preserved.
+
+The November 30 clean-environment check reproduced the fixed workflow from cached rasters. Predicted values matched the original results within floating-point roundoff. The current repository cleanup is checked separately using an isolated copy containing only the files intended for GitHub. Local verification details are stored with the dated cleanup archive.
+
+Reproduction checks confirm the computations. They do not validate land-cover classifications or create an additional independent holdout test. The holdout has already been evaluated; model settings remain fixed.
 
 ## Repository contents
 
-The repository includes the final script, research notebooks, their supporting `src/` modules and `run.py`, cached data, environment requirements, selected documentation, and scientific reference records. This supports the final `--verify-reference` command without relying on untracked local files. Slides, presentation exports, credentials, virtual environments, temporary logs and duplicate generated runs remain local.
+The repository includes the final script, eight notebooks, supporting `src/` modules and `run.py`, cached data, configuration, pinned requirements, selected documentation, and the report records needed by those workflows. Slides, plot copies, credentials, environments, backups, logs and duplicate generated runs remain local. The obsolete tools that generated the earlier 17-notebook layout are archived locally and are not needed to run the eight current notebooks.

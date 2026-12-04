@@ -2,7 +2,7 @@
 
 **Question:** Does vegetation layout improve land surface temperature prediction in unseen Irvine areas, beyond land-cover fractions and environmental controls?
 
-The final comparison is complete. [urban_heat.py](urban_heat.py) reconstructs the study table from cached rasters, fits the seven models with previously selected settings, evaluates the same holdout, and saves scores and maps. The [17 notebooks](notebooks/README.md) retain the exploration, model selection, and original outputs.
+The final comparison is complete. [urban_heat.py](urban_heat.py) reconstructs the study table from cached rasters, fits the seven models with previously selected settings, evaluates the same holdout, and saves scores and maps. The [8 notebooks](notebooks/) retain the exploration, model selection, and verified results.
 
 ## Run the final workflow
 
@@ -61,7 +61,7 @@ Vegetation includes trees, grass and shrub; crops remain excluded. Patches conne
 | Neural network A and B | One hidden layer of 16 ReLU units; Adam; alpha 0.01; learning rate 0.001; batch size 64; seed 42; X and y scaled on development data |
 | Final NN duration | A: **25 epochs**; B: **78 epochs** |
 
-Notebook 15 selected these settings using development data under notebook 14's protocol. It first chose network settings at 300 epochs, then applied the agreed patience-50 rule to choose duration. The later stopping epochs (75 and 128) are not the final training durations. The final script refits these choices on all 1,380 development rows, with no parameter search or holdout-based changes. The exact choices are in [configs/final_model_choices.json](configs/final_model_choices.json).
+Notebook 07 reproduces the original development-only selection under the frozen protocol. It first chose network settings at 300 epochs, then applied the agreed patience-50 rule to choose duration. The later stopping epochs (75 and 128) are not the final training durations. The final script refits these choices on all 1,380 development rows, with no parameter search or holdout-based changes. The exact choices are in [configs/final_model_choices.json](configs/final_model_choices.json).
 
 ## Final holdout results
 
@@ -91,13 +91,18 @@ These results support some additional predictive information from layout for thi
 | `requirements-lock.txt` | Original pinned versions; retained unchanged |
 | `data/raw/study/` | Cached source rasters and boundary |
 | `reports/final_workflow/` | Default generated output; local only |
-| `reports/final_integration_audit/verification.json` | Record of the completed clean-environment verification |
-| `notebooks/` | Preserved research notebooks 00–16 |
+| [notebooks/](notebooks/) | Eight organized research notebooks, 01–08 |
 | `reports/notebooks/15_final_training/` | Original final choices and seven trained models |
-| `reports/notebooks/16_final_holdout/` | Original frozen-model test results |
+| `reports/notebooks/16_final_holdout/` | Original holdout predictions used for reference checks |
+| `plots/` | Local collection of research figures, organized by notebook and source |
+| `archive/2026-12-03_cleanup/` | Local backups, previous runs and maintenance records |
 
 The final script does not need `src/` or `run.py`; those files remain for historical notebook and download workflows. Exploratory crop, matching and patience comparisons remain in their notebooks rather than being rerun during the final refit.
 
-AI use is documented in [docs/AI_USE_DISCLOSURE.md](docs/AI_USE_DISCLOSURE.md). Repeated coaching and authorship paragraphs were removed from notebook Markdown; code, outputs and scientific limitations were preserved. The [cleanup record](reports/final_integration_audit/notebook_text_edits.json) records the text-only revisions.
+AI use is documented in [docs/AI_USE_DISCLOSURE.md](docs/AI_USE_DISCLOSURE.md).
 
-Slides and presentation files remain local. Newly generated runs and virtual environments are excluded from Git. The checked-in reports are the scientific reference records used by the notebooks and numerical comparison.
+The repository keeps only the saved report files needed to run the notebooks and compare results. Their original paths and contents are preserved, including models and the files checked by their manifests. The report directory numbers describe the earlier experiments; the current notebook sequence is 01-08.
+
+Generated results stay in `reports/notebook_runs/` and `reports/final_workflow/`. The local `plots/` folder collects figure copies: `02/` through `08/` for notebook results, `final_workflow/` for the final script, and `reference/` for earlier figures. `plots/index.csv` records each source. These are a snapshot; reruns save new figures to their usual reports folders.
+
+Backups, temporary verification copies and obsolete notebook-generation tools are stored in `archive/2026-12-03_cleanup/`. Slides, plots copies, archives, environments and new runs remain local and are excluded from Git.

@@ -10,4 +10,4 @@
 
 Use a new output directory for each run. Instructions for a new environment and a guide to the generated files are in [docs/RUNNING.md](docs/RUNNING.md).
 
-The [notebook index](notebooks/README.md) maps the original research steps. Notebooks 02–03 explain feature construction; 14–16 explain final rules, selection, training and evaluation. Earlier exploratory notebooks remain available with their saved outputs. AI assistance is described in [the separate disclosure](docs/AI_USE_DISCLOSURE.md).
+The [project README](README.md#files-to-use) links to the folder containing the eight notebooks. Notebook 02 explains feature construction, 03 shows OLS and Random Forest, 07 covers final rules and training, and 08 evaluates holdout. Notebooks 04-06 retain the matching and sensitivity experiments. AI assistance is described in [the separate disclosure](docs/AI_USE_DISCLOSURE.md).

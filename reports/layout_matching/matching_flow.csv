@@ -1,7 +1,0 @@
-profile,metric,input_grids,similar_candidate_pairs,layout_eligible_pairs,selected_pairs,selected_grids,unmatched_grids
-strict,largest_patch_vegetation_fraction,629,103,8,6,12,617
-strict,vegetation_patch_count,629,103,2,2,4,625
-strict,vegetation_edge_density_m_per_ha,629,103,4,4,8,621
-relaxed,largest_patch_vegetation_fraction,629,784,73,27,54,575
-relaxed,vegetation_patch_count,629,784,24,9,18,611
-relaxed,vegetation_edge_density_m_per_ha,629,784,35,19,38,591

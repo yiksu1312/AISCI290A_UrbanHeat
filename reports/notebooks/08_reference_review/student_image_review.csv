@@ -1,9 +1,0 @@
-pair_number,pair_id,grid_id,side,aerial_date,sentinel2_date,visible_features,possible_temporal_change,uncertain_classes,student_review_status,student_notes
-1,strict_vegetation_edge_density_m_per_ha_001,utm11n_423000_3724800_300,lower_edge,2022-04-25,2025-06-16,,,,not yet reviewed,
-1,strict_vegetation_edge_density_m_per_ha_001,utm11n_422700_3725100_300,higher_edge,2022-04-25,2025-06-16,,,,not yet reviewed,
-2,strict_vegetation_edge_density_m_per_ha_002,utm11n_430800_3735000_300,lower_edge,2022-04-25,2025-06-16,,,,not yet reviewed,
-2,strict_vegetation_edge_density_m_per_ha_002,utm11n_430800_3734400_300,higher_edge,2022-04-25,2025-06-16,,,,not yet reviewed,
-3,strict_vegetation_edge_density_m_per_ha_003,utm11n_430500_3733500_300,lower_edge,2022-04-25,2025-06-16,,,,not yet reviewed,
-3,strict_vegetation_edge_density_m_per_ha_003,utm11n_430200_3734100_300,higher_edge,2022-04-25,2025-06-16,,,,not yet reviewed,
-4,strict_vegetation_edge_density_m_per_ha_004,utm11n_422700_3725700_300,lower_edge,2022-04-25,2025-06-16,,,,not yet reviewed,
-4,strict_vegetation_edge_density_m_per_ha_004,utm11n_423000_3724200_300,higher_edge,2022-04-25,2025-06-16,,,,not yet reviewed,

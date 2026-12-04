@@ -1,4 +1,0 @@
-family,grids_improved,grids_worsened,grids_tied,mean_change_c
-ols,192,116,0,-0.15584842719768127
-rf,229,79,0,-0.07911591763747527
-nn,160,148,0,-0.16992250292387948
