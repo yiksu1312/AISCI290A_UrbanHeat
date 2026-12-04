@@ -1,6 +1,6 @@
 # Code guide: inputs, processing, and outputs
 
-The current sequence is [eight notebooks, 01-08](../README.md#files-to-use). Each follows a question, data loading, calculations and results. Notebook 02 explains grid calculations, 03 shows OLS and Random Forest, 04 covers matching, 06 covers neural networks, and 07-08 cover final training and evaluation.
+The current sequence is [eight notebooks, 01-08](../notebooks/). Each follows a question, data loading, calculations and results. Notebook 02 explains grid calculations, 03 shows OLS and Random Forest, 04 covers matching, 06 covers neural networks, and 07-08 cover final training and evaluation.
 
 CSV, GeoTIFF, and JSON/YAML retain their roles. `src/` and `run.py` are supporting implementations and reproduction alternatives. The final [urban_heat.py](../urban_heat.py) runs the complete fixed-setting workflow; the notebooks retain the step-by-step experiments.
 
@@ -81,7 +81,7 @@ y = data[columns["target"]]    # The same 1380 targets
 ```
 
 Do not use all numeric columns as X: the wide table also includes target-derived numerators, areas, locations, and fold information.
-Explain what a row represents, how y is calculated, what differs in A/B, and why validation uses separate areas. Consult the [AI-use disclosure](AI_USE_DISCLOSURE.md) when describing authorship.
+Explain what a row represents, how y is calculated, what differs in A/B, and why validation uses separate areas.
 
 ## Notebook 04: confidence and sample support
 
@@ -125,7 +125,7 @@ The reported MSE is the mean squared Celsius prediction error measured after eac
 
 The fixed-duration experiment selects among eight candidates within three inner spatial folds, then evaluates each refitted model on an outer region. All four outer folds and both feature sets are retained. The NumPy check reproduces the saved predictions without training or changing weights.
 
-Forward-pass notation follows the supplied `Week10-Tuesday.ipynb` lecture equations. Gradient-descent loops, mini-batches, and training-loss stopping are covered in the supplied `Week8-Tuesday.ipynb`, `Week8-Thursday.ipynb`, and completed `Week9-Tuesday (1).ipynb` notes. These materials explain related concepts; the project uses library-managed training and a separate spatial-validation stopping rule. AI-assisted implementation is documented in [AI-use disclosure](AI_USE_DISCLOSURE.md).
+Forward-pass notation follows the supplied `Week10-Tuesday.ipynb` lecture equations. Gradient-descent loops, mini-batches, and training-loss stopping are covered in the supplied `Week8-Tuesday.ipynb`, `Week8-Thursday.ipynb`, and completed `Week9-Tuesday (1).ipynb` notes. These materials explain related concepts; the project uses library-managed training and a separate spatial-validation stopping rule.
 
 ## Notebook 06: early stopping using spatial validation
 

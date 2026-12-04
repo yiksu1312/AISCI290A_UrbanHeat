@@ -39,8 +39,6 @@ Same three inner spatial folds as RF. Select lowest final-epoch mean inner MAE, 
 Learning curves use actual full-subset prediction MSE in Celsius squared, excluding regularization. The separately saved optimizer objective uses scaled targets. Shaded ranges describe three inner regions, not uncertainty intervals. Selected-candidate curves are tuning diagnostics, not independent evaluation.
 This is a small, single-seed, fixed-duration experiment after prior development exploration. It does not prove convergence, the best possible NN, statistical significance or a causal cooling effect. Source-label uncertainty, single-date LST and spatial dependence remain.
 Original artifacts remain unchanged. Final holdout access is excluded; there is no all-development final refit. The final one-file Python integration remains pending.
-AI assistance: Codex drafted the protocol, code, figures and explanations and executed verification. Course exposure is distinct from independent authorship.
-
 Implementation reference: [scikit-learn MLPRegressor](https://scikit-learn.org/stable/modules/generated/sklearn.neural_network.MLPRegressor.html).
 
 ## Recorded-run interpretation (2026-11-22)

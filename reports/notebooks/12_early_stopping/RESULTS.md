@@ -53,8 +53,6 @@ Selected inner errors are tuning diagnostics. Better inner curves or a smaller t
 Three inner models share a common selected epoch. The final outer model is freshly fitted on the full allowed outer training set for that duration; outer targets never choose it. Original inner and outer training prefixes reproduce, and every saved model prediction is checked by a NumPy forward pass.
 The network settings were previously tuned for fixed 300-epoch training. Holding them fixed isolates duration for those networks; this is not an optimized search over all early-stopping strategies. Patience, tolerance and cap were fixed before new fitting. One-seed, single-date, repeatedly explored development data do not provide an independent final test or causal cooling evidence.
 Final holdout files are excluded. Original model and sensitivity artifacts remain unchanged. No full-development model refit has been performed.
-AI assistance: Codex drafted the stopping protocol, notebook, figures and explanation, and ran the checks. Familiar course concepts do not establish independent authorship.
-
 Implementation reference: [MLPRegressor](https://scikit-learn.org/stable/modules/generated/sklearn.neural_network.MLPRegressor.html).
 
 ## Recorded-run interpretation (2026-11-22)

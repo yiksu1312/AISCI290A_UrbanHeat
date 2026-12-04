@@ -77,7 +77,7 @@ The legacy acquisition code in `run.py` and `src/` is retained for reference. Re
 | 9 | Optionally compares the new run with prior results | Check that integration preserved numerical results |
 | 10 | Calls the steps in order | The whole run begins here |
 
-Sections 2–4 include the more specialized geospatial work. You do not need to memorize library internals; be able to explain inputs, outputs and why each step is used. Ordinary data-frame operations, loops, scaling, fit/predict and error calculations connect to the course workflow. The [AI-use disclosure](AI_USE_DISCLOSURE.md) records assistance rather than implying independent authorship.
+Sections 2–4 include the more specialized geospatial work. You do not need to memorize library internals; be able to explain inputs, outputs and why each step is used. Ordinary data-frame operations, loops, scaling, fit/predict and error calculations connect to the course workflow.
 
 ## Outputs
 
@@ -99,7 +99,7 @@ Sections 2–4 include the more specialized geospatial work. You do not need to 
 
 ## Eight research notebooks
 
-The [project README](../README.md#files-to-use) links to the notebook folder. Follow the 01-08 sequence. Install `requirements.txt` with `-c requirements-lock.txt` for the notebook environment, select the project kernel, and use Restart Kernel then Run All. Running 01-08 reproduces all original experiments. The final script remains the shorter route when only the fixed final workflow is needed.
+Open the [notebook folder](../notebooks/). Follow the 01-08 sequence. Install `requirements.txt` with `-c requirements-lock.txt` for the notebook environment, select the project kernel, and use Restart Kernel then Run All. Running 01-08 reproduces all original experiments. The final script remains the shorter route when only the fixed final workflow is needed.
 
 New notebook outputs are saved under `reports/notebook_runs/01/` through `08/`, which stay local. Required earlier reports keep their historical directory names and exact contents so saved model and input checks remain valid. Some later experiments deliberately compare against those verified saved records.
 

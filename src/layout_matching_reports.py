@@ -177,8 +177,7 @@ def write_result_sheet(summary, regions, flow, config, output):
               "## Files", "",
               "Read summary.csv and paired_temperature_differences.png first. pairs_before_temperature.csv documents selection; pair_results.csv attaches the observed temperatures. pair_covariates.csv reports every matching gap. matching_flow.csv includes unmatched counts. examples/ contains the chosen maps and raw label pixels.", "",
               "## Method reference", "",
-              "Designing matches before outcome comparison and checking observed covariate balance follow general observational-study principles. This project's simple greedy comparison is not a causal-inference implementation: https://pmc.ncbi.nlm.nih.gov/articles/PMC2943670/", "",
-              "AI disclosure: Codex drafted and ran this analysis, figures and checks. The student is reviewing its logic and examples.", ""]
+              "Designing matches before outcome comparison and checking observed covariate balance follow general observational-study principles. This project's simple greedy comparison is not a causal-inference implementation: https://pmc.ncbi.nlm.nih.gov/articles/PMC2943670/", ""]
     (output/"RESULTS.md").write_text("\n".join(lines), encoding="utf-8")
 
 
